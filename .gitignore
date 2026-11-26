@@ -58,3 +58,5 @@ gold_data/*.pdf
 
 # Environment variables
 .env
+# Unpublished manuscript builder (contains manuscript text) -- kept local only
+postprocessing/build_manuscript_bmc.py
