@@ -169,21 +169,56 @@ def main():
             "appear in a Windows filename, while article-title-derived doc_ids routinely contain commas."
         )
     )
+    parser.add_argument(
+        "--data-folder",
+        type=str,
+        default=None,
+        help="Folder of input PDFs (default: gold_data with --evaluate, else test_data)."
+    )
+    parser.add_argument(
+        "--reference",
+        type=str,
+        default=None,
+        help=(
+            "Reference-answer JSON for RAGAS context_recall, keyed by doc_id then field "
+            "(default: gold_data/gold_examples_annotator1.json). The held-out validation uses "
+            "gold_data/heldout/heldout_reference_adjudicated.json."
+        )
+    )
+    parser.add_argument(
+        "--results-folder",
+        type=str,
+        default=None,
+        help="Output folder (default: gold_results with --evaluate, else test_results)."
+    )
+    parser.add_argument(
+        "--usage-report",
+        type=str,
+        default=None,
+        help="Write measured OpenAI token usage and cost for this run to this JSON path."
+    )
     args = parser.parse_args()
+
+    if args.usage_report:
+        import usage_meter
+        usage_meter.install()
 
     evaluate = args.evaluate
     logger.info("RAGAS Evaluation Enabled: %s", evaluate)
 
-    # Load gold examples only if evaluation is enabled and choose folders based on evaluation flag
+    # Defaults reproduce the original gold-set and corpus runs; the flags override them.
     if evaluate:
-        data_folder = "gold_data"
-        gold_examples_path = os.path.join("gold_data", "gold_examples.json")
-        GOLD_EXAMPLES = load_gold_examples(gold_examples_path)
-        results_folder = "gold_results"
+        data_folder = args.data_folder or "gold_data"
+        reference_path = args.reference or os.path.join("gold_data", "gold_examples_annotator1.json")
+        GOLD_EXAMPLES = load_gold_examples(reference_path)
+        if not GOLD_EXAMPLES:
+            raise FileNotFoundError(f"Reference file '{reference_path}' is missing or empty.")
+        logger.info("Reference answers: %s (%d documents)", reference_path, len(GOLD_EXAMPLES))
+        results_folder = args.results_folder or "gold_results"
     else:
-        data_folder = "test_data"
+        data_folder = args.data_folder or "test_data"
         GOLD_EXAMPLES = {}
-        results_folder = "test_results"
+        results_folder = args.results_folder or "test_results"
 
     if not os.path.isdir(data_folder):
         raise FileNotFoundError(
@@ -254,6 +289,16 @@ def main():
             logger.info("[%d/%d] Completed %s in %.1fs", completed, total, doc_id, elapsed)
 
     logger.info("Done: %d/%d PDFs processed in %.1fs total.", completed, total, time.monotonic() - batch_start)
+
+    if args.usage_report:
+        import usage_meter
+        rep = usage_meter.report(args.usage_report)
+        rep["wall_clock_seconds"] = round(time.monotonic() - batch_start, 1)
+        rep["documents"] = completed
+        with open(args.usage_report, "w", encoding="utf-8") as f:
+            import json
+            json.dump(rep, f, indent=2)
+        logger.info("Usage report: %s (total $%.4f)", args.usage_report, rep["total_cost_usd"])
 
 
 if __name__ == "__main__":

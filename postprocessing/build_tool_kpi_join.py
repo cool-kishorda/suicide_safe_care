@@ -14,24 +14,46 @@ with the live corpus by a small margin for several tools -- most likely because 
 an earlier corpus snapshot. The Excel's per-tool scope classification (suicide-specific vs.
 comprehensive-mental-health-with-suicide-item) is still treated as authoritative, since that
 is a human clinical judgment call, not a corpus count.
+
+Scope filter (BMC Revision 1). After the join, the domain expert's frozen instrument
+registry (data/registry/, built by build_instrument_registry.py) decides which tools are in
+scope: only the 151 suicide screening/assessment instruments are kept, under their registry
+names (renames and the Patterson -> SAD PERSONS merge) and with the registry's scope
+classification. The unfiltered join (all 194 pipeline tools) is kept alongside as
+tool_kpi_joined_all_tools.csv, so the effect of the filter stays visible.
 """
+from paths import REV, SCREENING_XLSX, SUPP  # noqa: F401  (private folder or data/outputs)
 import glob
 import json
 
 import openpyxl
 import pandas as pd
 
-from build_raw_to_canonical_map import DUPLICATE_TARGET_MERGES, EXCEL_PATH
+from build_instrument_registry import key as registry_key
+from build_raw_to_canonical_map import DUPLICATE_TARGET_MERGES, EXCEL_PATH, repair_mojibake
 
-RAW_TO_CANONICAL_PATH = "docs/BMC_Submission/Supporting_Material/raw_to_canonical.json"
-OUT_JOINED = "docs/BMC_Submission/Supporting_Material/tool_kpi_joined.csv"
-OUT_TOOL_LIST = "docs/BMC_Submission/Supporting_Material/tool_list_consolidated.csv"
+RAW_TO_CANONICAL_PATH = f"{SUPP}/raw_to_canonical.json"
+OUT_JOINED = f"{SUPP}/tool_kpi_joined.csv"
+OUT_JOINED_ALL = f"{SUPP}/tool_kpi_joined_all_tools.csv"
+REGISTRY_PATH = "data/registry/instrument_registry_v1.csv"
+REGISTRY_CHANGES_PATH = "data/registry/registry_changes_v1.csv"
+OUT_TOOL_LIST = f"{SUPP}/tool_list_consolidated.csv"
 
 KPI_FIELDS = [
     "studies_tool", "tool_type", "outcome_summary", "clinical_setting",
     "demographics_summary", "location", "duration_value", "duration_text",
     "population_size", "population_text", "medical_conditions",
 ]
+
+# Manual override of the Excel's per-tool scope classification, applied after loading. The
+# PHQ-9 is a general depression screener with a single suicide-related item, not a dedicated
+# suicide tool; subject-matter-expert review determined it belongs in the comprehensive
+# category despite the Excel's "x" call. Kept here rather than edited into the primary
+# HITL Excel, since that file is the human-reviewed taxonomy of record.
+SCOPE_OVERRIDES = {
+    "Patient Health Questionnaire-9 (PHQ-9)":
+        "comprehensive mental health tool (suicide-related item/subscale)",
+}
 
 
 def load_scope_map():
@@ -43,7 +65,8 @@ def load_scope_map():
         name, suicide = row[1], row[3]
         if not name:
             continue
-        canon = DUPLICATE_TARGET_MERGES.get(str(name).strip(), str(name).strip())
+        clean = repair_mojibake(str(name).strip())
+        canon = DUPLICATE_TARGET_MERGES.get(clean, clean)
         s = str(suicide).strip().lower()
         if s in ("no", "unclear"):
             continue
@@ -52,7 +75,34 @@ def load_scope_map():
         # A merged pair could in principle carry different scope calls; keep whichever
         # was already recorded first rather than silently overwrite.
         scope_by_name.setdefault(canon, normalized)
+    scope_by_name.update(SCOPE_OVERRIDES)
     return scope_by_name
+
+
+def apply_registry(joined_all: pd.DataFrame) -> pd.DataFrame:
+    """Keep only registry instruments, renamed to their registry names with registry scope."""
+    changes = pd.read_csv(REGISTRY_CHANGES_PATH)
+    by_key = {registry_key(r.pipeline_tool_name): r for r in changes.itertuples()}
+    unknown = sorted({n for n in joined_all["canonical_tool_name"] if registry_key(n) not in by_key})
+    assert not unknown, f"Pipeline tools missing from the registry change record: {unknown}"
+
+    out = joined_all.copy()
+    rows = out["canonical_tool_name"].map(lambda n: by_key[registry_key(n)])
+    out = out[[r.outcome != "removed" for r in rows]].copy()
+    rows = out["canonical_tool_name"].map(lambda n: by_key[registry_key(n)])
+    out["canonical_tool_name"] = [r.registry_tool_name for r in rows]
+    out["scope"] = [r.registry_scope for r in rows]
+    return out.reset_index(drop=True)
+
+
+def check_against_registry(tool_list: pd.DataFrame) -> None:
+    """The filtered tool list must reproduce the frozen registry exactly."""
+    reg = pd.read_csv(REGISTRY_PATH)
+    a = tool_list.set_index("canonical_tool_name")[["scope", "frequency"]].sort_index()
+    b = reg.set_index("canonical_tool_name")[["scope", "frequency"]].sort_index()
+    assert a.equals(b), pd.concat([a, b], axis=1, keys=["pipeline", "registry"]).loc[
+        lambda d: (d[("pipeline", "frequency")] != d[("registry", "frequency")])
+        | (d[("pipeline", "scope")] != d[("registry", "scope")])]
 
 
 def main():
@@ -93,15 +143,25 @@ def main():
             record[field] = answers.get(field)
         records.append(record)
 
-    joined = pd.DataFrame(records)
+    joined_all = pd.DataFrame(records)
+    joined_all.to_csv(OUT_JOINED_ALL, index=False, encoding="utf-8")
+
+    joined = apply_registry(joined_all)
     joined.to_csv(OUT_JOINED, index=False, encoding="utf-8")
 
     tool_list = (
         joined.groupby(["canonical_tool_name", "scope"]).size()
         .reset_index(name="frequency")
-        .sort_values("frequency", ascending=False)
+        .sort_values(["frequency", "canonical_tool_name"], ascending=[False, True])
     )
+    check_against_registry(tool_list)
     tool_list.to_csv(OUT_TOOL_LIST, index=False, encoding="utf-8")
+
+    print(f"Before scope filter: {len(joined_all)} records, "
+          f"{joined_all['canonical_tool_name'].nunique()} tools, "
+          f"{joined_all['doc_id'].nunique()} articles")
+    print(f"After scope filter:  {len(joined)} records, "
+          f"{joined['canonical_tool_name'].nunique()} tools, {joined['doc_id'].nunique()} articles")
 
     print(f"Tool-level CSVs scanned: {len(tool_files)}")
     print(f"Skipped (no tool_name / unspecified): {skipped_no_tool_name}")

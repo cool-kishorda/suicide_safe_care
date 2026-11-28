@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold20,studies_tool,yes,0.0,0.7191073810723868,0.0
+Gold20,tool_name,Mental Wellness Tool-13 (mwTool-13),1.0,0.7869767536975217,1.0
+Gold20,tool_type,screening,1.0,0.7141601237649335,1.0
+Gold20,outcome_summary,"The mwTool-13 demonstrated high sensitivity for identifying common mental disorders (CMD) at 91.50% and suicide risk (SR) at 86.84%, indicating its effectiveness in detection. However, it showed lower sensitivity for alcohol use disorder (AUD) at 56.67% and substance use disorder (SUD) at 64.52%, suggesting areas for improvement. The study highlighted a significant burden of mental health disorders in South Africa, with 36% of participants diagnosed with at least one disorder. The findings support the need for expanded mental health screening services in primary and community care settings.",1.0,0.7601439891681103,1.0
+Gold20,clinical_setting,primary and community care settings,1.0,0.8039999465794017,1.0
+Gold20,demographics_summary,"The study included 1885 individuals with an average age of 39 years, ranging from 18 to 88 years. 65% of participants were female, while 35% were male. The majority identified as black (97.3%), with small percentages identifying as white (0.9%), Indian (0.1%), colored (1.6%), and other (0.1%). Most participants spoke isiXhosa (97.4%), and a significant portion were single (59.1%).",1.0,0.8366076920773006,1.0
+Gold20,location,"Eastern Cape Province, South Africa",1.0,0.7741487237815456,1.0
+Gold20,duration_value,14,0.0,0.7421921105330905,0.0
+Gold20,duration_text,over a 2-week period,1.0,0.7977473398800358,1.0
+Gold20,population_size,1885,1.0,0.7115486768612307,1.0
+Gold20,population_text,"1,885 participants who were eligible to participate in the study",1.0,0.7648725004998297,1.0
+Gold20,medical_conditions,"Common Mental Disorders (CMD), Severe Mental Disorders (SMD), Alcohol Use Disorder (AUD), Substance Use Disorder (SUD), Suicide Risk (SR), tuberculosis (TB), HIV",1.0,0.8054443572871659,1.0

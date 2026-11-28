@@ -3,13 +3,20 @@ Frontiers version's Figure 1 (inclusion/exclusion flow chart) does not exist in 
 manuscript -- this pipeline diagram is the only figure. Same drawing as
 build_figure2.py (kept untouched for the historical Frontiers submission), just relabeled
 and saved to a separate path so neither manuscript's figure numbering is disturbed."""
+from paths import REV, SCREENING_XLSX, SUPP  # noqa: F401  (private folder or data/outputs)
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Ellipse
 from matplotlib.patches import ConnectionStyle
 
-OUT = "docs/BMC_Submission/Figure1_pipeline_diagram.png"
+import sys
+
+sys.path.insert(0, "postprocessing")
+from manuscript_numbers import load  # noqa: E402
+
+N = load()
+OUT = f"{REV}/Figure1_pipeline_diagram.png"
 
 fig, ax = plt.subplots(figsize=(11, 5.2))
 ax.set_xlim(0, 15)
@@ -44,7 +51,7 @@ ax.annotate("", xy=(1.1, 4.4), xytext=(1.1, 4.4),
             arrowprops=dict(arrowstyle="->", color="#c0622a", lw=1.6,
                              connectionstyle="arc3,rad=1.3"))
 rbox(1.1, 3.55, 2.1, 0.8, "Input PDF", fc="#3f6fb5", fontcolor="white", fontsize=10.5, weight="bold")
-ax.text(1.1, 4.4, "769 PDFs", fontsize=9.5, ha="center", va="center", color="#c0622a", weight="bold")
+ax.text(1.1, 4.4, f"{N['articles']} PDFs", fontsize=9.5, ha="center", va="center", color="#c0622a", weight="bold")
 
 # --- Preprocessing box (PDF -> Text/Tables/Images) ---
 outer = FancyBboxPatch((2.9, 2.0), 4.2, 3.6, boxstyle="round,pad=0.05,rounding_size=0.08",
@@ -98,8 +105,14 @@ arrow((10.2, 3.6), (ragas_x - 0.8, 3.6))
 
 # Output CSVs
 rbox(13.7, 3.6, 2.0, 0.8, "Output\nCSVs", fc="#c0622a", fontcolor="white", fontsize=10.5, weight="bold")
-ax.text(13.7, 4.5, "1,012 CSVs", fontsize=9.5, ha="center", color="#3f6fb5", weight="bold")
+ax.text(13.7, 4.5, f"{N['output_files']} CSVs", fontsize=9.5, ha="center", color="#3f6fb5", weight="bold")
 arrow((12.0, 3.6), (12.7, 3.6))
+
+# Post-extraction stages: tool-name resolution, then the expert instrument filter (BMC Revision 1)
+rbox(13.55, 1.55, 2.25, 1.05,
+     f"Tool-name resolution\n+ expert instrument filter\n({N['instruments']} instruments,\n{N['records']} records)",
+     fc="#2f6b4f", fontcolor="white", fontsize=8, weight="bold")
+arrow((13.7, 3.2), (13.7, 2.1), color="#2f6b4f")
 
 arrow((2.2, 3.9), (2.9, 3.7))
 

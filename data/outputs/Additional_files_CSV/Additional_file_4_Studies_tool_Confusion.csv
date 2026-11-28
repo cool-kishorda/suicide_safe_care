@@ -1,0 +1,9 @@
+﻿Pipeline output | scoring,Articles,n,True positive,False negative,False positive,True negative,Accuracy,Sensitivity,Specificity
+rerun | filtered,all 30,30,14,5,1,10,0.8,0.737,0.909
+rerun | filtered,excluding 8 borderline,22,11,3,1,7,0.818,0.786,0.875
+rerun | raw,all 30,30,17,2,3,8,0.833,0.895,0.727
+rerun | raw,excluding 8 borderline,22,13,1,2,6,0.864,0.929,0.75
+original | filtered,all 30,30,14,5,3,8,0.733,0.737,0.727
+original | filtered,excluding 8 borderline,22,11,3,2,6,0.773,0.786,0.75
+original | raw,all 30,30,16,3,3,8,0.8,0.842,0.727
+original | raw,excluding 8 borderline,22,13,1,2,6,0.864,0.929,0.75

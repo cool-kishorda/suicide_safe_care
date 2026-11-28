@@ -1,0 +1,153 @@
+{
+  "HO01": {
+    "studies_tool": "Judgment call: the model classifies individual notes (and so flags patients) for documented suicidality rather than predicting future risk; counted as a model that classifies at-risk individuals.",
+    "duration_value": "Derived from the note years (2016 through 2020); months are not given.",
+    "population_size": "The sum of the two training corpora assumes no patient appears in both; the article does not say. The models were trained on 20,000 randomly selected notes from each corpus. The reference-standard review covered 200 test notes plus 16 high-probability notes (16 patients).",
+    "medical_conditions": "The 8 of 15 positive notes without ideation or attempt contained risk factors only.",
+    "outcome_summary": "The abstract describes the 0.90-threshold result as 94% accuracy; the body reports 93.8% PPV (used here). Combined values at 0.5 are from Table 4. Of the 15 positive notes, 7 documented ideation or attempt and 8 documented risk factors only."
+  },
+  "HO02": {
+    "tool_name": "PHQ-2, FLZ-8, and Beck Hopelessness Scale were used only as construct-validity comparators and are not listed (none is used here as a suicide-risk item or subscale).",
+    "demographics_summary": "The measurement invariance text gives female n=1230, which conflicts with Table 1 (women n=1320, 53.9%); Table 1 was used.",
+    "population_size": "2527 people were interviewed; the 2450 aged 18 or older completed the BSS."
+  },
+  "HO03": {
+    "demographics_summary": "Percentages for age, marital status, and residence are from Table 1.",
+    "duration_value": "Calculated from the diagnosis window. The discussion separately mentions follow-up of about 16 years.",
+    "outcome_summary": "Conflict on the seven predictors: Results and Table 2 list race, marital status, surgery, stage, income, first malignant neoplasm, and time to treatment initiation; the discussion lists age instead of time to treatment initiation, although age was not significant in multivariable analysis (p=0.102)."
+  },
+  "HO04": {
+    "studies_tool": "The rated 'self-report assessment features' are interface design features, not an instrument.",
+    "duration_value": "Derived from the recruitment window; workshop dates are not separately reported."
+  },
+  "HO05": {
+    "tool_name": "SBQ-R is included because it was administered and used as comparator and reference criterion. PHQ-9 was used only as a total depression score, not its suicide item, so it is not listed.",
+    "location": "The article does not name a single study country; UK is inferred from the authors' institutions and UK residency of most participants.",
+    "population_size": "Development work used separate data: 9 cognitive interviews and an online survey of 251 autistic/possibly autistic adults; these are not in the 689. 748 eligible people opted to see the items; 689 completed all of them.",
+    "outcome_summary": "The text and Table 8 footnote say the recommended cut-off 'correctly classifies 88%', which matches the AUC (0.888) more than the sensitivity or specificity. Alpha from the reliability section is used; Table 3 gives different values for the exploratory subsample."
+  },
+  "HO06": {
+    "demographics_summary": "Values are study-level means from Table 3.",
+    "population_size": "Guide rule for reviews applied (number of included studies). The short-term (230) and long-term (155) patient counts overlap by 41, giving 344.",
+    "medical_conditions": "Y-BOCS and depression scales are not suicide-risk instruments.",
+    "outcome_summary": "The discussion gives 47.7% for long-term Y-BOCS reduction and 28.1% non-responders; the abstract, results and tables give 47.2% and 26.6%. The results/abstract figure of 47.2% is used."
+  },
+  "HO07": {
+    "studies_tool": "Yes on the basis of the C-SSRS. The ITQ itself is a trauma measure, not a suicide-risk instrument.",
+    "tool_name": "ITQ listed because it is the article's primary instrument. A reviewer applying the instrument definition strictly would list only the C-SSRS. DASS-21, ACE-Q, and the trauma checklist are not suicide-risk instruments.",
+    "demographics_summary": "The article says 5 participants did not correctly report their age.",
+    "population_size": "The initial sample was 289."
+  },
+  "HO08": {
+    "demographics_summary": "Race counts 13644 Black and 63869 White are patient-level; Table 1 column totals (21542 and 91315) are visit-level.",
+    "population_size": "Patients are used as N; the unit of analysis was the index visit (120398).",
+    "outcome_summary": "AUROCs are from Table 2 (body), per the guide. The abstract, narrative text, and Figure 2 differ slightly: ensembles 0.874-0.887 (attempt) and 0.869-0.879 (ideation); VSAIL 0.729 and 0.773; C-SSRS regression 0.823 and 0.777. Decile metrics are from Table 3 and the text."
+  },
+  "HO09": {
+    "tool_name": "BSI, BIS-11, and CTQ-SF were also used but are not suicide-risk instruments (the BSI is a general psychopathology measure and no suicide item is analyzed). ACSS-FAD is included as a suicide-specific self-report scale; a reviewer could argue it measures a risk factor only.",
+    "duration_value": "Calculated from the data collection dates.",
+    "outcome_summary": "The authors say all measures were self-reported, but the methods describe the C-SSRS as clinician-administered and data as collected partly by interview. The article reports a Cronbach's alpha of 0.53 for the C-SSRS ideation scale only."
+  },
+  "HO10": {
+    "studies_tool": "The Edinburgh Postnatal Depression Scale and Whooley Questions are mentioned only in the background.",
+    "duration_text": "The abstract and methods list slightly different database platforms; the search dates are unaffected.",
+    "medical_conditions": "Suicide is mentioned in the background as the most serious adverse effect, but it is not a studied condition."
+  },
+  "HO11": {
+    "duration_text": "The abstract gives the end date as January 1, 2023 and the results mention trends through 2024; the methods (January 1, 2024) were used.",
+    "population_size": "The guide's review rule is applied (number of included publications). 1764 were initially retrieved."
+  },
+  "HO12": {
+    "studies_tool": "Judgment call: the review reports pooled results for 'suicide risk' outcomes measured with the Suicide Probability Scale and Suicide Risk Scale. Recorded 'no' because the guide's review rule asks whether the review is about screening or assessment tools, and this one is about impulsivity and aggression.",
+    "demographics_summary": "Sex and population counts are from Table 1.",
+    "outcome_summary": "Some subgroup statistics look internally inconsistent (for example, an estimate outside its confidence interval); only the main pooled values and suicide-risk subgroup values are reported."
+  },
+  "HO13": {
+    "tool_name": "The article describes nine items each scored 0-10 (total 0-90), which differs from usual Beck Scale scoring; recorded as the article's refined version.",
+    "demographics_summary": "The introduction and limitations refer to adolescents or primary and middle school students, but no ages are given.",
+    "outcome_summary": "The abstract says the method significantly outperforms traditional machine learning and CNN approaches, but Table 4 does not support this on every metric: with automatic features, some traditional models have higher macro-F1 (e.g., about 54-56%) and much lower false positive rates. No significance tests are reported. Test set: 161 students."
+  },
+  "HO14": {
+    "tool_name": "DASS-21 and the Insomnia Severity Index are not suicide-risk instruments. CAGE and ASSIST measure substance use.",
+    "duration_value": "The article gives two windows; the data entry window is used. Using the campaign start would give ~3 months.",
+    "outcome_summary": "The text says students reporting a dysfunctional family were less likely to report symptoms, which contradicts Table 7 and the discussion; Table 7 was used. Table 6 counts (857 = 20.4%) imply fewer than 5037 respondents on this outcome."
+  },
+  "HO15": {
+    "studies_tool": "The main focus is the emma app (assessment plus intervention), which by itself does not score validated suicide risk. 'yes' because the study uses C-SSRS and depression-scale suicide items for inclusion and analysis.",
+    "tool_name": "The app's momentary assessments also ask about suicidal ideation and trigger interventions by threshold; the app is not listed as an instrument.",
+    "demographics_summary": "73.9% for non-completers is 17 women, which implies a denominator of 23, not 24.",
+    "duration_value": "Calculated from the May 2018 - January 2020 window. The end date of the 6-month follow-up is not reported.",
+    "population_size": "Abstract and Table 1 (75 + 24) give 99; Results say 100 agreed and one was wrongly included."
+  },
+  "HO16": {
+    "location": "City is taken from the author affiliation and corresponding address for Sheppard Pratt.",
+    "duration_value": "Calculated from trial dates.",
+    "population_size": "The abstract says 19 were enrolled and 15 were 'participants in this study'; 15 completed baseline, were dosed, and were analyzed."
+  },
+  "HO17": {
+    "studies_tool": "The Table 2 note expands 'SRSA' as 'Scale of Resilience to Suicide Attempts' among successful aging measures. It is not described or evaluated as a suicide-risk instrument, and the expansion may be an error.",
+    "demographics_summary": "Table 2 shows ages and sample sizes that conflict with the text (e.g., a 50+ sample, a mean age of 85.3, and samples of 2025 and 1979 versus a stated maximum of 1425)."
+  },
+  "HO18": {
+    "demographics_summary": "Percentages are from the Overall column of Table 1. The text gives age bands as 41-60 and 61-80, while Table 2 labels them 40-60 and 60-80.",
+    "duration_value": "Calculated as calendar years 2000 through 2020.",
+    "population_text": "The Results state 197 suicides as 1.01% of patients; 197 of 194584 is about 0.10%."
+  },
+  "HO19": {
+    "studies_tool": "Judgment call: the review reports suicidality results measured with instruments such as the Beck Suicide Scale, Inventory of Suicide Orientation (ISO-30), and Suicide Probability Scale. Recorded 'no' because it is an intervention review and the guide's review rule asks whether the review is about screening or assessment tools.",
+    "outcome_summary": "The abstract says two studies found reduced suicidality; the Results section says three studies measured it and describes reductions in ideation or risk scores, some not sustained. The abstract's count was kept in the answer."
+  },
+  "HO20": {
+    "demographics_summary": "The Black percentage is calculated from 345 of 504. Supplementary tables are online only and are not included with the article.",
+    "location": "City is not named for the ED; the authors and IRB are at Johns Hopkins (Baltimore).",
+    "duration_value": "Calculated from the calendar year 2019."
+  },
+  "HO21": {
+    "tool_type": "The guide asks for one leading word; 'screening' is used because Mini+ screened all participants.",
+    "demographics_summary": "Male sex is inferred from recruitment in the male ward; the article gives no gender table. The abstract reports mean age 35 (SD 6.6) versus 35.5 in the Results.",
+    "duration_value": "Methods say January - March 2020, but the Procedure section also says data were collected over one month during February 2020.",
+    "outcome_summary": "Table 1 and some tables have internal percentage inconsistencies. Reliability figures quoted in Methods appear to come from prior work, not this sample."
+  },
+  "HO22": {
+    "tool_name": "The Aim sentence in the abstract misspells it as 'Colombia'.",
+    "duration_value": "Refers to the 20-month screening period; including register follow-up the data span about 32 months.",
+    "outcome_summary": "The 1-year adjusted OR is 2.3 in the text but appears as 2.4 in Table 3. Accuracy figures are from multiply imputed data; the Discussion's proportions of suicides rated at or above cut-off (53.8%, 53.3%, 41.1%) differ slightly. About 20.7% were missing at least one scale rating."
+  },
+  "HO23": {
+    "demographics_summary": "Age range is 18-68 in Methods and 20-68 in Results.",
+    "duration_value": "The article describes the period as 7 months; the exact dates span nearly 8 months.",
+    "outcome_summary": "The abstract and Discussion say reduced daily activities contributed to increased suicidality, but Table 7 and the Results show the paths from overall daily activities to suicidality were not significant (p=0.117 and p=0.088). The body was used."
+  },
+  "HO24": {
+    "tool_name": "HAM-D was also used, as a depression measure; the article does not analyze its suicide item.",
+    "demographics_summary": "Percentages such as 55% and 75% are not possible with n=10; three patients were lost to the 1-month follow-up.",
+    "duration_text": "One Results sentence says patients were treated June 2019 - July 2020; Methods say records from June 2019 - June 2020, which was used.",
+    "outcome_summary": "Table 3 is difficult to interpret; the results reported here follow the article text."
+  },
+  "HO25": {
+    "studies_tool": "PHQ-9 was used for grouping by depression severity; its suicide item is not mentioned or analyzed. The article does not report any suicide-risk measure."
+  },
+  "HO26": {
+    "studies_tool": "The main focus is use of an app (an intervention). 'yes' because suicide-risk items from published scales were used to select participants and momentary ideation items were the main predictor.",
+    "clinical_setting": "The university is inferred from author affiliations; the Methods refer only to a university research participation system.",
+    "location": "Inferred from author affiliation.",
+    "duration_value": "Per-participant assessment period; total recruitment period is not reported."
+  },
+  "HO27": {
+    "studies_tool": "Judgment call: no specific instrument is used or tested, but the whole article is about suicide-risk prediction models and cites published performance, so it was treated as a review about assessment tools. The authors' own tool (OxMIS) appears only in competing interests.",
+    "population_size": "No review sample is defined, so the review rule (number of included studies) cannot be applied."
+  },
+  "HO28": {
+    "outcome_summary": "The Conclusions say the association holds regardless of current or previous use, but the pooled ever-use estimate was not significant."
+  },
+  "HO29": {
+    "demographics_summary": "The text says 24 children identified as Black (38.8%), but Table 1 gives 31, which matches 38.8%. Hispanic is 1.3% in Table 1 and 1.6% in the text. Table 1 gives age SD 1.15 versus 1.12 in the text.",
+    "duration_value": "Calculated from September 2022 through April 2024."
+  },
+  "HO30": {
+    "studies_tool": "The article validates a self-harm measure and uses criterion scales (Ottawa Self-Injury Inventory without suicidal intent, DASS-21, MSI-BPD); none is analyzed as a suicide-risk measure.",
+    "demographics_summary": "Sample 2 is heavily female while sample 1 is balanced; the authors note gender imbalance as a limitation.",
+    "duration_value": "Calculated from May to December 2022; the retest would extend it by about 3 weeks.",
+    "population_size": "The choice of 2494 excludes the 215 interview-stage participants."
+  }
+}

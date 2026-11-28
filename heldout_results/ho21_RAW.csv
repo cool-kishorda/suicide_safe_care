@@ -1,0 +1,23 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO21,studies_tool,yes,0.0,0.7061027194997388,0.0
+HO21,tool_name,Mini+ Suicidality screening tool,0.0,0.765947414364106,1.0
+HO21,outcome_summary,"The study found that 62% of participants treated for alcohol use disorder reported experiencing suicidal ideation. Key findings included a high prevalence of suicidal thoughts, with 82% indicating a desire to end their pain. The tools used demonstrated good reliability and validity, highlighting the need for systematic screening and psychosocial interventions. The study emphasizes the importance of addressing mental health alongside substance use disorders to reduce suicide risk.",0.8571428571428571,0.7759353927414031,0.75
+HO21,clinical_setting,"Addiction Treatment Centers, Psychiatric Hospitals, Emergency Departments, Community Mental Health Clinics, Research Settings",0.4,0.7541632958596699,1.0
+HO21,demographics_summary,"The mean age of participants was 35.5 years. A significant majority, 82%, belonged to the below poverty line category. Most participants were married (57%) and lived with their family of origin (62%). The majority were from urban areas (72%) and belonged to nuclear families (69%).",1.0,0.8363917793452741,1.0
+HO21,location,India,0.0,0.7476018931442582,0.0
+HO21,duration_value,1,0.0,0.7279600785644429,0.0
+HO21,duration_text,February 2020,1.0,0.7197018915389227,1.0
+HO21,population_size,47,1.0,0.7538566993547303,1.0
+HO21,population_text,N=47 individuals availing in-patient care at a center for addiction medicine,1.0,0.7358728066329929,1.0
+HO21,medical_conditions,Alcohol Use Disorder,1.0,0.8034313239416949,0.6666666666666666
+HO21,studies_tool,yes,0.0,0.7188707428295532,1.0
+HO21,tool_name,Columbia Suicide Severity Rating Scale,1.0,0.7282933308236964,1.0
+HO21,outcome_summary,"The study found that 62% of participants treated for alcohol use disorder reported experiencing suicidal ideation. Key findings included a high prevalence of suicidal thoughts, with 82% indicating a desire to end their pain. The tools used demonstrated good reliability and validity, highlighting the need for systematic screening and psychosocial interventions. The study emphasizes the importance of addressing mental health alongside substance use disorders to reduce suicide risk.",0.8571428571428571,0.7827768200275432,0.75
+HO21,clinical_setting,"Addiction Treatment Centers, Psychiatric Hospitals, Emergency Departments, Community Mental Health Clinics, Research Settings",0.4,0.749959624461049,1.0
+HO21,demographics_summary,"The mean age of participants was 35.5 years. A significant majority, 82%, belonged to the below poverty line category. Most participants were married (57%) and lived with their family of origin (62%). The majority were from urban areas (72%) and belonged to nuclear families (69%).",1.0,0.8363823174291842,1.0
+HO21,location,India,0.0,0.744158977980002,0.0
+HO21,duration_value,1,0.0,0.7202359834933278,0.0
+HO21,duration_text,February 2020,1.0,0.6974849659933098,1.0
+HO21,population_size,47,1.0,0.7488782774193102,1.0
+HO21,population_text,N=47 individuals availing in-patient care at a center for addiction medicine,1.0,0.7444058171304644,1.0
+HO21,medical_conditions,Alcohol Use Disorder,1.0,0.8054701265951204,0.6666666666666666

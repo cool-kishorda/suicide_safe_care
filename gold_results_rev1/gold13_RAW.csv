@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold13,studies_tool,yes,0.0,0.7061027194997388,0.0
+Gold13,tool_name,Suicide Crisis Inventory-2 (SCI-2),1.0,0.7533766411266879,1.0
+Gold13,tool_type,assessment,1.0,0.7120261785611842,1.0
+Gold13,outcome_summary,"The study validated the Korean version of the Suicide Crisis Inventory-2 (SCI-2) through exploratory and confirmatory factor analyses, revealing a four-factor structure related to suicidal ideation. The tool demonstrated strong model fits and excellent internal consistency (α=0.97), indicating its effectiveness in assessing suicidal thoughts and symptoms. Limitations included a non-representative sample and the cross-sectional nature of the data, which restricts predictive validity. Further research is needed to enhance its applicability across diverse populations.",0.875,0.780357016536294,1.0
+Gold13,clinical_setting,"emergency departments, mental health clinics, primary care settings",0.0,0.7627328774175192,1.0
+Gold13,demographics_summary,"The participants in the study consisted of 1,061 individuals, with a majority being women (72.2%, n=766) and men making up 27.8% (n=295). The average age of participants was 30.56 years (±8.49), with ages ranging from 19 to 68 years. In terms of education, 59.8% had completed a bachelor's degree, while 20.3% had a master's degree, and 2.8% held a doctorate. The marital status of the participants showed that 69.1% were single or never married, 28.7% were married, and a small percentage were cohabitating, separated, divorced, or widowed.",1.0,0.836653164171144,1.0
+Gold13,location,South Korea,1.0,0.7700547166709285,1.0
+Gold13,duration_value,62,0.0,0.742074216509592,0.0
+Gold13,duration_text,August 2020 - October 2020,1.0,0.7753504279394561,1.0
+Gold13,population_size,1061,1.0,0.7487793679615343,1.0
+Gold13,population_text,"N=1,061 participants",1.0,0.7696628102482285,1.0
+Gold13,medical_conditions,"depression, anxiety, suicidality",0.0,0.7863648926157464,1.0

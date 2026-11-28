@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold03,studies_tool,yes,0.0,0.7189335976447351,0.0
+Gold03,tool_name,Comprehensive Suicide Risk Evaluation (CSRE),1.0,0.6872091746690202,1.0
+Gold03,tool_type,assessment,1.0,0.726747566788491,1.0
+Gold03,outcome_summary,"The study analyzed suicide risk using the Clinical Suicide Risk Evaluation (CSRE) tool, focusing on predictive factors over 30 and 365 days. A sample size of 269,196 individuals was evaluated, revealing significant correlations between suicidal ideation, firearm access, and direct suicide preparations with increased risk. Demographic insights indicated lower risk among Black individuals and those with service connections. Limitations include the non-standardized nature of constructs within the CSRE and potential clinician bias, affecting the generalizability of findings.",1.0,0.784788601025895,1.0
+Gold03,clinical_setting,Veterans Health Administration,1.0,0.7308455170391378,1.0
+Gold03,demographics_summary,"The cohort consists of 153,736 patients with a predominance of male participants (86.26%). The mean age of participants is approximately 50.48 years. Participants are categorized into different age groups, with 38.19% aged 35-54 and 46.53% aged 55 and older. The racial demographics include various groups, with White participants making up 76.39%.",1.0,0.83783487409135,0.0
+Gold03,location,USA,1.0,0.7365054365504196,1.0
+Gold03,duration_value,1155,0.0,0.7401479481304704,0.0
+Gold03,duration_text,"November 1, 2019 - December 31, 2020",1.0,0.7508299018769128,0.5
+Gold03,population_size,153736,1.0,0.757841629081296,1.0
+Gold03,population_text,153736 unique patients from the Veterans Health Administration (VHA),1.0,0.7419351631175983,1.0
+Gold03,medical_conditions,"Depressive Disorder, Bipolar Disorder, Schizophrenia Spectrum Disorder, Post-Traumatic Stress Disorder (PTSD), Anxiety Disorders, Alcohol Use Disorder (AUD), Substance Use Disorder (SUD), Insomnia Disorder",1.0,0.8036443586262331,1.0

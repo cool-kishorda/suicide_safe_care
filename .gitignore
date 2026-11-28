@@ -60,3 +60,10 @@ gold_data/*.pdf
 .env
 # Unpublished manuscript builder (contains manuscript text) -- kept local only
 postprocessing/build_manuscript_bmc.py
+
+# Held-out validation article PDFs (not redistributed). heldout_results/ (pipeline outputs
+# and usage reports) is public; its run logs are excluded by the *.log rule above.
+/heldout_data/
+
+# BMC response letter (contains manuscript text; kept local only, like build_manuscript_bmc.py)
+postprocessing/build_response_letter_bmc.py

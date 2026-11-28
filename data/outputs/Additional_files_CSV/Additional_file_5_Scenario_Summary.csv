@@ -1,0 +1,13 @@
+﻿scenario,"weights (frequency, geographic, setting, population, condition, scope)",rationale,spearman_vs_base,kendall_vs_base,base_top15_retained_in_top15,top_verified_candidate
+base_equal_weights,1/1/1/1/1/1,"Published ranking: six criteria, equal weights.",1.0,1.0,15,Suicidal Behaviors Questionnaire-Revised (SBQ-R) (rank 4)
+leave_out_frequency,0/1/1/1/1/1,Frequency dropped; mean of the other five criteria.,0.9894,0.9522,15,Suicidal Behaviors Questionnaire-Revised (SBQ-R) (rank 4)
+leave_out_geographic,1/0/1/1/1/1,Geographic breadth dropped; mean of the other five criteria.,0.9602,0.8713,14,Suicidal Behaviors Questionnaire-Revised (SBQ-R) (rank 4)
+leave_out_setting,1/1/0/1/1/1,Setting breadth dropped; mean of the other five criteria.,0.9494,0.831,14,Beck Suicide Intent Scale (SIS) (rank 4)
+leave_out_population,1/1/1/0/1/1,Population coverage dropped; mean of the other five criteria.,0.9575,0.8334,13,Suicidal Behaviors Questionnaire-Revised (SBQ-R) (rank 3)
+leave_out_condition,1/1/1/1/0/1,Condition breadth dropped; mean of the other five criteria.,0.958,0.8321,13,Suicidal Behaviors Questionnaire-Revised (SBQ-R) (rank 4)
+leave_out_scope,1/1/1/1/1/0,Suicide-specificity dropped; mean of the other five criteria.,0.9545,0.8521,13,Suicidal Behaviors Questionnaire-Revised (SBQ-R) (rank 5)
+adoption_weighted,2/1/1/1/1/1,Frequency counted twice: treats how often a tool is used in the literature as the most direct signal of adoption.,0.9959,0.978,15,Suicidal Behaviors Questionnaire-Revised (SBQ-R) (rank 4)
+breadth_only,0/1/1/0/1/0,"Geographic, setting and condition breadth only: favours tools used across many contexts, which matters most for a universal code system.",0.9033,0.7417,11,Suicidal Behaviors Questionnaire-Revised (SBQ-R) (rank 4)
+evidence_volume,1/0/0/1/0/0,Frequency and population coverage only: favours tools with the most studies and participants behind them.,0.8107,0.6434,12,Beck Suicide Intent Scale (SIS) (rank 5)
+frequency_only,1/0/0/0/0/0,"Frequency only: the simplest possible ranking, as a reference point.",0.7894,0.6691,13,Suicidal Behaviors Questionnaire-Revised (SBQ-R) (rank 5)
+random_dirichlet_10000,"Dirichlet(1,...,1), seed 20261127",Weights drawn uniformly over all ways of splitting importance across the six criteria.,median 0.904 (5th-95th pct 0.757-0.967; min 0.485),median 0.751 (5th-95th pct 0.582-0.858; min 0.365),median 13 (5th pct 11; min 8),SBQ-R in 92.7% of draws

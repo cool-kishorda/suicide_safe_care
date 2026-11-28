@@ -1,0 +1,152 @@
+canonical_tool_name,candidate_tier,rank_base,rank_median,rank_p05,rank_p95,pct_draws_top5,pct_draws_top10,pct_draws_top15,focus
+Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,,1,1,1,1,100.0,100.0,100.0,True
+Beck Scale for Suicide Ideation (BSS),,2,2,2,3,100.0,100.0,100.0,True
+Ask Suicide-Screening Questions (ASQ),,3,3,2,5,96.2,99.9,100.0,True
+Suicidal Behaviors Questionnaire-Revised (SBQ-R),verified,4,4,3,5,98.4,100.0,100.0,True
+Adult Suicidal Ideation Questionnaire (ASIQ),,5,6,5,13,31.8,88.4,98.5,True
+Beck Suicide Intent Scale (SIS),verified,6,7,4,21,31.4,74.3,88.4,True
+Patient Health Questionnaire-9 (PHQ-9),,7,6,3,30,37.1,69.0,81.0,True
+Self-rating Idea of Suicide Scale (SIOSS),,8,9,6,19,2.3,63.2,89.7,True
+Suicide Crisis Inventory-2,unresolved,9,11,6,20,0.2,49.9,83.5,True
+Computerized Adaptive Screen for Suicidal Youth (CASSY),,10,11,7,19,0.0,43.3,85.2,True
+SIQ-JR (Suicide Ideation Questionnaire-Junior),,11,12,8,19,0.0,26.8,79.0,True
+Mini International Neuropsychiatric Interview (MINI),,12,11,6,35,1.8,49.8,69.8,True
+SAD PERSONS Scale (SPS),unresolved,13,12,7,25,0.0,33.6,70.5,True
+Suicidal Ideation Attributes Scale (SIDAS),verified,14,14,8,24,0.0,20.1,61.2,True
+Hamilton Depression Rating Scale (HDRS),verified,15,13,7,38,0.7,39.2,61.0,True
+Suicide Ideation and Behavior Assessment Tool (SIBAT),,16,17,9,26,0.2,8.7,38.6,False
+Beck Depression Inventory (BDI),,17,17,9,43,0.0,13.5,41.8,False
+Suicidal Ideation Questionnaire (SIQ),,18,18,11,33,0.0,3.4,30.9,False
+Paykel Suicide Scale (PSS),,19,19,12,30,0.0,1.5,20.0,False
+Self-Harm Behavior Questionnaire (SHBQ),,20,19,11,32,0.0,3.8,26.1,False
+Suicide Probability Scale (SPS),,21,20,10,36,0.0,7.3,25.8,False
+Depressive Symptom Inventory-Suicidality Subscale,unresolved,22,21,14,49,0.0,0.0,13.5,True
+Montgomery Asberg Depression Rating Scale (MADRS),,23,26,12,68,0.0,3.2,12.1,False
+Edinburgh Postnatal Depression Scale (EPDS),,24,26,17,62,0.0,0.0,2.9,False
+Positive and Negative Suicide Ideation Inventory (PANSI),,25,28,17,45,0.0,0.5,2.8,False
+Suicidal Behaviours Questionnaire (SBQ-ASC),,26,27,17,51,0.0,0.0,3.2,False
+HAMD-3 (Hamilton Depression rating scale),,27,29,21,69,0.0,0.0,0.2,False
+Beck Depression Inventory (BDI-II),,28,29,16,81,0.0,0.0,3.2,False
+Depression Scale of the Center for Epidemiological Studies (CES-D),,29,30,20,71,0.0,0.0,0.2,False
+Risk of Suicide Questionnaire (RSQ),,30,30,18,65,0.0,0.0,0.6,False
+Behavioral Health Screen (BHS),,31,33,19,84,0.0,0.0,0.8,False
+Oxford Suicide Assessment Tool after Self-harm (OxSATS),,32,33,16,63,0.0,0.6,4.7,False
+Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS),,33,33,21,66,0.0,0.0,0.0,False
+Reasons for Living inventories,,34,36,23,74,0.0,0.0,0.0,False
+Nurses Global Assessment of Suicide Risk (NGASR),,35,38,24,66,0.0,0.0,0.0,False
+Electronic Mental Wellness Tool (E-mwTool),,36,39,30,89,0.0,0.0,0.0,False
+Beck Scale for Suicidal Ideation - Chinese Version (BSI-CV),,37,40,20,83,0.0,0.0,1.3,False
+Concise Health Risk Tracking Self-Report (CHRT-SR),,38,40,24,70,0.0,0.0,0.0,False
+STOP Suicidality Assessment Scale (STOP-SAS),,39,41,22,72,0.0,0.0,0.5,False
+Self-Injurious Thoughts and Behaviors Interview (SITBI),,40,41,22,99,0.0,0.0,0.6,False
+Suicide Behavior Questionnaire (SBQ),,41,42,23,100,0.0,0.0,0.3,False
+Massachusetts Youth Screening Instrument – 2nd Version (MAYSI-2),,42,46,30,104,0.0,0.0,0.0,False
+Schedule for Affective Disorders and Schizophrenia for School-Age Children,,43,47,26,108,0.0,0.0,0.0,False
+5-item brief symptom rating scale (BSRS-5),,44,48,28,105,0.0,0.0,0.0,False
+Mental Health Screening Tool for Suicide Risk (MHS: S),,45,48,30,77,0.0,0.0,0.0,False
+"P4 ( 4‑item suicide‑risk screener assessing past attempts, plan, probability, and protective factors.)",,46,50,33,80,0.0,0.0,0.0,False
+Survival and Coping Beliefs subscale,,47,51,31,93,0.0,0.0,0.0,False
+"Home, Education, Activities/peers, Drugs/alcohol, Suicidality, Emotions/behaviour, Discharge resources tool (HEADS-ED)",,48,52,35,110,0.0,0.0,0.0,False
+Multi-Attitude Suicide Tendency Scale (MAST),,49,53,26,101,0.0,0.0,0.2,False
+Suicidal Ideation Index of the General Health Questionnaire (GHQ-28),,50,54,31,112,0.0,0.0,0.0,False
+Suicide History Interview (SHI),,51,53,23,120,0.0,0.0,0.6,False
+Modified Columbia-Suicide Severity Rating Scale (C-SSRS),,52,54,24,121,0.0,0.0,0.4,False
+Patient Health Questionnaire for adolescents (PHQ-A),,53,56,36,111,0.0,0.0,0.0,False
+Okasha Suicidality Scale,,54,53,31,115,0.0,0.0,0.0,False
+Symptom Checklist-90 (SCL-90),,55,57,33,114,0.0,0.0,0.0,False
+"Structured Clinical Interview for DSM-IV Axis I Disorders (First et al., 1997)",,56,59,29,117,0.0,0.0,0.2,False
+revised Pierce Suicidal Intent Scale (PSIS),,57,59,35,115,0.0,0.0,0.0,False
+Risk-Rescue Rating Scale (RRRS),,58,64,39,104,0.0,0.0,0.0,False
+Suicidal Intrusions Attributes Scale (SINAS),,59,65,40,95,0.0,0.0,0.0,False
+Structured Clinical Interview for DSM-IV (SCID),,60,62,34,129,0.0,0.0,0.0,False
+suicidal ideation subscale of the suicidal risk scale,,61,66,27,133,0.0,0.0,0.4,False
+Minnesota Multiphasic Personality Inventory (MMPI-3),,62,71,41,121,0.0,0.0,0.0,False
+Suicide Potential Scale (SPS),,63,67,33,125,0.0,0.0,0.0,False
+Columbia Suicide Severity Rating Scale  Clinical Practice Screener (C-SSRS screener),,64,68,34,126,0.0,0.0,0.0,False
+Modified Screening for Suicide Risk of Prisoners (Modified SSRP),,65,69,35,127,0.0,0.0,0.0,False
+Computerized Adaptive Test Suicide Scale (CAT-SS),,66,70,41,98,0.0,0.0,0.0,False
+Orbach & Mikulincer Mental Pain Scale,,67,67,46,119,0.0,0.0,0.0,False
+Modular Assessment of Risk for Imminent Suicide (MARIS),,68,72,46,95,0.0,0.0,0.0,False
+Psychiatric Diagnostic Screening Questionnaire (PDSQ),,69,69,47,120,0.0,0.0,0.0,False
+Redeemer's University Suicidality Scale (RUSS),,70,72,44,102,0.0,0.0,0.0,False
+Korean Version of the Self-Injurious Thoughts and Behaviors Interview for Kids (SITBI-K),,71,74,36,112,0.0,0.0,0.0,False
+Columbia Suicide Severity Rating Scale-Lifetime version (C-SSRS),,72,73,43,103,0.0,0.0,0.0,False
+Suicide Assessment Scale Self-report version (SUAS-S),,73,70,43,113,0.0,0.0,0.0,False
+Inventory of Statements About Self-Injury (ISAS),,74,70,47,121,0.0,0.0,0.0,False
+Minnesota Multiphasic Personality Inventory-Adolescent (MMPI-A),,75,74,35,132,0.0,0.0,0.0,False
+self-administered computerized version of the Kiddie Schedule for Affective Disorders and Schizophrenia for DSM-5 (Lifetime Version),,76,73,45,123,0.0,0.0,0.0,False
+"Historical, Clinical and Risk (HCR-20) Management scale",,77,76,44,124,0.0,0.0,0.0,False
+"RAPSS (Risk Assessment of People with Suicidal Symptoms, a structured suicide‑risk assessment tool )",,78,75,52,94,0.0,0.0,0.0,False
+Barwon Health suicide risk assessment instrument,,79,76,45,108,0.0,0.0,0.0,False
+Self-rated Columbia-Suicide Severity Rating Scale (CSSR),,80,78,45,115,0.0,0.0,0.0,False
+Tool for Assessment of Suicide Risk,,81,73,43,125,0.0,0.0,0.0,False
+Recurrence of Overdose Suicide Attempt (ROSA) index,,82,79,56,97,0.0,0.0,0.0,False
+three-item scale adapted in French by Chabrol and Choquet,,83,76,46,126,0.0,0.0,0.0,False
+mwTool,,84,78,53,125,0.0,0.0,0.0,False
+Arabic-validated Columbia-Suicide Severity Rating Scale (C-SSRS),,85,76,46,125,0.0,0.0,0.0,False
+Ultra Brief Checklist for Suicidality (UBCS),,86,80,50,128,0.0,0.0,0.0,False
+Suicide Attempt Self-Injury Interview (SASII),,87,87,60,112,0.0,0.0,0.0,False
+Geriatric Suicide Ideation Scale (GSIS),,88,90,50,130,0.0,0.0,0.0,False
+eight-item Spanish Suicidality Scale (S-SS),,89,88,60,117,0.0,0.0,0.0,False
+SS-S (Suicide Screening Tool),,90,89,61,118,0.0,0.0,0.0,False
+Item 15 of the Symptom Checklist-90-R,,91,91,51,140,0.0,0.0,0.0,False
+Modified Suicide Stroop Task (M-SST),,92,92,57,122,0.0,0.0,0.0,False
+VA Comprehensive Suicide Risk Evaluation (CSRE),,93,94,59,125,0.0,0.0,0.0,False
+Suicide Exposure Experience Screener (SEES),,94,95,48,137,0.0,0.0,0.0,False
+DetectaWeb-Distress Scale,,95,97,43,141,0.0,0.0,0.0,False
+Mental Wellness Tool-13 (mwTool-13),,96,93,64,130,0.0,0.0,0.0,False
+Chem-Sex Inventory (CSI),,97,91,70,130,0.0,0.0,0.0,False
+Beck Lethality Scale (BLS),,98,98,71,115,0.0,0.0,0.0,False
+Plutchik’s Suicide Risk Scale,,99,96,63,132,0.0,0.0,0.0,False
+ERS Suicide Risk Scale (Emergency Room Suicide Risk Scale),,100,97,64,133,0.0,0.0,0.0,False
+Patient Health Questionnaire Modified for Teenagers (PHQ-9M),,101,99,54,146,0.0,0.0,0.0,False
+McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD),,102,97,63,131,0.0,0.0,0.0,False
+Scale of Resilience to Suicide Attempts (SRSA),,103,101,73,124,0.0,0.0,0.0,False
+Multidimensional Capability for Suicide Scale (MCSS),,104,99,65,131,0.0,0.0,0.0,False
+Minnesota Multiphasic Personality Inventory-2 (MMPI-2),,105,102,62,135,0.0,0.0,0.0,False
+Brief Adolescent Depression Screen (BADS),,106,101,66,134,0.0,0.0,0.0,False
+Suicide Assessment Kit-Modified Interview (SAK-MI),,107,103,74,120,0.0,0.0,0.0,False
+Chinese language Suicide Screening Questionnaire-Observer Rating (CL-SSQ-OR),,108,101,68,130,0.0,0.0,0.0,False
+DSM-5-TR Self-Rated Level 1 Cross-Cutting Measure (CCSM-Item-12),,109,107,47,147,0.0,0.0,0.0,False
+Brief Suicide Cognitions Scale (B-SCS),,110,109,80,121,0.0,0.0,0.0,False
+Columbia-Suicide Severity Rating Scale-Children Baseline Screening (C-SSRS),,111,106,63,133,0.0,0.0,0.0,False
+Schedule for Affective Disorders and Schizophrenia Lifetime and Anxiety disorder version,,112,106,68,137,0.0,0.0,0.0,False
+Diagnostic Interview for Genetic Studies (DIGS),,113,107,69,138,0.0,0.0,0.0,False
+Kiddie-Computerized Adaptive Test-Suicide Scale (K-CAT-SS),,114,106,71,141,0.0,0.0,0.0,False
+Mini-International Neuropsychiatric Interview (MINI) suicidality module,,115,112,57,145,0.0,0.0,0.0,False
+Death/Suicide Implicit Association Test (DS-IAT),,116,116,84,129,0.0,0.0,0.0,False
+MDRS-7 (Montgomery Asberg Depression Rating Scale),,117,114,84,140,0.0,0.0,0.0,False
+Suicide Crisis Scale (SCI),,118,113,82,135,0.0,0.0,0.0,False
+Quick Inventory of Depressive Symptomatology (QIDS),,119,113,89,138,0.0,0.0,0.0,False
+Case-finding and Help Assessment Tool (YouthCHAT),,120,121,47,150,0.0,0.0,0.0,False
+Reasons for Living - Older Adults,,121,116,85,136,0.0,0.0,0.0,False
+Child and Adolescent Needs and Strengths Mental Health (CANS-MH 3.0),,122,119,65,147,0.0,0.0,0.0,False
+Childhood Acuity of Psychiatric Illness scale (CAPI),,123,120,66,148,0.0,0.0,0.0,False
+Personality Inventory for DSM-5 (PID-5),,124,118,84,141,0.0,0.0,0.0,False
+Inventory of Depression and Anxiety Symptoms-II (IDAS-II),,125,121,63,145,0.0,0.0,0.0,False
+QIDS-SR16 (QIDS‑SR16 = a 16‑item self‑report depression severity scale covering the 9 DSM symptom domains.),,126,120,59,144,0.0,0.0,0.0,False
+A-LIFE Self-Injurious/Suicidal Behavior Scale,,127,120,83,145,0.0,0.0,0.0,False
+Patient Safety Screener-3,,128,124,55,148,0.0,0.0,0.0,False
+electronic Columbia-Suicide Severity Rating Scale (eC-SSRS),,129,125,69,148,0.0,0.0,0.0,False
+caregiver-STBs screener,,130,125,92,139,0.0,0.0,0.0,False
+International Suicide Prevention Trial (InterSePT) Scale for Suicidal Thinking (ISST),,131,124,90,137,0.0,0.0,0.0,False
+Suicide Rumination Scale (SRS),,132,126,86,140,0.0,0.0,0.0,False
+CYP-MH SAPHe Tool,,133,129,78,147,0.0,0.0,0.0,False
+Suicidal Possibility Scale,,134,130,68,149,0.0,0.0,0.0,False
+Goldbergs General Health Questionnaire (GHQ-28),,135,130,86,149,0.0,0.0,0.0,False
+Inventory of Depressive Symptoms-Clinician Rated-30 (IDSC-30),,136,129,111,145,0.0,0.0,0.0,False
+University Personality Inventory (UPI),,137,134,101,150,0.0,0.0,0.0,False
+Suicide Status Form,,138,135,100,142,0.0,0.0,0.0,False
+Short-Term Assessment of Risk and Treatability (START),,139,136,112,148,0.0,0.0,0.0,False
+MINI-KID,,140,139,97,150,0.0,0.0,0.0,False
+Korean Geriatric Suicidal Risk Scale,,141,139,103,144,0.0,0.0,0.0,False
+Suicidal Dangerousness Scale for Military Soldiers,,142,140,104,145,0.0,0.0,0.0,False
+Suicidal Imagery Questionnaire (SIQ),,143,141,105,146,0.0,0.0,0.0,False
+Suicide Resilience Inventory (SRI),,144,142,106,147,0.0,0.0,0.0,False
+Suicide Risk Screening Scale for Incarcerated Offenders (SRSSIO),,145,143,107,148,0.0,0.0,0.0,False
+Suicide Risk Scale for Medical Inpatients,,146,144,108,149,0.0,0.0,0.0,False
+Oxford Self-harm in Prison screening tool,,147,141,104,149,0.0,0.0,0.0,False
+Oxford Mental Illness and Suicide (OxMIS),,148,146,124,151,0.0,0.0,0.0,False
+Harkavy Asnis Suicide Scale,,149,149,116,150,0.0,0.0,0.0,False
+Concise Health Risk Tracking (CHRT) Scale,,150,150,117,151,0.0,0.0,0.0,False
+Structured Clinical Interview for DSM-5 Research (SCID-5-RV),,151,149,138,151,0.0,0.0,0.0,False

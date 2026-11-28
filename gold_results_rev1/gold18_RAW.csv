@@ -1,0 +1,9 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold18,studies_tool,yes,0.0,0.7062913841970365,0.0
+Gold18,tool_name,Suicide Behaviors Questionnaire–Autism Spectrum Conditions (SBQ-ASC),1.0,0.7271487379888231,1.0
+Gold18,tool_type,assessment,1.0,0.721977916888572,1.0
+Gold18,outcome_summary,"The study found that feelings of entrapment significantly mediated the relationship between defeat and suicidal ideation in autistic adults. This indicates that when individuals feel defeated, they are more likely to experience entrapment, which increases suicidal thoughts. While camouflaging and intolerance of uncertainty were associated with suicidal ideation, they did not moderate the relationship between defeat and entrapment. The findings emphasize the need for targeted interventions for suicide prevention in the autistic community.",0.6666666666666666,0.7854053491526388,1.0
+Gold18,clinical_setting,mental health care for autistic individuals,1.0,0.7462075002462286,1.0
+Gold18,demographics_summary,"The participants in the study were predominantly adults aged between 18 and 63 years, with a mean age of 32.14 years. The gender distribution was roughly equal, although more females participated. Nearly 70% of participants had A-Level qualifications or above, indicating a cognitively able group. The study did not measure socioeconomic status, which is an important factor related to suicide risk.",1.0,0.8206506066745881,1.0
+Gold18,population_size,247,1.0,0.7487299311150716,0.0
+Gold18,population_text,247 data sets used in the final analysis,1.0,0.7470674011590063,1.0

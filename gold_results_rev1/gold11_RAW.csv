@@ -1,0 +1,12 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold11,studies_tool,yes,0.0,0.7191073810723868,0.0
+Gold11,tool_name,Suicidal Behaviors Questionnaire-Revised (SBQ-R),1.0,0.7364836156713169,1.0
+Gold11,tool_type,assessment,1.0,0.7189969694207817,1.0
+Gold11,outcome_summary,"The study identifies significant predictors of mental health issues, particularly gender identity and sexual orientation. The inclusion of DHEQ factors improved the model's explanatory power, indicating that gender expression and family rejection influence mental health outcomes. There are significant correlations between suicidal behaviors and depression, highlighting the overlap between these issues. The findings suggest a need for a multifaceted approach to address mental health in LGBTQ+ populations.",0.75,0.7552084985329905,1.0
+Gold11,clinical_setting,clinical settings,0.0,0.8357173411219753,1.0
+Gold11,demographics_summary,"The study included 509 LGBTQ+ identifying adults aged 18 to 60 years, with a mean age of 29.70 years. The gender identity breakdown shows 33.3% cisgender women, 43.0% cisgender men, 2.6% trans women, 8.4% trans men, and 12.6% non-binary/other. In terms of sexual orientation, 12.4% identified as lesbian, 39.6% as gay, and 39.5% as bisexual. The majority of participants were Caucasian (86.2%) and resided in urban areas (83%).",1.0,0.8363547817020202,1.0
+Gold11,location,Spain,1.0,0.7434781982804148,1.0
+Gold11,duration_value,21900,0.0,0.7824360068876159,0.0
+Gold11,duration_text,March - May 2021,1.0,0.7393507982739725,1.0
+Gold11,population_size,509,1.0,0.748895878811146,1.0
+Gold11,population_text,509 LGBTQ+ adults aged 18 to 60 years,1.0,0.7488074237398277,1.0

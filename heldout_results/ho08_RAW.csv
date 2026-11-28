@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO08,studies_tool,yes,0.0,0.7061782376013233,0.0
+HO08,tool_name,Columbia Suicide Severity Rating Scale (C-SSRS),1.0,0.6953412606905071,1.0
+HO08,tool_type,screening,1.0,0.7302204738859274,1.0
+HO08,outcome_summary,"The study found that integrating face-to-face screening using the Columbia Suicide Severity Rating Scale (C-SSRS) with the Vanderbilt Suicide Attempt and Ideation Likelihood (VSAIL) model improved the prediction of suicide attempts (SA) and suicidal ideation (SI). Ensemble models combining both approaches showed higher AUROC and AUPR values compared to individual models. Sensitivity and positive predictive value (PPV) were also higher in ensemble methods, indicating better identification of at-risk individuals. This integration can enhance the accuracy of suicide risk detection in clinical settings.",0.8,0.7879631102039033,0.6
+HO08,clinical_setting,"inpatient settings, ambulatory surgical settings, emergency department settings",1.0,0.797991092067332,1.0
+HO08,demographics_summary,"The study included 83,394 patients with a mean age of 51.2 years (SD 20.6). The sample consisted of 63,820 females (53%) and 56,563 males (47%), with 15 individuals classified as 'unknown'. Racially, 21,542 identified as Black (18%), 91,315 as White (76%), and 6,138 as Other. There was a significant gender imbalance and a predominance of White individuals.",0.7333333333333333,0.8363547817020202,1.0
+HO08,location,USA,0.0,0.7364339020282822,1.0
+HO08,duration_value,459,0.0,0.7422237649470267,0.0
+HO08,duration_text,June 2019 - September 2020,1.0,0.785920355442752,1.0
+HO08,population_size,83394,0.0,0.7566557793159281,1.0
+HO08,population_text,"N=83,394 patients",1.0,0.7754229802784933,1.0
+HO08,medical_conditions,"psychiatric conditions, mental health disorders, depression, anxiety, bipolar disorder",1.0,0.8347051321537996,1.0

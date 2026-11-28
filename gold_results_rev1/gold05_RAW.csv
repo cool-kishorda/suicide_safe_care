@@ -1,0 +1,25 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold05,studies_tool,yes,0.0,0.7062913841970365,0.0
+Gold05,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6952757025534922,1.0
+Gold05,tool_type,screening,0.0,0.7302493093582355,1.0
+Gold05,outcome_summary,"The study found that the within-person model for predicting suicidality based on acoustic voice characteristics achieved an accuracy of 79.2%, outperforming the between-person model, which had an accuracy of 69%. The within-person model demonstrated a sensitivity of 68.2% and specificity of 83.6%, indicating a better ability to predict worsening suicidality. The findings suggest that personalized approaches are more effective in assessing suicide risk and support the development of clinical decision support systems utilizing automated voice analysis.",1.0,0.7724421415979345,1.0
+Gold05,clinical_setting,primary care and telemedicine,0.5,0.7439547669941912,1.0
+Gold05,demographics_summary,"The study included a total of 104 participants diagnosed with mood disorders, with a majority being female (76%). The mean age of participants was 34.70 years for those at low risk of suicide and 28.53 years for those at high risk. Additionally, 14.4% of participants had a history of attempting suicide.",1.0,0.7986965256778985,1.0
+Gold05,location,South Korea,1.0,0.770682891317685,0.0
+Gold05,duration_value,1140,0.0,0.7422048948114854,0.0
+Gold05,duration_text,12 months,1.0,0.7546505321690343,1.0
+Gold05,population_size,104,1.0,0.7488782774193102,1.0
+Gold05,population_text,N=104 participants diagnosed with mood disorders,1.0,0.7368520930790243,1.0
+Gold05,medical_conditions,"mood disorders, bipolar disorder, major depressive disorder",1.0,0.7872425366082617,1.0
+Gold05,studies_tool,yes,0.0,0.727122062659319,0.0
+Gold05,tool_name,Scale for Suicide Ideation (SSI),1.0,0.7125044659962945,1.0
+Gold05,tool_type,screening,0.0,0.713730066214393,1.0
+Gold05,outcome_summary,"The study found that the within-person model for predicting suicidality based on acoustic voice characteristics achieved an accuracy of 79.2%, outperforming the between-person model, which had an accuracy of 69%. The within-person model demonstrated a sensitivity of 68.2% and specificity of 83.6%, indicating a better ability to predict worsening suicidality. The findings suggest that personalized approaches are more effective in assessing suicide risk and support the development of clinical decision support systems utilizing automated voice analysis.",1.0,0.77149829663866,1.0
+Gold05,clinical_setting,primary care and telemedicine,0.5,0.7350419310116925,1.0
+Gold05,demographics_summary,"The study included a total of 104 participants diagnosed with mood disorders, with a majority being female (76%). The mean age of participants was 34.70 years for those at low risk of suicide and 28.53 years for those at high risk. Additionally, 14.4% of participants had a history of attempting suicide.",1.0,0.7988054573400204,1.0
+Gold05,location,South Korea,1.0,0.769458164378264,1.0
+Gold05,duration_value,1140,0.0,0.7420433796929736,0.0
+Gold05,duration_text,12 months,1.0,0.754640154331147,1.0
+Gold05,population_size,104,1.0,0.7486972749156133,1.0
+Gold05,population_text,N=104 participants diagnosed with mood disorders,1.0,0.7368520930790243,1.0
+Gold05,medical_conditions,"mood disorders, bipolar disorder, major depressive disorder",1.0,0.7887610186888555,1.0

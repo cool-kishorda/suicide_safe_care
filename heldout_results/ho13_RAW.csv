@@ -1,0 +1,11 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO13,studies_tool,yes,0.0,0.7189335976447351,1.0
+HO13,tool_name,Beck Scale,0.0,0.7304732369240684,1.0
+HO13,tool_type,screening,1.0,0.7185020431288204,1.0
+HO13,outcome_summary,"The GCN model achieved a high precision of 92.68% and a macro-F1 score of 60.56%, indicating strong performance in detecting suicidal ideation. The model's stability across different training sizes suggests robustness for practical applications. Compared to traditional models like Logistic Regression and Decision Trees, the GCN outperformed in recall metrics, crucial for identifying individuals with high suicidal ideation. The study highlights the potential for automated methods to facilitate early detection and intervention in mental health.",0.875,0.7635853695725582,0.6666666666666666
+HO13,clinical_setting,mental health assessments for adolescents and young adults,1.0,0.7325821732456773,1.0
+HO13,demographics_summary,"The study involved 806 participants from primary and secondary schools in Shaanxi Province, China. There were 392 males and 414 females, indicating a relatively balanced gender distribution. The participants are likely school-aged children and adolescents.",1.0,0.8004265806723457,0.5
+HO13,location,"Shaanxi Province, China",1.0,0.7774289318441184,1.0
+HO13,population_size,806,1.0,0.7488782774193102,1.0
+HO13,population_text,"806 primary and middle school students from Shaanxi Province, China",0.6666666666666666,0.7456169568613897,1.0
+HO13,medical_conditions,"depressive disorders, schizophrenia",1.0,0.8036443586262331,1.0

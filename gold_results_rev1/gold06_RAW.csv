@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold06,studies_tool,yes,0.0,0.7062913841970365,0.0
+Gold06,tool_name,Proxy Mental Wellness Tool-3 (mwTool-3-proxy),1.0,0.7896865329492532,1.0
+Gold06,tool_type,screening,1.0,0.730204195225223,1.0
+Gold06,outcome_summary,"The mwTool-3-proxy demonstrated high sensitivity for detecting mental health disorders, with an overall sensitivity of 73.01%. Specific sensitivities were reported at 79.07% for household members and 74.76% for relatives. While effective in identifying individuals needing further assessment, the tool had lower specificity, ranging from 32.1% to 55.4%, leading to potential false positives. The study suggests that the tool could enhance early mental health case detection in community settings, although further research is needed on its cultural acceptability.",1.0,0.7656165213914313,1.0
+Gold06,clinical_setting,community and clinic-based settings,1.0,0.7971929752901813,1.0
+Gold06,demographics_summary,"The study included a total sample size of 458 individuals from South Africa and Mozambique. The mean age of participants from South Africa is 37.1 years, while for Mozambique it is 30.6 years, indicating an older average in South Africa. The age range spans from 18 to 78 years, suggesting diverse representation. Gender distribution shows 39.2% male and 60.8% female in South Africa, while Mozambique has 33.5% male and 66.5% female.",1.0,0.805236453292153,0.2
+Gold06,location,South Africa and Mozambique,1.0,0.7441713485270093,1.0
+Gold06,duration_value,120,0.0,0.7420433796929736,0.0
+Gold06,duration_text,"December 5-12, 2018; February-May 2022",1.0,0.743970327203874,1.0
+Gold06,population_size,458,1.0,0.7488704233914514,1.0
+Gold06,population_text,N=458 participants,1.0,0.7696628102482285,1.0
+Gold06,medical_conditions,"Any Disorder, Common Mental Disorder (CMD), Alcohol Use Disorder (AUD), Substance Use Disorder (SUD), Severe Mental Disorder (SMD), Suicide Risk (SR)",1.0,0.7918773560759966,1.0

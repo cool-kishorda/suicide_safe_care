@@ -1,0 +1,11 @@
+# Everything under data/ is local working material, except the public analysis data below.
+*
+!.gitignore
+!registry/
+!registry/**
+!inputs/
+!inputs/**
+!outputs/
+!outputs/**
+!corpus/
+!corpus/**

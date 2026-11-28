@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO23,studies_tool,yes,0.0,0.7062913841970365,0.0
+HO23,tool_name,Mental Health Screening Tool for Suicide Risk (MHS-S),1.0,0.7466272602990927,1.0
+HO23,tool_type,screening,1.0,0.7127050257723494,1.0
+HO23,outcome_summary,"The study found that depressive symptoms were stable over time, with higher levels at one time predicting higher levels later. Increased participation in daily activities was associated with reduced depressive symptoms, while anxiety levels also showed stability and were negatively influenced by daily activities. Overall well-being was moderate, with stress levels low and a trend of decreasing depressive and anxiety symptoms over the study period.",0.6666666666666666,0.7828119843223603,0.75
+HO23,clinical_setting,"various clinical environments including mental health clinics, primary care settings, community health centers, hospitals, and research settings",0.2,0.8211569909329394,1.0
+HO23,demographics_summary,"The participants in the study are well-educated, with a significant majority holding undergraduate degrees (406, 69.28%). The average age is 46.80 years, indicating a mature sample. Gender distribution is nearly balanced, with 295 males (50.3%) and 291 females (49.7%). Most participants are married (360, 61.43%), suggesting a stable marital status within the sample.",1.0,0.8388650266023562,0.75
+HO23,location,South Korea,1.0,0.7707173539161771,1.0
+HO23,duration_value,210,0.0,0.7342874820425959,1.0
+HO23,duration_text,"September 1-8, 2020; December 16-23, 2020; April 19-28, 2021",1.0,0.7452029644015299,1.0
+HO23,population_size,586,1.0,0.7487793679615343,1.0
+HO23,population_text,N=586 participants,1.0,0.7695605875279098,1.0
+HO23,medical_conditions,"depressive symptoms, anxiety, suicidality",1.0,0.7863407872560932,1.0

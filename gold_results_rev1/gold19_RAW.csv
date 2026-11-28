@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold19,studies_tool,yes,0.0,0.7189335976447351,0.0
+Gold19,tool_name,Nurses' Global Assessment of Suicide Risk (NGASR),1.0,0.7070609414384187,1.0
+Gold19,tool_type,assessment,1.0,0.7247301009719992,1.0
+Gold19,outcome_summary,"The study concluded that the Spanish version of the Nurses' Global Assessment of Suicide Risk (NGASR) is a reliable and valid tool for assessing suicide risk in young, nonclinical populations. It demonstrated high reliability with a Kuder-Richardson Index of 0.83 and strong correlations with established measures of depression and suicidal behavior. Limitations included a lack of gender equity and a small sample size, which may affect generalizability. Future research should aim to include more diverse populations and conduct confirmatory factor analysis.",1.0,0.788756271880597,0.7142857142857143
+Gold19,clinical_setting,clinical settings,1.0,0.859024306868167,0.5
+Gold19,demographics_summary,"The participants in the study consisted of 151 university students with a mean age of 22.83 years, ranging from 19 to 51 years. The demographic breakdown included 35 females (23.2%) and 116 males (76.8%). Most participants were single (69.5%) and a significant portion reported health problems (36.4%).",1.0,0.8363917793452741,0.6666666666666666
+Gold19,location,Spain,1.0,0.7503381896569721,1.0
+Gold19,duration_value,30660,0.0,0.7824360068876159,0.0
+Gold19,duration_text,May 2022 - May 2023,1.0,0.7756930870526939,1.0
+Gold19,population_size,181,1.0,0.7409376679467456,1.0
+Gold19,population_text,151 university students and 30 mental health experts,1.0,0.7377618758586271,1.0
+Gold19,medical_conditions,"mental health problems, history of mental health issues, depression",1.0,0.7812567074520401,1.0

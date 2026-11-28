@@ -1,0 +1,29 @@
+{
+  "version": "v1",
+  "date": "2026-11-27",
+  "source_file": "Additional_file_3_LOINC_151_Suicide_Tools.xlsx",
+  "source_sha256": "3808f28ba748404e92b42e4b9cf26d3e8ad361e16b820a380da267ada4db391b",
+  "definition": "Suicide screening and/or assessment instruments (domain expert's final verdict)",
+  "instruments": 151,
+  "records": 558,
+  "scope_counts": {
+    "suicide-specific": 95,
+    "comprehensive mental health tool (suicide-related item/subscale)": 56
+  },
+  "pipeline_tools": 194,
+  "outcomes": {
+    "retained": 146,
+    "removed": 42,
+    "renamed": 5,
+    "merged": 1
+  },
+  "removed_records": 52,
+  "expert_signoff": {
+    "date": "2026-11-27",
+    "by": "domain expert (co-author)",
+    "workbook": "Registry_SignOff_v1.xlsx",
+    "removal_reasons_agreed": 11,
+    "removal_reasons_changed": 4,
+    "names_corrected": 2
+  }
+}

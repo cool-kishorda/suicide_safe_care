@@ -1,0 +1,49 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO09,studies_tool,yes,0.0,0.7191073810723868,0.0
+HO09,tool_name,Columbia Suicide Severity Rating Scale (C-SSRS),1.0,0.6953412606905071,1.0
+HO09,tool_type,assessment,1.0,0.7243061265976509,1.0
+HO09,outcome_summary,"The study found that patients with multiple suicide attempts exhibited greater severity of symptoms compared to those with a single attempt, particularly in suicidal behaviors. The Columbia Suicide Severity Rating Scale indicated significant differences in suicidal ideation, with the reattempt group showing greater severity. The findings suggest that understanding the interconnectedness of symptoms can help tailor interventions effectively. Overall, the study emphasizes the importance of considering both clinical and psychosocial factors in suicide prevention efforts.",1.0,0.7865363593705503,1.0
+HO09,clinical_setting,"psychiatric hospitals, emergency departments, therapeutic settings, research studies, community health programs",0.4,0.7836476657579744,1.0
+HO09,demographics_summary,"The study included a total sample of 1043 individuals, with a mean age of 40.29 years. The sample consisted of 28.1% males and 71.9% females, with 75% identifying as Spanish. Participants had diverse educational backgrounds and employment statuses.",1.0,0.8489444178749989,1.0
+HO09,location,Spain,1.0,0.7289566287008064,1.0
+HO09,duration_value,821,0.0,0.7420433796929736,0.0
+HO09,duration_text,December 2020 - March 2023,1.0,0.7775522115417361,1.0
+HO09,population_size,1043,1.0,0.7488294087090235,1.0
+HO09,population_text,N=1043 patients admitted due to a suicide attempt,1.0,0.7496727506249957,1.0
+HO09,medical_conditions,"Psychiatric Disorders, Substance Abuse, Psychiatric Symptomatology, Impulsivity, Childhood Trauma",1.0,0.7769310578989698,1.0
+HO09,studies_tool,yes,0.0,0.720396690108447,0.0
+HO09,tool_name,Acquired Capability for Suicide Scale Fearlessness About Death (ACSS-FAD),1.0,0.7014854657725241,1.0
+HO09,tool_type,assessment,1.0,0.716971808645158,1.0
+HO09,outcome_summary,"The study found that patients with multiple suicide attempts exhibited greater severity of symptoms compared to those with a single attempt, particularly in suicidal behaviors. The Columbia Suicide Severity Rating Scale indicated significant differences in suicidal ideation, with the reattempt group showing greater severity. The findings suggest that understanding the interconnectedness of symptoms can help tailor interventions effectively. Overall, the study emphasizes the importance of considering both clinical and psychosocial factors in suicide prevention efforts.",0.8333333333333334,0.7778869179120961,1.0
+HO09,clinical_setting,"psychiatric hospitals, emergency departments, therapeutic settings, research studies, community health programs",0.4,0.7781145903016605,1.0
+HO09,demographics_summary,"The study included a total sample of 1043 individuals, with a mean age of 40.29 years. The sample consisted of 28.1% males and 71.9% females, with 75% identifying as Spanish. Participants had diverse educational backgrounds and employment statuses.",1.0,0.8491772951683565,1.0
+HO09,location,Spain,1.0,0.748005237703865,1.0
+HO09,duration_value,821,0.0,0.7422048948114854,0.0
+HO09,duration_text,December 2020 - March 2023,1.0,0.7793325049632079,1.0
+HO09,population_size,1043,1.0,0.7513417176765321,1.0
+HO09,population_text,N=1043 patients admitted due to a suicide attempt,1.0,0.7497994630909353,1.0
+HO09,medical_conditions,"Psychiatric Disorders, Substance Abuse, Psychiatric Symptomatology, Impulsivity, Childhood Trauma",1.0,0.7770566196219497,1.0
+HO09,studies_tool,yes,0.0,0.7191966738765244,0.0
+HO09,tool_name,Childhood Trauma Questionnaire (CTQ-SF),1.0,0.734098144362864,1.0
+HO09,tool_type,assessment,1.0,0.7217571967865147,1.0
+HO09,outcome_summary,"The study found that patients with multiple suicide attempts exhibited greater severity of symptoms compared to those with a single attempt, particularly in suicidal behaviors. The Columbia Suicide Severity Rating Scale indicated significant differences in suicidal ideation, with the reattempt group showing greater severity. The findings suggest that understanding the interconnectedness of symptoms can help tailor interventions effectively. Overall, the study emphasizes the importance of considering both clinical and psychosocial factors in suicide prevention efforts.",0.8333333333333334,0.7865935152508595,1.0
+HO09,clinical_setting,"psychiatric hospitals, emergency departments, therapeutic settings, research studies, community health programs",0.4,0.7679715215276174,1.0
+HO09,demographics_summary,"The study included a total sample of 1043 individuals, with a mean age of 40.29 years. The sample consisted of 28.1% males and 71.9% females, with 75% identifying as Spanish. Participants had diverse educational backgrounds and employment statuses.",1.0,0.8489444178749989,1.0
+HO09,location,Spain,1.0,0.7444315638155276,1.0
+HO09,duration_value,821,0.0,0.7422355279161206,0.0
+HO09,duration_text,December 2020 - March 2023,1.0,0.7744650921686057,1.0
+HO09,population_size,1043,1.0,0.7488782774193102,1.0
+HO09,population_text,N=1043 patients admitted due to a suicide attempt,1.0,0.7497011927651266,1.0
+HO09,medical_conditions,"Psychiatric Disorders, Substance Abuse, Psychiatric Symptomatology, Impulsivity, Childhood Trauma",1.0,0.7801790936982752,1.0
+HO09,studies_tool,yes,0.0,0.7233309075569183,0.0
+HO09,tool_name,Brief Symptom Inventory (BSI),1.0,0.7344353275849129,1.0
+HO09,tool_type,assessment,1.0,0.7119555834412297,1.0
+HO09,outcome_summary,"The study found that patients with multiple suicide attempts exhibited greater severity of symptoms compared to those with a single attempt, particularly in suicidal behaviors. The Columbia Suicide Severity Rating Scale indicated significant differences in suicidal ideation, with the reattempt group showing greater severity. The findings suggest that understanding the interconnectedness of symptoms can help tailor interventions effectively. Overall, the study emphasizes the importance of considering both clinical and psychosocial factors in suicide prevention efforts.",0.8333333333333334,0.7865508173097542,1.0
+HO09,clinical_setting,"psychiatric hospitals, emergency departments, therapeutic settings, research studies, community health programs",0.4,0.7806207630166525,1.0
+HO09,demographics_summary,"The study included a total sample of 1043 individuals, with a mean age of 40.29 years. The sample consisted of 28.1% males and 71.9% females, with 75% identifying as Spanish. Participants had diverse educational backgrounds and employment statuses.",1.0,0.8421320361582841,1.0
+HO09,location,Spain,1.0,0.748584766299353,1.0
+HO09,duration_value,821,0.0,0.7422048948114854,0.0
+HO09,duration_text,December 2020 - March 2023,1.0,0.7785375654614288,1.0
+HO09,population_size,1043,1.0,0.7487793679615343,1.0
+HO09,population_text,N=1043 patients admitted due to a suicide attempt,1.0,0.7496727506249957,1.0
+HO09,medical_conditions,"Psychiatric Disorders, Substance Abuse, Psychiatric Symptomatology, Impulsivity, Childhood Trauma",1.0,0.7770084177654256,1.0

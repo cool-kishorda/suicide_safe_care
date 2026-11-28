@@ -1,0 +1,19 @@
+﻿Measure,development (20 gold),held-out (30)
+documents,20,30
+measurements,1512,956
+faithfulness,0.721,0.675
+faithfulness_descriptive,0.872,0.835
+answer_relevancy,0.753,0.744
+context_recall,0.829,0.78
+agreement: studies_tool (filtered),17/20,24/30
+agreement: tool_name (filtered),12/20,20/30
+agreement: tool_type (filtered),12/20,22/30
+agreement: location (filtered),15/20,16/30
+agreement: duration_value (filtered),5/20,19/30
+agreement: population_size (filtered),10/14,16/17
+semantic similarity: clinical_setting (mean; above chance p95),0.49; 5/20,0.33; 7/30
+semantic similarity: demographics_summary (mean; above chance p95),0.58; 11/20,0.51; 15/30
+semantic similarity: duration_text (mean; above chance p95),0.37; 4/20,0.28; 8/30
+semantic similarity: population_text (mean; above chance p95),0.49; 9/20,0.46; 13/30
+semantic similarity: medical_conditions (mean; above chance p95),0.47; 4/20,0.50; 12/30
+semantic similarity: outcome_summary (mean; above chance p95),0.70; 16/20,0.46; 15/30

@@ -1,0 +1,25 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold04,studies_tool,yes,0.0,0.7188297859148374,0.0
+Gold04,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.7008948674070887,1.0
+Gold04,tool_type,screening,0.0,0.7302150476656925,1.0
+Gold04,outcome_summary,"The risk algorithm demonstrated superior performance in identifying individuals who attempted suicide, correctly identifying a mean of 50.7% compared to 36.5% by the screening method. It uniquely identified 127% more youths who attempted suicide, suggesting a broader range of at-risk patients. Patients identified by the algorithm had a higher median number of previous medical encounters and diagnoses. While the algorithm was more effective in identification, the timing of attempts did not differ significantly across methods.",0.8888888888888888,0.7484041444951971,1.0
+Gold04,clinical_setting,emergency departments,1.0,0.747297795802672,1.0
+Gold04,demographics_summary,"The demographics of participants include a significant majority of females in the suicide attempt group at 70.9%, while males account for 29.1%. The median age for both groups is similar, with the attempt group at 14.5 years and the non-attempt group at 14.2 years. Racially, Black individuals represent 13.9% of the attempt group, and White individuals show a higher percentage of attempts at 47.7%. Socioeconomic factors are also highlighted, with 62.0% of those who attempted suicide being on Medicaid or Medicare.",1.0,0.80272325324959,1.0
+Gold04,location,northeastern United States,1.0,0.7537492670739177,1.0
+Gold04,duration_value,6570,0.0,0.7823605374761771,0.0
+Gold04,duration_text,"September 1, 2019 - August 31, 2021",1.0,0.7580643032709541,1.0
+Gold04,population_size,19653,1.0,0.7612228150661359,1.0
+Gold04,population_text,"N=19,653 patients aged 10 to 18 years",1.0,0.7530204166461841,1.0
+Gold04,medical_conditions,"Major Depressive Disorder, Anxiety Disorders, emotional disturbances, personal risk factors, prior suicide attempts",1.0,0.7776327647949891,0.4
+Gold04,studies_tool,yes,0.0,0.7271220626593191,0.0
+Gold04,tool_name,Columbia–Suicide Severity Rating Scale (C–SSRS),0.5,0.7096488773485371,1.0
+Gold04,tool_type,screening,0.0,0.7301558221854106,1.0
+Gold04,outcome_summary,"The risk algorithm demonstrated superior performance in identifying individuals who attempted suicide, correctly identifying a mean of 50.7% compared to 36.5% by the screening method. It uniquely identified 127% more youths who attempted suicide, suggesting a broader range of at-risk patients. Patients identified by the algorithm had a higher median number of previous medical encounters and diagnoses. While the algorithm was more effective in identification, the timing of attempts did not differ significantly across methods.",0.8888888888888888,0.7484041444951971,1.0
+Gold04,clinical_setting,emergency departments,1.0,0.7378812304671363,1.0
+Gold04,demographics_summary,"The demographics of participants include a significant majority of females in the suicide attempt group at 70.9%, while males account for 29.1%. The median age for both groups is similar, with the attempt group at 14.5 years and the non-attempt group at 14.2 years. Racially, Black individuals represent 13.9% of the attempt group, and White individuals show a higher percentage of attempts at 47.7%. Socioeconomic factors are also highlighted, with 62.0% of those who attempted suicide being on Medicaid or Medicare.",1.0,0.8027145317780583,1.0
+Gold04,location,northeastern United States,1.0,0.7561100499236728,1.0
+Gold04,duration_value,6570,0.0,0.7824162994797346,0.0
+Gold04,duration_text,"September 1, 2019 - August 31, 2021",1.0,0.7582768110586676,1.0
+Gold04,population_size,19653,1.0,0.7624718566793929,1.0
+Gold04,population_text,"N=19,653 patients aged 10 to 18 years",1.0,0.753810347141919,1.0
+Gold04,medical_conditions,"Major Depressive Disorder, Anxiety Disorders, emotional disturbances, personal risk factors, prior suicide attempts",1.0,0.7950616170851568,0.4

@@ -1,0 +1,25 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO15,studies_tool,yes,0.0,0.7191073810723868,0.0
+HO15,tool_name,Inventory of Depressive Symptoms-Clinician Rated-30 (IDSC-30),1.0,0.7604731957713197,1.0
+HO15,tool_type,assessment,1.0,0.7169671658890477,1.0
+HO15,outcome_summary,"The study suggests that the emma application is a promising tool for increasing awareness and addressing suicidal thoughts and behaviors among high-risk populations. Completion rates for daily ecological momentary assessments (EMAs) were high, particularly among patients with suicidal ideation and/or depression, with a mean completion rate of 0.83. Participants reported a mean satisfaction score of 6.92, indicating a willingness to recommend the app. However, limitations included a non-randomized sample and a dropout rate after the first month, which may affect long-term analysis.",1.0,0.783780727975724,1.0
+HO15,clinical_setting,mental health,1.0,0.7487361305300859,1.0
+HO15,demographics_summary,"The demographics of participants are not explicitly detailed, but the study involved a total of 100 recruited patients, with 75 completing at least one Ecological Momentary Assessment (EMA). Variables analyzed included sex, depression severity, suicidal ideation, and various psychiatric disorders. The study aimed to avoid socio-economic biases, indicating an awareness of diverse backgrounds.",1.0,0.0,0.75
+HO15,location,France,1.0,0.7391619168816924,1.0
+HO15,duration_value,611,0.0,0.7420433796929736,0.0
+HO15,duration_text,May 2018 - January 2020,1.0,0.7650577855212495,1.0
+HO15,population_size,100,1.0,0.7486279687630932,1.0
+HO15,population_text,100 patients at high risk of suicide,1.0,0.7518019720214708,1.0
+HO15,medical_conditions,"major depressive disorder, bipolar disorder, anxiety disorders, suicidal ideation, suicide attempt",0.6,0.8065524189166138,1.0
+HO15,studies_tool,yes,0.0,0.7165652737450912,0.0
+HO15,tool_name,Columbia–Suicide Severity Rating Scale (CSSRS),1.0,0.6997381368868543,1.0
+HO15,tool_type,assessment,1.0,0.719337410531403,1.0
+HO15,outcome_summary,"The study suggests that the emma application is a promising tool for increasing awareness and addressing suicidal thoughts and behaviors among high-risk populations. Completion rates for daily ecological momentary assessments (EMAs) were high, particularly among patients with suicidal ideation and/or depression, with a mean completion rate of 0.83. Participants reported a mean satisfaction score of 6.92, indicating a willingness to recommend the app. However, limitations included a non-randomized sample and a dropout rate after the first month, which may affect long-term analysis.",1.0,0.7804256006608372,1.0
+HO15,clinical_setting,mental health,1.0,0.7460291524736302,0.5
+HO15,demographics_summary,"The demographics of participants are not explicitly detailed, but the study involved a total of 100 recruited patients, with 75 completing at least one Ecological Momentary Assessment (EMA). Variables analyzed included sex, depression severity, suicidal ideation, and various psychiatric disorders. The study aimed to avoid socio-economic biases, indicating an awareness of diverse backgrounds.",1.0,0.0,0.75
+HO15,location,France,1.0,0.744303321032907,1.0
+HO15,duration_value,611,0.0,0.7421921105330905,0.0
+HO15,duration_text,May 2018 - January 2020,1.0,0.7650076807987783,1.0
+HO15,population_size,100,1.0,0.7487793679615343,1.0
+HO15,population_text,100 patients at high risk of suicide,1.0,0.7518435423222933,1.0
+HO15,medical_conditions,"major depressive disorder, bipolar disorder, anxiety disorders, suicidal ideation, suicide attempt",0.6,0.8172355563615374,0.7142857142857143

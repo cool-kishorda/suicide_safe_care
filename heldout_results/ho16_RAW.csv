@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO16,studies_tool,yes,0.0,0.7061231946428791,1.0
+HO16,tool_name,Columbia-Suicide Severity Rating Scale (CSSRS),1.0,0.6997381368868543,1.0
+HO16,tool_type,assessment,0.0,0.7222312414138018,1.0
+HO16,outcome_summary,"The study found a significant reduction in MADRS scores, with a mean change of -24.00 points (76.3% reduction from baseline) at week 3, which was statistically significant (p < .001). Effects remained stable at week 12, indicating sustained antidepressant effects. Secondary outcomes, including QIDS-SR and Q-LES-Q-SF, also showed significant improvements over time. No significant changes were observed in mania or suicidality measures, suggesting psilocybin treatment did not exacerbate these issues.",1.0,0.7806624236778079,1.0
+HO16,clinical_setting,clinical trial setting,1.0,0.7808475585870918,1.0
+HO16,demographics_summary,"The study included 15 individuals with a mean age of 37.8 years. Among the participants, 60% were female and 40% were male. Ethnically, 80% identified as White, while 20% were from non-White backgrounds. The mean age at the onset of bipolar II disorder was 29.1 years.",1.0,0.80266242267747,1.0
+HO16,location,USA,0.0,0.7302722245783994,1.0
+HO16,duration_value,84,0.0,0.7421921105330905,0.0
+HO16,duration_text,12 weeks,1.0,0.7570816420612054,1.0
+HO16,population_size,15,1.0,0.7488704233914514,1.0
+HO16,population_text,15 participants with treatment-resistant bipolar II disorder currently experiencing a major depressive episode,1.0,0.721239623080506,1.0
+HO16,medical_conditions,"bipolar II disorder, major depressive episode, treatment-resistant depression",1.0,0.8314574355677292,1.0

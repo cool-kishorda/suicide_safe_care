@@ -1,0 +1,25 @@
+stage,field,method,n_compared,n_agree,pct_agree,n_not_comparable,cohen_kappa,kappa_95ci,gwet_ac1,ac1_95ci,mean_jaccard,semantic_mean,semantic_median,semantic_min,chance_baseline_mean,chance_baseline_p95,n_above_baseline_p95
+original,studies_tool,exact (yes/no),20,15.0,75.0,0,0.219,"(0.0, 0.634)",0.649,"(0.252, 0.89)",,,,,,,
+original,tool_name,abbreviation Jaccard,20,15.0,75.0,0,,,,,0.716,0.829,0.832,0.574,0.469,0.706,18.0
+original,tool_type,category,20,15.0,75.0,0,0.679,"(0.443, 0.91)",0.713,"(0.481, 0.934)",,0.623,0.618,0.207,0.371,0.679,6.0
+original,clinical_setting,semantic similarity,0,,,20,,,,,,0.788,0.825,0.351,0.337,0.574,17.0
+original,demographics_summary,semantic similarity,0,,,20,,,,,,0.695,0.744,0.382,0.411,0.587,17.0
+original,location,country-set Jaccard,20,17.0,85.0,0,,,,,0.932,0.705,0.711,0.422,0.313,0.606,13.0
+original,duration_value,months (within 10% or 1 month),20,15.0,75.0,0,,,,,,,,,,,
+original,duration_text,semantic similarity,0,,,20,,,,,,0.583,0.582,0.351,0.348,0.55,11.0
+original,population_size,integer N (within 5%),20,17.0,85.0,0,,,,,,,,,,,
+original,population_text,semantic similarity,0,,,20,,,,,,0.694,0.757,0.322,0.327,0.504,17.0
+original,medical_conditions,semantic similarity,0,,,20,,,,,,0.746,0.782,0.533,0.561,0.742,11.0
+original,outcome_summary,semantic similarity,0,,,20,,,,,,0.77,0.782,0.572,0.438,0.598,19.0
+after annotator-1 clarifications,studies_tool,exact (yes/no),20,17.0,85.0,0,0.583,"(0.0, 1.0)",0.77,"(0.463, 1.0)",,,,,,,
+after annotator-1 clarifications,tool_name,abbreviation Jaccard,20,15.0,75.0,0,,,,,0.716,0.829,0.832,0.574,0.469,0.706,18.0
+after annotator-1 clarifications,tool_type,category,20,15.0,75.0,0,0.679,"(0.443, 0.91)",0.713,"(0.481, 0.934)",,0.623,0.618,0.207,0.371,0.679,6.0
+after annotator-1 clarifications,clinical_setting,semantic similarity,0,,,20,,,,,,0.788,0.825,0.351,0.337,0.574,17.0
+after annotator-1 clarifications,demographics_summary,semantic similarity,0,,,20,,,,,,0.695,0.744,0.382,0.411,0.587,17.0
+after annotator-1 clarifications,location,country-set Jaccard,20,17.0,85.0,0,,,,,0.932,0.705,0.711,0.422,0.313,0.606,13.0
+after annotator-1 clarifications,duration_value,months (within 10% or 1 month),20,15.0,75.0,0,,,,,,,,,,,
+after annotator-1 clarifications,duration_text,semantic similarity,0,,,20,,,,,,0.583,0.582,0.351,0.348,0.55,11.0
+after annotator-1 clarifications,population_size,integer N (within 5%),20,17.0,85.0,0,,,,,,,,,,,
+after annotator-1 clarifications,population_text,semantic similarity,0,,,20,,,,,,0.694,0.757,0.322,0.327,0.504,17.0
+after annotator-1 clarifications,medical_conditions,semantic similarity,0,,,20,,,,,,0.746,0.782,0.533,0.561,0.742,11.0
+after annotator-1 clarifications,outcome_summary,semantic similarity,0,,,20,,,,,,0.77,0.782,0.572,0.438,0.598,19.0

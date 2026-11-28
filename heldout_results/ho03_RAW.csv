@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO03,studies_tool,yes,0.0,0.7191073810723868,0.0
+HO03,tool_name,nomogram,1.0,0.7737098260908452,1.0
+HO03,tool_type,screening,0.0,0.7203314612848328,1.0
+HO03,outcome_summary,"The nomogram demonstrated favorable predictive accuracy with a C-index of 0.746 in the training cohort and 0.703 in the validation cohort. Time-dependent ROC analysis indicated strong accuracy in predicting suicide risk, with AUC values of 0.831 for 1-year predictions. Kaplan-Meier survival analysis confirmed significant differences in suicide survival rates between high-risk and low-risk groups. Limitations include reliance on the SEER database and the need for external validation.",1.0,0.7846843913863522,1.0
+HO03,clinical_setting,"oncology clinics, mental health services, primary care settings, hospitals, palliative care",0.0,0.7523227531852177,1.0
+HO03,demographics_summary,"The study analyzed a total of 176,730 prostate cancer patients. 52.4% were aged 64 years or younger, while 57.6% were older than 64 years. In terms of race, 12.8% were Black, 79.3% were White, and 7.9% were of other races. The marital status showed that 12.6% were separated, divorced, or widowed, 76.0% were married, and 11.4% were single.",0.8888888888888888,0.7954672390420564,1.0
+HO03,location,United States,1.0,0.7408468405851178,1.0
+HO03,duration_value,6205,0.0,0.7823983655170238,0.0
+HO03,duration_text,"January 1, 2004 - December 31, 2021",1.0,0.7604422478913166,1.0
+HO03,population_size,176730,1.0,0.762359203839671,1.0
+HO03,population_text,"N=176,730 prostate cancer patients diagnosed",1.0,0.7551102380640126,1.0
+HO03,medical_conditions,prostate cancer,1.0,0.7627324903959236,1.0

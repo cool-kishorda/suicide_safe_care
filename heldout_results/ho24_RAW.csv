@@ -1,0 +1,12 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO24,studies_tool,yes,0.0,0.7061027194997388,1.0
+HO24,tool_name,Columbia–Suicide Severity Rating Scale (C‑SSRS),1.0,0.6923659638344827,1.0
+HO24,tool_type,assessment,0.0,0.7247664954331078,1.0
+HO24,outcome_summary,"Intravenous ketamine therapy is an effective alternative to electroconvulsive therapy (ECT) for patients suffering from depression with suicidal ideation. Significant improvements in both depression and suicidality were observed at all evaluation points following treatment. The treatment provides immediate relief and sustains efficacy over time, with consistent decreases in suicidal thoughts. This supports ketamine's use as a viable treatment option for patients unresponsive to traditional antidepressants or ECT.",0.3333333333333333,0.7156846238881983,1.0
+HO24,clinical_setting,psychiatric departments in teaching hospitals,1.0,0.7477713525990528,1.0
+HO24,demographics_summary,"The study included 10 patients diagnosed with depression and suicidal ideation, with ages ranging from 22 to 49 years and a mean age of 33.1 years. The majority were Hindu (80%) and had education up to secondary level (75%). A significant portion were unemployed (55%) and most were married (70%). All participants lived with their joint family and most came from an urban background (70%).",1.0,0.7953277985488819,1.0
+HO24,duration_value,397,0.0,0.7420433796929736,1.0
+HO24,duration_text,June 2019 - July 2020,1.0,0.785920355442752,1.0
+HO24,population_size,10,1.0,0.7488294087090235,1.0
+HO24,population_text,10 patients suffering from depression with suicidal ideation,1.0,0.7432203725450284,1.0
+HO24,medical_conditions,major depression with suicidal ideation,1.0,0.7778804663186151,1.0

@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO29,studies_tool,yes,0.0,0.7191073810723868,0.0
+HO29,tool_name,caregiver-STBs screener,1.0,0.7399668930465135,1.0
+HO29,tool_type,screening,1.0,0.730204195225223,1.0
+HO29,outcome_summary,"The caregiver-STBs screener demonstrated promising psychometric properties for detecting suicidal thoughts and behaviors in young children aged 4 to 7 years, with high specificity (98.3%) and good sensitivity (85%) compared to caregiver reports. However, sensitivity dropped to 50% when compared to child reports and 68% relative to combined reports. The screener is effective for identifying active suicidal ideation but less so for passive ideation. Further validation with larger and more diverse samples is necessary to enhance its utility.",1.0,0.7647444516893703,1.0
+HO29,clinical_setting,pediatric outpatient settings,1.0,0.8079935598901585,1.0
+HO29,demographics_summary,"The study included 80 children with a mean age of 6.06 years. The gender distribution was 45% female, 53.8% male, and 1.3% identified as other/nonbinary. Racially, 1.3% were Asian, 8.8% biracial/multiracial, 38.8% Black, and 51.2% White. The sample reflects a diverse group in terms of gender, race, and socioeconomic status.",0.9166666666666666,0.8262076617190273,0.75
+HO29,location,"St. Louis, Missouri metropolitan area",1.0,0.7569691086662212,1.0
+HO29,duration_value,9185,0.0,0.7824360068876159,0.0
+HO29,duration_text,initial phone screen followed by in-person clinical interviews approximately 3 weeks later,1.0,0.7187483362938788,1.0
+HO29,population_size,80,1.0,0.7487299311150716,1.0
+HO29,population_text,80 participants aged 4 to 7 years,1.0,0.7393581141396126,1.0
+HO29,medical_conditions,"autism spectrum disorders, severe speech or developmental delays, serious chronic medical illnesses",1.0,0.8148740487871743,1.0

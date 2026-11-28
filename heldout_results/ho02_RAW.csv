@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO02,studies_tool,yes,0.0,0.7061027194997388,0.0
+HO02,tool_name,Beck Scale for Suicide Ideation (BSS),1.0,0.7355022652303081,1.0
+HO02,tool_type,screening,1.0,0.730193267905563,1.0
+HO02,outcome_summary,The study concluded that the German version of the Beck Scale for Suicide Ideation (BSS) is a reliable and valid screening instrument for identifying suicidal individuals. It effectively detected suicidal thoughts in the general population with a prevalence rate of 4.6%. The study highlighted good construct validity through substantial correlation coefficients with other self-report measures. Limitations include reliance on self-report data and the need for further research on predictive validity and test-retest reliability.,1.0,0.7800956381575861,1.0
+HO02,clinical_setting,various clinical settings,1.0,0.0,1.0
+HO02,demographics_summary,"The participants included 2450 individuals, with 1130 men and 1320 women. The mean age was 50.51 years, with ages ranging from 18 to 95 years. A significant portion, 59.9%, lived with a partner, and 22.4% had at least one child. The educational background varied, with 36.0% having completed Year 9 and 10.4% holding a university degree.",1.0,0.8225981300951156,1.0
+HO02,location,Federal Republic of Germany,1.0,0.7329595452190031,1.0
+HO02,duration_value,6570,0.0,0.755529670971832,
+HO02,duration_text,2014,0.0,0.7285490279957171,1.0
+HO02,population_size,2450,1.0,0.7487299311150716,1.0
+HO02,population_text,N=2450 individuals aged 18 years and older,0.5,0.7644007278020098,1.0
+HO02,medical_conditions,"mental health issues, depression, anxiety",0.6666666666666666,0.7864150980620542,1.0

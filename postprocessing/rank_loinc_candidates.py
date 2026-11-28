@@ -1,5 +1,6 @@
 """
-Statistical ranking of the 211 suicide-related tools (see build_tool_kpi_join.py) as
+Statistical ranking of the suicide screening/assessment instruments in the frozen registry
+(151 in registry v1; see build_tool_kpi_join.py) as
 candidates for LOINC standardization, using all 12 extracted KPI fields rather than tool
 frequency alone -- the central methodological upgrade over the earlier (Frontiers) version,
 which picked five candidates by frequency plus unquantified assertions about openness and
@@ -7,8 +8,8 @@ format.
 
 Composite score design (documented here for reproducibility, since this is what a reviewer
 will scrutinize first):
-  - Six equally-weighted criteria, each converted to a 0-1 percentile rank across all 211
-    tools before averaging, so no single criterion's raw scale (e.g. population counts in
+  - Six equally-weighted criteria, each converted to a 0-1 percentile rank across all
+    registry instruments before averaging, so no single criterion's raw scale (e.g. population counts in
     the thousands vs. a country count under 20) dominates the others:
       1. frequency               - number of article-tool records (adoption in literature)
       2. geographic breadth      - distinct countries the tool was studied in
@@ -26,7 +27,7 @@ will scrutinize first):
     presuppose which criterion should decide the outcome (in particular, it was NOT tuned
     to put any specific tool on top).
   - This produces a ranked list, not a hypothesis test -- no p-values are reported, since
-    the 211 tools are not a random sample and standard significance testing does not apply
+    the instruments are not a random sample and standard significance testing does not apply
     to a full-population literature-mapping corpus like this one.
 
 Two further checks are applied only to the top of the ranked list, by hand, since they are
@@ -35,20 +36,21 @@ and (b) whether its format is structurally suited to LOINC's discrete-question/a
 model versus a clinical-judgment/decision-support framework. Both are recorded directly in
 the manuscript-build step, not this script.
 """
+from paths import REV, SCREENING_XLSX, SUPP  # noqa: F401  (private folder or data/outputs)
 import re
 
 import pandas as pd
 
 from extract_countries import extract_countries
 
-JOINED_PATH = "docs/BMC_Submission/Supporting_Material/tool_kpi_joined.csv"
-OUT_RANKED = "docs/BMC_Submission/Supporting_Material/loinc_candidate_ranking.csv"
+JOINED_PATH = f"{SUPP}/tool_kpi_joined.csv"
+OUT_RANKED = f"{SUPP}/loinc_candidate_ranking.csv"
 
 # Manually verified against loinc.org search results and each instrument's own licensing
 # terms (session date: see manuscript methods for the verification date). Only the
 # top-ranked tools were checked by hand -- this is not run automatically against a live
 # LOINC API, so it is deliberately scoped to the tools that matter for the candidate
-# shortlist rather than claimed for all 211 rows.
+# shortlist rather than claimed for every row.
 LOINC_VERIFICATION = {
     "Columbia-Suicide Severity Rating Scale (C-SSRS)": {
         "already_in_loinc": True, "open_access": "open",
@@ -73,8 +75,10 @@ LOINC_VERIFICATION = {
                 "for any use, including research.",
     },
     "Ask Suicide-Screening Questions (ASQ)": {
-        "already_in_loinc": False, "open_access": "open",
-        "note": "No LOINC panel found; freely available NIMH/SAMHSA toolkit.",
+        "already_in_loinc": True, "open_access": "open",
+        "note": "LOINC panel 115564-7 with item-level codes, first released in LOINC 2.83 "
+                "(2026-08-19) following the authors' own submission (disclosed under "
+                "Competing interests); freely available NIMH/SAMHSA toolkit.",
     },
     "Suicidal Behaviors Questionnaire-Revised (SBQ-R)": {
         "already_in_loinc": False, "open_access": "open",
@@ -98,34 +102,72 @@ LOINC_VERIFICATION = {
     },
     "Beck Suicide Intent Scale (SIS)": {
         "already_in_loinc": False, "open_access": "open",
-        "note": "No LOINC panel found; the full instrument is freely hosted by the "
-                "Beck Institute, unlike the commercially distributed BSS.",
+        "note": "No LOINC panel found; confirmed freely available (open access) via "
+                "the NIH PhenX Toolkit's description of the instrument as "
+                "nonproprietary, corroborated by the Beck Institute's own public "
+                "hosting of the full instrument - distinct from the commercially "
+                "licensed Beck Scale for Suicide Ideation (BSS).",
     },
     "Self-rating Idea of Suicide Scale (SIOSS)": {
-        "already_in_loinc": False, "open_access": "preliminary-open",
-        "note": "No LOINC panel found; no commercial publisher identified, but open "
-                "availability was not independently confirmed beyond its reproduction "
-                "in academic articles.",
+        "already_in_loinc": False, "open_access": "proprietary",
+        "note": "No LOINC panel found; no publisher or licensing platform could be "
+                "identified publicly, so proprietary status reflects direct "
+                "verification by the study's co-authors rather than a citable "
+                "third-party source.",
     },
     "Suicide Crisis Inventory-2": {
-        "already_in_loinc": False, "open_access": "preliminary-open",
-        "note": "No LOINC panel found; no commercial publisher identified, but open "
-                "availability was not independently confirmed beyond its reproduction "
-                "in academic articles.",
+        "already_in_loinc": False, "open_access": "no information available",
+        "note": "No LOINC panel found; no publicly available information could be "
+                "found confirming open-access status. Listed on Mapi Research "
+                "Trust's ePROVIDE platform (https://eprovide.mapi-trust.org/instruments/"
+                "suicide-crisis-inventory-2-short-form#related_instruments), which "
+                "facilitates access to instruments, questionnaires, measures, scales, "
+                "and tests, but the listing itself does not confirm open-access status.",
     },
     "Depressive Symptom Inventory-Suicidality Subscale": {
-        "already_in_loinc": False, "open_access": "preliminary-open",
-        "note": "No LOINC panel found; no commercial publisher identified, but open "
-                "availability was not independently confirmed beyond its reproduction "
-                "in academic articles.",
+        "already_in_loinc": False, "open_access": "no information available",
+        "note": "No LOINC panel found; no publicly available information could be "
+                "found confirming open-access status. Listed on Mapi Research "
+                "Trust's ePROVIDE platform (https://eprovide.mapi-trust.org/instruments/"
+                "depressive-symptom-index-suicidality-subscale), which facilitates "
+                "access to instruments, questionnaires, measures, scales, and tests, "
+                "but the listing itself does not confirm open-access status.",
     },
     "Suicidal Ideation Attributes Scale (SIDAS)": {
-        "already_in_loinc": False, "open_access": "preliminary-open",
-        "note": "No LOINC panel found; no commercial publisher identified, but open "
-                "availability was not independently confirmed beyond its reproduction "
-                "in academic articles.",
+        "already_in_loinc": False, "open_access": "open",
+        "note": "No LOINC panel found; confirmed freely available via the "
+                "instrument's original validation study (van Spijker et al. 2014, "
+                "Suicide Life Threat Behav, doi:10.1111/sltb.12084).",
     },
 }
+
+# Added in BMC Revision 1 (roadmap B4): top-15 tools that were never checked.
+LOINC_VERIFICATION.update({
+    "SIQ-JR (Suicide Ideation Questionnaire-Junior)": {
+        "already_in_loinc": False, "open_access": "proprietary",
+        "note": "No LOINC panel found; commercially published by Psychological Assessment "
+                "Resources (PAR), Inc. (sold as a kit; qualified-user purchase), not freely "
+                "accessible.",
+    },
+    "SAD PERSONS Scale (SPS)": {
+        "already_in_loinc": False, "open_access": "no information available",
+        "note": "No LOINC panel found; a 10-item mnemonic scale (Patterson et al., "
+                "Psychosomatics 1983) widely reproduced in clinical templates, but no "
+                "explicit open licence could be found. Its predictive validity has been "
+                "questioned (e.g. Bolton et al., J Clin Psychiatry 2012).",
+    },
+    "Hamilton Depression Rating Scale (HDRS)": {
+        "already_in_loinc": False, "open_access": "open",
+        "note": "No LOINC panel found; in the public domain per the NINDS Common Data "
+                "Elements entry (for use by trained clinicians). A depression rating scale "
+                "with a single suicide item (item 3).",
+    },
+})
+
+# Every entry above was (re)checked against LOINC 2.83, the current release, by text
+# search of the LOINC code system on the public FHIR terminology server (tx.fhir.org).
+# Confirm in a browser on loinc.org before submission.
+LOINC_CHECK = "LOINC 2.83, checked 2026-11-27"
 
 SETTING_CATEGORIES = [
     ("Emergency", r"emergency|urgent care|acute care|acute psychiatric"),
@@ -220,6 +262,10 @@ def main():
     stats["loinc_verification_note"] = stats["canonical_tool_name"].map(
         lambda n: LOINC_VERIFICATION.get(n, {}).get("note")
     )
+    stats["loinc_checked"] = stats["canonical_tool_name"].map(
+        lambda n: LOINC_CHECK if n in LOINC_VERIFICATION else None
+    )
+
     def candidate_tier(n):
         if n not in LOINC_VERIFICATION:
             return None
@@ -228,8 +274,10 @@ def main():
             return None
         if v["open_access"] == "open":
             return "verified"
-        if v["open_access"] == "preliminary-open":
-            return "preliminary"
+        if v["open_access"] in ("preliminary-open", "no information available"):
+            # Not in LOINC and no commercial publisher found, but open availability could not be
+            # confirmed: reported as unresolved, not as a candidate of any kind.
+            return "unresolved"
         return None
 
     stats["candidate_tier"] = stats["canonical_tool_name"].map(candidate_tier)
@@ -243,14 +291,21 @@ def main():
                  "composite_score", "already_in_loinc", "open_access"]]
           .head(15).to_string(index=False))
 
+    unchecked = stats.head(15)[stats.head(15)["canonical_tool_name"].map(
+        lambda n: n not in LOINC_VERIFICATION)]
+    if not unchecked.empty:
+        print()
+        print("Top-15 tools WITHOUT a LOINC/licensing verification entry (check by hand):")
+        print(unchecked[["rank", "canonical_tool_name"]].to_string(index=False))
+
     verified = stats[stats["candidate_tier"] == "verified"]
-    preliminary = stats[stats["candidate_tier"] == "preliminary"]
+    unresolved = stats[stats["candidate_tier"] == "unresolved"]
     print()
     print("Verified candidates (not in LOINC, confirmed openly available), by rank:")
     print(verified[["rank", "canonical_tool_name", "composite_score"]].to_string(index=False))
     print()
-    print("Preliminary candidates (not in LOINC, openness not independently confirmed), by rank:")
-    print(preliminary[["rank", "canonical_tool_name", "composite_score"]].to_string(index=False))
+    print("Unresolved (not in LOINC, open availability could not be confirmed), by rank:")
+    print(unresolved[["rank", "canonical_tool_name", "composite_score"]].to_string(index=False))
 
 
 if __name__ == "__main__":

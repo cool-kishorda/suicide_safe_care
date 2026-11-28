@@ -1,0 +1,825 @@
+﻿Set,Article,Field,Pipeline answer,Faithfulness,Answer relevancy,Context recall
+Development,Gold01,studies_tool,yes,0.0,0.7189335976447351,0.0
+Development,Gold01,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.7080407947883249,1.0
+Development,Gold01,tool_type,screening,1.0,0.7127908912700528,1.0
+Development,Gold01,outcome_summary,"The study found that positive ASQ screens were significantly associated with an increased risk of subsequent suicide-related ED visits and deaths by suicide, with hazard ratios of 11.2 for universal screening and 6.1 for selective screening. The ASQ effectively identified suicide risk among youth, including those with no prior suicidal thoughts or behaviors. Universal screening was more effective than selective screening in identifying at-risk youth. Limitations included lack of data on post-screening mental health treatment and inconsistent screening among some patients.",0.8888888888888888,0.7847635017741942,1.0
+Development,Gold01,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Development,Gold01,demographics_summary,"The study included 15,003 individuals with a mean age of 14.5 years (SD = 3.1). Among the participants, 7,044 (47.0%) were male and 10,209 (68.0%) were black. The demographic breakdown also included 3 transgender individuals (female to male). The universal screening group had a diverse racial/ethnic composition, while the selective screening group showed different proportions across these categories.",1.0,0.835802611021007,1.0
+Development,Gold01,location,"Baltimore, Maryland, USA",0.25,0.8051590456020271,0.0
+Development,Gold01,duration_value,9,0.0,0.7420433796929736,0.0
+Development,Gold01,duration_text,Selective screening: 2013-2016; Universal screening: 2017-2018,1.0,0.7462583808400854,1.0
+Development,Gold01,population_size,15003,1.0,0.7579322822775412,1.0
+Development,Gold01,population_text,"N=15,003 participants",1.0,0.7695595242224401,1.0
+Development,Gold01,medical_conditions,psychiatric and nonpsychiatric medical conditions,1.0,0.8576107409493142,1.0
+Development,Gold02,studies_tool,yes,0.0,0.7062913841970365,0.0
+Development,Gold02,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6956956766639288,1.0
+Development,Gold02,tool_type,screening,1.0,0.7200071147039481,1.0
+Development,Gold02,outcome_summary,"The study found that the acceptance rate for the nurse-interview mode of the Columbia-Suicide Severity Rating Scale (C-SSRS) was significantly higher at 93.8%, compared to 74.7% for the self-report mode. Refusal rates were notably higher for the self-report mode, particularly among male patients and those from surgical departments. Although the self-report mode identified higher suicide risk with an odds ratio of 6.508, it was less accepted by patients, especially older individuals. The study emphasizes the need for healthcare providers to consider patient comfort and acceptance when selecting suicide risk screening tools.",0.8,0.7778765247881126,0.75
+Development,Gold02,clinical_setting,general hospitals,1.0,0.7423898782636581,0.5
+Development,Gold02,demographics_summary,"The study included a total of 398 patients with a mean age of approximately 58.4 years. The nurse-interview group had a mean age of 60.2 years, while the self-report group had a mean age of 54.7 years. Both male and female participants were included, with 59.9% male and 40.1% female in the nurse-interview group, and an equal distribution in the self-report group. A significant majority of participants were from medical departments (71.3%).",1.0,0.8229996555688952,1.0
+Development,Gold02,location,"Seoul, South Korea",1.0,0.7418153393236248,1.0
+Development,Gold02,duration_value,25,0.0,0.7421921105330905,0.0
+Development,Gold02,duration_text,"Phase I: June 5-21, 2020; Phase II: December 6-13, 2020",1.0,0.7281707249368524,1.0
+Development,Gold02,population_size,400,1.0,0.7488782774193102,1.0
+Development,Gold02,population_text,N=400 patients,1.0,0.7585162557549806,1.0
+Development,Gold02,medical_conditions,"oncology, gastroenterology, nephrology, endocrinology, dermatology, hepatobiliary and pancreatic surgery, liver transplantation surgery, acute care surgery, vascular surgery, colon and rectal surgery, breast surgery, endocrine surgery, ophthalmology, dentistry, urology, neurosurgery",0.0,0.810593776695877,1.0
+Development,Gold03,studies_tool,yes,0.0,0.7189335976447351,0.0
+Development,Gold03,tool_name,Comprehensive Suicide Risk Evaluation (CSRE),1.0,0.6872091746690202,1.0
+Development,Gold03,tool_type,assessment,1.0,0.726747566788491,1.0
+Development,Gold03,outcome_summary,"The study analyzed suicide risk using the Clinical Suicide Risk Evaluation (CSRE) tool, focusing on predictive factors over 30 and 365 days. A sample size of 269,196 individuals was evaluated, revealing significant correlations between suicidal ideation, firearm access, and direct suicide preparations with increased risk. Demographic insights indicated lower risk among Black individuals and those with service connections. Limitations include the non-standardized nature of constructs within the CSRE and potential clinician bias, affecting the generalizability of findings.",1.0,0.784788601025895,1.0
+Development,Gold03,clinical_setting,Veterans Health Administration,1.0,0.7308455170391378,1.0
+Development,Gold03,demographics_summary,"The cohort consists of 153,736 patients with a predominance of male participants (86.26%). The mean age of participants is approximately 50.48 years. Participants are categorized into different age groups, with 38.19% aged 35-54 and 46.53% aged 55 and older. The racial demographics include various groups, with White participants making up 76.39%.",1.0,0.83783487409135,0.0
+Development,Gold03,location,USA,1.0,0.7365054365504196,1.0
+Development,Gold03,duration_value,1155,0.0,0.7401479481304704,0.0
+Development,Gold03,duration_text,"November 1, 2019 - December 31, 2020",1.0,0.7508299018769128,0.5
+Development,Gold03,population_size,153736,1.0,0.757841629081296,1.0
+Development,Gold03,population_text,153736 unique patients from the Veterans Health Administration (VHA),1.0,0.7419351631175983,1.0
+Development,Gold03,medical_conditions,"Depressive Disorder, Bipolar Disorder, Schizophrenia Spectrum Disorder, Post-Traumatic Stress Disorder (PTSD), Anxiety Disorders, Alcohol Use Disorder (AUD), Substance Use Disorder (SUD), Insomnia Disorder",1.0,0.8036443586262331,1.0
+Development,Gold04,studies_tool,yes,0.0,0.7188297859148374,0.0
+Development,Gold04,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.7008948674070887,1.0
+Development,Gold04,tool_type,screening,0.0,0.7302150476656925,1.0
+Development,Gold04,outcome_summary,"The risk algorithm demonstrated superior performance in identifying individuals who attempted suicide, correctly identifying a mean of 50.7% compared to 36.5% by the screening method. It uniquely identified 127% more youths who attempted suicide, suggesting a broader range of at-risk patients. Patients identified by the algorithm had a higher median number of previous medical encounters and diagnoses. While the algorithm was more effective in identification, the timing of attempts did not differ significantly across methods.",0.8888888888888888,0.7484041444951971,1.0
+Development,Gold04,clinical_setting,emergency departments,1.0,0.747297795802672,1.0
+Development,Gold04,demographics_summary,"The demographics of participants include a significant majority of females in the suicide attempt group at 70.9%, while males account for 29.1%. The median age for both groups is similar, with the attempt group at 14.5 years and the non-attempt group at 14.2 years. Racially, Black individuals represent 13.9% of the attempt group, and White individuals show a higher percentage of attempts at 47.7%. Socioeconomic factors are also highlighted, with 62.0% of those who attempted suicide being on Medicaid or Medicare.",1.0,0.80272325324959,1.0
+Development,Gold04,location,northeastern United States,1.0,0.7537492670739177,1.0
+Development,Gold04,duration_value,6570,0.0,0.7823605374761771,0.0
+Development,Gold04,duration_text,"September 1, 2019 - August 31, 2021",1.0,0.7580643032709541,1.0
+Development,Gold04,population_size,19653,1.0,0.7612228150661359,1.0
+Development,Gold04,population_text,"N=19,653 patients aged 10 to 18 years",1.0,0.7530204166461841,1.0
+Development,Gold04,medical_conditions,"Major Depressive Disorder, Anxiety Disorders, emotional disturbances, personal risk factors, prior suicide attempts",1.0,0.7776327647949891,0.4
+Development,Gold04,studies_tool,yes,0.0,0.7271220626593191,0.0
+Development,Gold04,tool_name,Columbia–Suicide Severity Rating Scale (C–SSRS),0.5,0.7096488773485371,1.0
+Development,Gold04,tool_type,screening,0.0,0.7301558221854106,1.0
+Development,Gold04,outcome_summary,"The risk algorithm demonstrated superior performance in identifying individuals who attempted suicide, correctly identifying a mean of 50.7% compared to 36.5% by the screening method. It uniquely identified 127% more youths who attempted suicide, suggesting a broader range of at-risk patients. Patients identified by the algorithm had a higher median number of previous medical encounters and diagnoses. While the algorithm was more effective in identification, the timing of attempts did not differ significantly across methods.",0.8888888888888888,0.7484041444951971,1.0
+Development,Gold04,clinical_setting,emergency departments,1.0,0.7378812304671363,1.0
+Development,Gold04,demographics_summary,"The demographics of participants include a significant majority of females in the suicide attempt group at 70.9%, while males account for 29.1%. The median age for both groups is similar, with the attempt group at 14.5 years and the non-attempt group at 14.2 years. Racially, Black individuals represent 13.9% of the attempt group, and White individuals show a higher percentage of attempts at 47.7%. Socioeconomic factors are also highlighted, with 62.0% of those who attempted suicide being on Medicaid or Medicare.",1.0,0.8027145317780583,1.0
+Development,Gold04,location,northeastern United States,1.0,0.7561100499236728,1.0
+Development,Gold04,duration_value,6570,0.0,0.7824162994797346,0.0
+Development,Gold04,duration_text,"September 1, 2019 - August 31, 2021",1.0,0.7582768110586676,1.0
+Development,Gold04,population_size,19653,1.0,0.7624718566793929,1.0
+Development,Gold04,population_text,"N=19,653 patients aged 10 to 18 years",1.0,0.753810347141919,1.0
+Development,Gold04,medical_conditions,"Major Depressive Disorder, Anxiety Disorders, emotional disturbances, personal risk factors, prior suicide attempts",1.0,0.7950616170851568,0.4
+Development,Gold05,studies_tool,yes,0.0,0.7062913841970365,0.0
+Development,Gold05,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6952757025534922,1.0
+Development,Gold05,tool_type,screening,0.0,0.7302493093582355,1.0
+Development,Gold05,outcome_summary,"The study found that the within-person model for predicting suicidality based on acoustic voice characteristics achieved an accuracy of 79.2%, outperforming the between-person model, which had an accuracy of 69%. The within-person model demonstrated a sensitivity of 68.2% and specificity of 83.6%, indicating a better ability to predict worsening suicidality. The findings suggest that personalized approaches are more effective in assessing suicide risk and support the development of clinical decision support systems utilizing automated voice analysis.",1.0,0.7724421415979345,1.0
+Development,Gold05,clinical_setting,primary care and telemedicine,0.5,0.7439547669941912,1.0
+Development,Gold05,demographics_summary,"The study included a total of 104 participants diagnosed with mood disorders, with a majority being female (76%). The mean age of participants was 34.70 years for those at low risk of suicide and 28.53 years for those at high risk. Additionally, 14.4% of participants had a history of attempting suicide.",1.0,0.7986965256778985,1.0
+Development,Gold05,location,South Korea,1.0,0.770682891317685,0.0
+Development,Gold05,duration_value,1140,0.0,0.7422048948114854,0.0
+Development,Gold05,duration_text,12 months,1.0,0.7546505321690343,1.0
+Development,Gold05,population_size,104,1.0,0.7488782774193102,1.0
+Development,Gold05,population_text,N=104 participants diagnosed with mood disorders,1.0,0.7368520930790243,1.0
+Development,Gold05,medical_conditions,"mood disorders, bipolar disorder, major depressive disorder",1.0,0.7872425366082617,1.0
+Development,Gold05,studies_tool,yes,0.0,0.727122062659319,0.0
+Development,Gold05,tool_name,Scale for Suicide Ideation (SSI),1.0,0.7125044659962945,1.0
+Development,Gold05,tool_type,screening,0.0,0.713730066214393,1.0
+Development,Gold05,outcome_summary,"The study found that the within-person model for predicting suicidality based on acoustic voice characteristics achieved an accuracy of 79.2%, outperforming the between-person model, which had an accuracy of 69%. The within-person model demonstrated a sensitivity of 68.2% and specificity of 83.6%, indicating a better ability to predict worsening suicidality. The findings suggest that personalized approaches are more effective in assessing suicide risk and support the development of clinical decision support systems utilizing automated voice analysis.",1.0,0.77149829663866,1.0
+Development,Gold05,clinical_setting,primary care and telemedicine,0.5,0.7350419310116925,1.0
+Development,Gold05,demographics_summary,"The study included a total of 104 participants diagnosed with mood disorders, with a majority being female (76%). The mean age of participants was 34.70 years for those at low risk of suicide and 28.53 years for those at high risk. Additionally, 14.4% of participants had a history of attempting suicide.",1.0,0.7988054573400204,1.0
+Development,Gold05,location,South Korea,1.0,0.769458164378264,1.0
+Development,Gold05,duration_value,1140,0.0,0.7420433796929736,0.0
+Development,Gold05,duration_text,12 months,1.0,0.754640154331147,1.0
+Development,Gold05,population_size,104,1.0,0.7486972749156133,1.0
+Development,Gold05,population_text,N=104 participants diagnosed with mood disorders,1.0,0.7368520930790243,1.0
+Development,Gold05,medical_conditions,"mood disorders, bipolar disorder, major depressive disorder",1.0,0.7887610186888555,1.0
+Development,Gold06,studies_tool,yes,0.0,0.7062913841970365,0.0
+Development,Gold06,tool_name,Proxy Mental Wellness Tool-3 (mwTool-3-proxy),1.0,0.7896865329492532,1.0
+Development,Gold06,tool_type,screening,1.0,0.730204195225223,1.0
+Development,Gold06,outcome_summary,"The mwTool-3-proxy demonstrated high sensitivity for detecting mental health disorders, with an overall sensitivity of 73.01%. Specific sensitivities were reported at 79.07% for household members and 74.76% for relatives. While effective in identifying individuals needing further assessment, the tool had lower specificity, ranging from 32.1% to 55.4%, leading to potential false positives. The study suggests that the tool could enhance early mental health case detection in community settings, although further research is needed on its cultural acceptability.",1.0,0.7656165213914313,1.0
+Development,Gold06,clinical_setting,community and clinic-based settings,1.0,0.7971929752901813,1.0
+Development,Gold06,demographics_summary,"The study included a total sample size of 458 individuals from South Africa and Mozambique. The mean age of participants from South Africa is 37.1 years, while for Mozambique it is 30.6 years, indicating an older average in South Africa. The age range spans from 18 to 78 years, suggesting diverse representation. Gender distribution shows 39.2% male and 60.8% female in South Africa, while Mozambique has 33.5% male and 66.5% female.",1.0,0.805236453292153,0.2
+Development,Gold06,location,South Africa and Mozambique,1.0,0.7441713485270093,1.0
+Development,Gold06,duration_value,120,0.0,0.7420433796929736,0.0
+Development,Gold06,duration_text,"December 5-12, 2018; February-May 2022",1.0,0.743970327203874,1.0
+Development,Gold06,population_size,458,1.0,0.7488704233914514,1.0
+Development,Gold06,population_text,N=458 participants,1.0,0.7696628102482285,1.0
+Development,Gold06,medical_conditions,"Any Disorder, Common Mental Disorder (CMD), Alcohol Use Disorder (AUD), Substance Use Disorder (SUD), Severe Mental Disorder (SMD), Suicide Risk (SR)",1.0,0.7918773560759966,1.0
+Development,Gold07,studies_tool,yes,0.0,0.7062913841970365,0.0
+Development,Gold07,tool_name,Beck Scale for Suicidal Ideation (SSI),1.0,0.7366783313849927,0.5
+Development,Gold07,tool_type,assessment,1.0,0.721977916888572,1.0
+Development,Gold07,outcome_summary,"The study found that individuals with a lifetime history of substance use disorder (AT+SUD) had a higher mean number of lifetime suicide attempts (2.7) compared to those without (2.1), indicating a significant association between substance use disorder and increased frequency of suicide attempts. Impulsivity and aggression levels were also significantly higher in the AT+SUD group. However, there were no significant differences in suicidal ideation scores or subjective distress between the two groups. The findings suggest the need for tailored interventions focusing on impulsivity and aggression in individuals with substance use disorders.",1.0,0.786300468174227,1.0
+Development,Gold07,clinical_setting,"various clinical settings including psychiatric hospitals, outpatient clinics, research studies, primary care settings, substance abuse treatment centers",0.6,0.8305144167276095,1.0
+Development,Gold07,demographics_summary,"The study included 354 suicide attempters divided into two groups based on substance use disorder history. The mean age for participants with a history of SUD is 36.1 years, while for those without is 36.7 years. The sex distribution shows 29.7% females in the AT+SUD group compared to 70.3% in the AT−SUD group. Education levels differ significantly, with 52.6% of the AT+SUD group being less than high school graduates.",1.0,0.8011039053140273,1.0
+Development,Gold07,location,"New York, NY and Pittsburgh, PA",0.5,0.7481004638678604,1.0
+Development,Gold07,duration_value,9983,0.0,0.7824781510367012,0.0
+Development,Gold07,duration_text,January 1990 - May 2017,1.0,0.7706808053054829,1.0
+Development,Gold07,population_size,354,1.0,0.7488123377807928,1.0
+Development,Gold07,population_text,N=354 participants,1.0,0.7696110260570772,1.0
+Development,Gold07,studies_tool,yes,0.0,0.7105306452570171,0.0
+Development,Gold07,tool_name,Beck Suicide Intent Scale (SIS),1.0,0.7380809158549265,1.0
+Development,Gold07,tool_type,assessment,1.0,0.7166556446654669,1.0
+Development,Gold07,outcome_summary,"The study found that individuals with a lifetime history of substance use disorder (AT+SUD) had a higher mean number of lifetime suicide attempts (2.7) compared to those without (2.1), indicating a significant association between substance use disorder and increased frequency of suicide attempts. Impulsivity and aggression levels were also significantly higher in the AT+SUD group. However, there were no significant differences in suicidal ideation scores or subjective distress between the two groups. The findings suggest the need for tailored interventions focusing on impulsivity and aggression in individuals with substance use disorders.",1.0,0.7800219745239515,1.0
+Development,Gold07,clinical_setting,"various clinical settings including psychiatric hospitals, outpatient clinics, research studies, primary care settings, substance abuse treatment centers",0.6,0.8218629327176411,1.0
+Development,Gold07,demographics_summary,"The study included 354 suicide attempters divided into two groups based on substance use disorder history. The mean age for participants with a history of SUD is 36.1 years, while for those without is 36.7 years. The sex distribution shows 29.7% females in the AT+SUD group compared to 70.3% in the AT−SUD group. Education levels differ significantly, with 52.6% of the AT+SUD group being less than high school graduates.",1.0,0.8011039053140273,1.0
+Development,Gold07,location,"New York, NY and Pittsburgh, PA",0.0,0.748359231200392,1.0
+Development,Gold07,duration_value,9983,0.0,0.7823983655170238,0.0
+Development,Gold07,duration_text,January 1990 - May 2017,1.0,0.7732056592526418,1.0
+Development,Gold07,population_size,354,1.0,0.7488842119821076,1.0
+Development,Gold07,population_text,N=354 participants,1.0,0.7698795760948814,1.0
+Development,Gold07,studies_tool,yes,0.0,0.7190442348592526,0.0
+Development,Gold07,tool_name,Beck Lethality Scale (BLS),1.0,0.7214968270198977,1.0
+Development,Gold07,tool_type,assessment,1.0,0.7120261785611842,1.0
+Development,Gold07,outcome_summary,"The study found that individuals with a lifetime history of substance use disorder (AT+SUD) had a higher mean number of lifetime suicide attempts (2.7) compared to those without (2.1), indicating a significant association between substance use disorder and increased frequency of suicide attempts. Impulsivity and aggression levels were also significantly higher in the AT+SUD group. However, there were no significant differences in suicidal ideation scores or subjective distress between the two groups. The findings suggest the need for tailored interventions focusing on impulsivity and aggression in individuals with substance use disorders.",1.0,0.786374831367222,1.0
+Development,Gold07,clinical_setting,"various clinical settings including psychiatric hospitals, outpatient clinics, research studies, primary care settings, substance abuse treatment centers",0.6,0.8157990116774275,1.0
+Development,Gold07,demographics_summary,"The study included 354 suicide attempters divided into two groups based on substance use disorder history. The mean age for participants with a history of SUD is 36.1 years, while for those without is 36.7 years. The sex distribution shows 29.7% females in the AT+SUD group compared to 70.3% in the AT−SUD group. Education levels differ significantly, with 52.6% of the AT+SUD group being less than high school graduates.",1.0,0.8011039053140274,1.0
+Development,Gold07,location,"New York, NY and Pittsburgh, PA",0.0,0.7506590971447911,1.0
+Development,Gold07,duration_value,9983,0.0,0.767042960287689,0.0
+Development,Gold07,duration_text,January 1990 - May 2017,1.0,0.7706977401102253,1.0
+Development,Gold07,population_size,354,1.0,0.7487793679615343,1.0
+Development,Gold07,population_text,N=354 participants,1.0,0.7695605875279098,1.0
+Development,Gold08,studies_tool,yes,0.0,0.7191073810723868,0.0
+Development,Gold08,tool_name,Beck's Scale for Suicidal Ideation (SSI and BSI formats),1.0,0.7094441223007697,1.0
+Development,Gold08,tool_type,assessment,1.0,0.7190097273056073,0.0
+Development,Gold08,outcome_summary,"The studies indicate that ketamine infusions lead to significant reductions in suicidal symptoms, with one study reporting a 50% improvement in depressive symptoms within one day after a 1.0 mg/kg dose of R-ketamine. A notable 60% reduction in suicidal ideation was observed without severe adverse effects. However, the anti-suicidal effects weakened rapidly after Day 3. The variability in study design and measurement tools suggests a need for further research to confirm these findings.",1.0,0.7516994642915068,0.5714285714285714
+Development,Gold08,clinical_setting,inpatient and outpatient environments,1.0,0.7929038527789486,1.0
+Development,Gold08,demographics_summary,The studies included participants from adolescents aged 13 to 18 and adults up to 65 years. The inclusion criteria focused on major depressive disorder (MDD) and suicidal ideation (SI). This diversity in age groups emphasizes the need for tailored treatment approaches. Considering specific mental health conditions is crucial when evaluating treatment efficacy.,0.8333333333333334,0.7414568261485623,1.0
+Development,Gold08,location,"various countries including Taiwan, United States, Bulgaria, Argentina, Estonia, Germany, Hungary, South Korea, Malaysia, Slovakia, South Africa, Spain, Austria, Belgium, Brazil, Canada, Czechia, France, Lithuania, Poland, Turkey, Egypt, Iran",1.0,0.7357307371384075,1.0
+Development,Gold08,population_text,"Sample sizes ranged from 6 to 230 participants, indicating a relatively small scale for some studies.",0.5,0.7591046740499413,0.6666666666666666
+Development,Gold08,medical_conditions,"Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Suicidal Ideation",0.6666666666666666,0.8060278292859403,1.0
+Development,Gold08,studies_tool,yes,0.0,0.7190033714948024,0.0
+Development,Gold08,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6952757025534922,1.0
+Development,Gold08,tool_type,assessment,1.0,0.7223462254936552,0.0
+Development,Gold08,outcome_summary,"The studies indicate that ketamine infusions lead to significant reductions in suicidal symptoms, with one study reporting a 50% improvement in depressive symptoms within one day after a 1.0 mg/kg dose of R-ketamine. A notable 60% reduction in suicidal ideation was observed without severe adverse effects. However, the anti-suicidal effects weakened rapidly after Day 3. The variability in study design and measurement tools suggests a need for further research to confirm these findings.",1.0,0.753879085930267,0.5714285714285714
+Development,Gold08,clinical_setting,inpatient and outpatient environments,1.0,0.801804082026449,1.0
+Development,Gold08,demographics_summary,The studies included participants from adolescents aged 13 to 18 and adults up to 65 years. The inclusion criteria focused on major depressive disorder (MDD) and suicidal ideation (SI). This diversity in age groups emphasizes the need for tailored treatment approaches. Considering specific mental health conditions is crucial when evaluating treatment efficacy.,0.8333333333333334,0.7414568261485623,1.0
+Development,Gold08,location,"various countries including Taiwan, United States, Bulgaria, Argentina, Estonia, Germany, Hungary, South Korea, Malaysia, Slovakia, South Africa, Spain, Austria, Belgium, Brazil, Canada, Czechia, France, Lithuania, Poland, Turkey, Egypt, Iran",1.0,0.7357808485708062,1.0
+Development,Gold08,population_text,"Sample sizes ranged from 6 to 230 participants, indicating a relatively small scale for some studies.",1.0,0.760970610319573,0.6666666666666666
+Development,Gold08,medical_conditions,"Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Suicidal Ideation",0.6666666666666666,0.8042328605900534,1.0
+Development,Gold08,studies_tool,yes,0.0,0.720990841437897,0.0
+Development,Gold08,tool_name,Montgomery-Asberg Depression Rating Scale (MADRS),1.0,0.7220682500140012,1.0
+Development,Gold08,tool_type,assessment,1.0,0.7263738765574623,0.0
+Development,Gold08,outcome_summary,"The studies indicate that ketamine infusions lead to significant reductions in suicidal symptoms, with one study reporting a 50% improvement in depressive symptoms within one day after a 1.0 mg/kg dose of R-ketamine. A notable 60% reduction in suicidal ideation was observed without severe adverse effects. However, the anti-suicidal effects weakened rapidly after Day 3. The variability in study design and measurement tools suggests a need for further research to confirm these findings.",1.0,0.7516994642915068,0.5714285714285714
+Development,Gold08,clinical_setting,inpatient and outpatient environments,1.0,0.8009289907413359,1.0
+Development,Gold08,demographics_summary,The studies included participants from adolescents aged 13 to 18 and adults up to 65 years. The inclusion criteria focused on major depressive disorder (MDD) and suicidal ideation (SI). This diversity in age groups emphasizes the need for tailored treatment approaches. Considering specific mental health conditions is crucial when evaluating treatment efficacy.,0.8333333333333334,0.7416669621036692,1.0
+Development,Gold08,location,"various countries including Taiwan, United States, Bulgaria, Argentina, Estonia, Germany, Hungary, South Korea, Malaysia, Slovakia, South Africa, Spain, Austria, Belgium, Brazil, Canada, Czechia, France, Lithuania, Poland, Turkey, Egypt, Iran",1.0,0.7168321039854604,1.0
+Development,Gold08,population_text,"Sample sizes ranged from 6 to 230 participants, indicating a relatively small scale for some studies.",0.5,0.7590978322225534,0.6666666666666666
+Development,Gold08,medical_conditions,"Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Suicidal Ideation",0.6666666666666666,0.8060278292859403,1.0
+Development,Gold08,studies_tool,yes,0.0,0.718814660571384,0.0
+Development,Gold08,tool_name,Hamilton Depression Rating Scale (HDRS),1.0,0.7295508370497821,1.0
+Development,Gold08,tool_type,assessment,1.0,0.7197732846018008,0.0
+Development,Gold08,outcome_summary,"The studies indicate that ketamine infusions lead to significant reductions in suicidal symptoms, with one study reporting a 50% improvement in depressive symptoms within one day after a 1.0 mg/kg dose of R-ketamine. A notable 60% reduction in suicidal ideation was observed without severe adverse effects. However, the anti-suicidal effects weakened rapidly after Day 3. The variability in study design and measurement tools suggests a need for further research to confirm these findings.",1.0,0.7516994642915068,0.5714285714285714
+Development,Gold08,clinical_setting,inpatient and outpatient environments,1.0,0.7928233268398585,1.0
+Development,Gold08,demographics_summary,The studies included participants from adolescents aged 13 to 18 and adults up to 65 years. The inclusion criteria focused on major depressive disorder (MDD) and suicidal ideation (SI). This diversity in age groups emphasizes the need for tailored treatment approaches. Considering specific mental health conditions is crucial when evaluating treatment efficacy.,0.8333333333333334,0.7416883675952811,1.0
+Development,Gold08,location,"various countries including Taiwan, United States, Bulgaria, Argentina, Estonia, Germany, Hungary, South Korea, Malaysia, Slovakia, South Africa, Spain, Austria, Belgium, Brazil, Canada, Czechia, France, Lithuania, Poland, Turkey, Egypt, Iran",1.0,0.7357922576865459,1.0
+Development,Gold08,population_text,"Sample sizes ranged from 6 to 230 participants, indicating a relatively small scale for some studies.",0.5,0.7602267930049669,0.6666666666666666
+Development,Gold08,medical_conditions,"Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Suicidal Ideation",0.6666666666666666,0.8024440878016126,0.5
+Development,Gold08,studies_tool,yes,0.0,0.7145706479317796,0.0
+Development,Gold08,tool_name,Positive and Negative Suicide Ideation Inventory (PANSI),1.0,0.7350414066173562,1.0
+Development,Gold08,tool_type,assessment,1.0,0.7192965652975601,0.0
+Development,Gold08,outcome_summary,"The studies indicate that ketamine infusions lead to significant reductions in suicidal symptoms, with one study reporting a 50% improvement in depressive symptoms within one day after a 1.0 mg/kg dose of R-ketamine. A notable 60% reduction in suicidal ideation was observed without severe adverse effects. However, the anti-suicidal effects weakened rapidly after Day 3. The variability in study design and measurement tools suggests a need for further research to confirm these findings.",1.0,0.7516994642915068,0.5714285714285714
+Development,Gold08,clinical_setting,inpatient and outpatient environments,1.0,0.7929518838396797,1.0
+Development,Gold08,demographics_summary,The studies included participants from adolescents aged 13 to 18 and adults up to 65 years. The inclusion criteria focused on major depressive disorder (MDD) and suicidal ideation (SI). This diversity in age groups emphasizes the need for tailored treatment approaches. Considering specific mental health conditions is crucial when evaluating treatment efficacy.,0.8333333333333334,0.7414568261485623,1.0
+Development,Gold08,location,"various countries including Taiwan, United States, Bulgaria, Argentina, Estonia, Germany, Hungary, South Korea, Malaysia, Slovakia, South Africa, Spain, Austria, Belgium, Brazil, Canada, Czechia, France, Lithuania, Poland, Turkey, Egypt, Iran",1.0,0.7355535173641071,1.0
+Development,Gold08,population_text,"Sample sizes ranged from 6 to 230 participants, indicating a relatively small scale for some studies.",1.0,0.7590978322225534,0.6666666666666666
+Development,Gold08,medical_conditions,"Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Suicidal Ideation",0.6666666666666666,0.8078227979818274,1.0
+Development,Gold08,studies_tool,yes,0.0,0.7145917900175504,0.0
+Development,Gold08,tool_name,Suicide Probability Scale (SPS),1.0,0.7297730854057872,1.0
+Development,Gold08,tool_type,assessment,1.0,0.7269890836122433,0.0
+Development,Gold08,outcome_summary,"The studies indicate that ketamine infusions lead to significant reductions in suicidal symptoms, with one study reporting a 50% improvement in depressive symptoms within one day after a 1.0 mg/kg dose of R-ketamine. A notable 60% reduction in suicidal ideation was observed without severe adverse effects. However, the anti-suicidal effects weakened rapidly after Day 3. The variability in study design and measurement tools suggests a need for further research to confirm these findings.",1.0,0.7527425292513227,0.5714285714285714
+Development,Gold08,clinical_setting,inpatient and outpatient environments,1.0,0.7991679172364851,1.0
+Development,Gold08,demographics_summary,The studies included participants from adolescents aged 13 to 18 and adults up to 65 years. The inclusion criteria focused on major depressive disorder (MDD) and suicidal ideation (SI). This diversity in age groups emphasizes the need for tailored treatment approaches. Considering specific mental health conditions is crucial when evaluating treatment efficacy.,0.8333333333333334,0.7416274450061117,1.0
+Development,Gold08,location,"various countries including Taiwan, United States, Bulgaria, Argentina, Estonia, Germany, Hungary, South Korea, Malaysia, Slovakia, South Africa, Spain, Austria, Belgium, Brazil, Canada, Czechia, France, Lithuania, Poland, Turkey, Egypt, Iran",1.0,0.7355535173641071,1.0
+Development,Gold08,population_text,"Sample sizes ranged from 6 to 230 participants, indicating a relatively small scale for some studies.",0.5,0.7590978322225534,0.6666666666666666
+Development,Gold08,medical_conditions,"Major Depressive Disorder (MDD), Treatment-Resistant Depression (TRD), Suicidal Ideation",0.6666666666666666,0.8024778542328209,0.5
+Development,Gold09,studies_tool,yes,0.0,0.7189335976447351,0.0
+Development,Gold09,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.7043643533828449,1.0
+Development,Gold09,tool_type,screening,1.0,0.730204195225223,1.0
+Development,Gold09,outcome_summary,"The study reviewed various suicide screening tools used in pediatric emergency departments, identifying key outcomes associated with these tools. The ASQ showed a positivity rate ranging from 28% to 51%, while the C-SSRS had mixed psychometric properties. The ASQ demonstrated acceptable sensitivity (60-93%) and specificity (43-92%) for predicting future suicide attempts. The review concluded that the choice of tool should be informed by the specific needs and resources of the department.",1.0,0.7875648360493636,1.0
+Development,Gold09,clinical_setting,Pediatric Emergency Departments,1.0,0.7290765416366617,1.0
+Development,Gold09,demographics_summary,"The demographics of participants in the studies indicate a diverse population with a notable representation of Black/African American youth and a predominance of female participants. Most studies reported a higher percentage of female participants, ranging from 39% to 73%. The age range of participants varied from 8 to 24 years, with many participants aged between 12 to 17 years. The mean age generally fell between 14 and 16 years.",1.0,0.8337097305887092,1.0
+Development,Gold09,location,USA,1.0,0.7364840730233654,1.0
+Development,Gold09,population_text,"A total of 43 papers were deemed eligible for the systematic review, with sample sizes ranging from as few as 30 participants to as many as 31,610 participants.",1.0,0.7342252661612888,1.0
+Development,Gold09,medical_conditions,"psychiatric and non-psychiatric conditions, medical/surgical concerns, general medical issues",1.0,0.8293907599842955,1.0
+Development,Gold09,studies_tool,yes,0.0,0.7246452103700748,0.0
+Development,Gold09,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),0.5,0.6955683616590461,1.0
+Development,Gold09,tool_type,screening,1.0,0.728805098809588,1.0
+Development,Gold09,outcome_summary,"The study reviewed various suicide screening tools used in pediatric emergency departments, identifying key outcomes associated with these tools. The ASQ showed a positivity rate ranging from 28% to 51%, while the C-SSRS had mixed psychometric properties. The ASQ demonstrated acceptable sensitivity (60-93%) and specificity (43-92%) for predicting future suicide attempts. The review concluded that the choice of tool should be informed by the specific needs and resources of the department.",1.0,0.7875648360493636,1.0
+Development,Gold09,clinical_setting,Pediatric Emergency Departments,1.0,0.7280271680269115,1.0
+Development,Gold09,demographics_summary,"The demographics of participants in the studies indicate a diverse population with a notable representation of Black/African American youth and a predominance of female participants. Most studies reported a higher percentage of female participants, ranging from 39% to 73%. The age range of participants varied from 8 to 24 years, with many participants aged between 12 to 17 years. The mean age generally fell between 14 and 16 years.",1.0,0.8340874788376561,1.0
+Development,Gold09,location,USA,1.0,0.7364790267237007,1.0
+Development,Gold09,population_text,"A total of 43 papers were deemed eligible for the systematic review, with sample sizes ranging from as few as 30 participants to as many as 31,610 participants.",1.0,0.7338819780139261,1.0
+Development,Gold09,medical_conditions,"psychiatric and non-psychiatric conditions, medical/surgical concerns, general medical issues",1.0,0.8294398685856654,1.0
+Development,Gold09,studies_tool,yes,0.0,0.7147699063169979,0.0
+Development,Gold09,tool_name,Suicidal Ideation Questionnaire (SIQ),0.5,0.7401186946213111,1.0
+Development,Gold09,tool_type,screening,1.0,0.730470618950549,1.0
+Development,Gold09,outcome_summary,"The study reviewed various suicide screening tools used in pediatric emergency departments, identifying key outcomes associated with these tools. The ASQ showed a positivity rate ranging from 28% to 51%, while the C-SSRS had mixed psychometric properties. The ASQ demonstrated acceptable sensitivity (60-93%) and specificity (43-92%) for predicting future suicide attempts. The review concluded that the choice of tool should be informed by the specific needs and resources of the department.",1.0,0.7849156992650035,1.0
+Development,Gold09,clinical_setting,Pediatric Emergency Departments,1.0,0.7282234642114168,1.0
+Development,Gold09,demographics_summary,"The demographics of participants in the studies indicate a diverse population with a notable representation of Black/African American youth and a predominance of female participants. Most studies reported a higher percentage of female participants, ranging from 39% to 73%. The age range of participants varied from 8 to 24 years, with many participants aged between 12 to 17 years. The mean age generally fell between 14 and 16 years.",1.0,0.8336989542497947,1.0
+Development,Gold09,location,USA,1.0,0.7364811340112434,1.0
+Development,Gold09,population_text,"A total of 43 papers were deemed eligible for the systematic review, with sample sizes ranging from as few as 30 participants to as many as 31,610 participants.",1.0,0.7338887775312742,1.0
+Development,Gold09,medical_conditions,"psychiatric and non-psychiatric conditions, medical/surgical concerns, general medical issues",1.0,0.8311130902805006,1.0
+Development,Gold09,studies_tool,yes,0.0,0.7189335976447351,0.0
+Development,Gold09,tool_name,Risk of Suicide Questionnaire (RSQ),0.5,0.7375633072320148,1.0
+Development,Gold09,tool_type,screening,1.0,0.7243416521617849,1.0
+Development,Gold09,outcome_summary,"The study reviewed various suicide screening tools used in pediatric emergency departments, identifying key outcomes associated with these tools. The ASQ showed a positivity rate ranging from 28% to 51%, while the C-SSRS had mixed psychometric properties. The ASQ demonstrated acceptable sensitivity (60-93%) and specificity (43-92%) for predicting future suicide attempts. The review concluded that the choice of tool should be informed by the specific needs and resources of the department.",1.0,0.7870610702470072,1.0
+Development,Gold09,clinical_setting,Pediatric Emergency Departments,1.0,0.7295351085570103,1.0
+Development,Gold09,demographics_summary,"The demographics of participants in the studies indicate a diverse population with a notable representation of Black/African American youth and a predominance of female participants. Most studies reported a higher percentage of female participants, ranging from 39% to 73%. The age range of participants varied from 8 to 24 years, with many participants aged between 12 to 17 years. The mean age generally fell between 14 and 16 years.",1.0,0.8336989542497947,1.0
+Development,Gold09,location,USA,1.0,0.7364551544477154,1.0
+Development,Gold09,population_text,"A total of 43 papers were deemed eligible for the systematic review, with sample sizes ranging from as few as 30 participants to as many as 31,610 participants.",1.0,0.7338887775312742,1.0
+Development,Gold09,medical_conditions,"psychiatric and non-psychiatric conditions, medical/surgical concerns, general medical issues",1.0,0.8254486950161617,1.0
+Development,Gold10,studies_tool,yes,0.0,0.7190033714948025,0.9333333333333332
+Development,Gold10,tool_name,Self-developed form,1.0,0.7479829102116252,1.0
+Development,Gold10,tool_type,assessment,0.0,0.7179148394194753,1.0
+Development,Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7647506816095094,1.0
+Development,Gold10,clinical_setting,mental health settings,0.0,0.7981228164633651,1.0
+Development,Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.777934447762174,0.8
+Development,Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7281127857687607,1.0
+Development,Gold10,duration_value,92,0.0,0.742074216509592,0.5
+Development,Gold10,duration_text,June-August 2022,1.0,0.7433862494509329,1.0
+Development,Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7593372153508554,1.0
+Development,Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
+Development,Gold10,studies_tool,yes,0.0,0.7246409619308549,0.8461538461538461
+Development,Gold10,tool_name,Depression Scale of the Center for Epidemiological Studies (CES-D),1.0,0.7212667014558077,1.0
+Development,Gold10,tool_type,assessment,0.0,0.7214402873825448,1.0
+Development,Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7646638782149617,1.0
+Development,Gold10,clinical_setting,mental health settings,0.0,0.8051338015280556,1.0
+Development,Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7798494658767606,0.8
+Development,Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7374675800923769,1.0
+Development,Gold10,duration_value,92,0.0,0.7421921105330905,1.0
+Development,Gold10,duration_text,June-August 2022,1.0,0.7431103494852362,1.0
+Development,Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7595102965824213,1.0
+Development,Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839797911360459,1.0
+Development,Gold10,studies_tool,yes,0.0,0.720990841437897,0.9
+Development,Gold10,tool_name,Suicide Behavior Questionnaire (SBQ),1.0,0.7365392679377157,1.0
+Development,Gold10,tool_type,assessment,1.0,0.7269890836122432,1.0
+Development,Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7655247936100334,1.0
+Development,Gold10,clinical_setting,mental health settings,0.0,0.8036734625341131,1.0
+Development,Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7679858127506144,0.8
+Development,Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7280659134321538,1.0
+Development,Gold10,duration_value,92,0.0,0.7421921105330905,0.5
+Development,Gold10,duration_text,June-August 2022,1.0,0.723025332751237,1.0
+Development,Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7576667204443398,1.0
+Development,Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
+Development,Gold10,studies_tool,yes,0.0,0.7145912631445546,0.9
+Development,Gold10,tool_name,Self-Injurious Thoughts and Behaviors Interview (SITBI),1.0,0.725296984125016,1.0
+Development,Gold10,tool_type,assessment,0.0,0.7216610074846023,1.0
+Development,Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.76475011594825,1.0
+Development,Gold10,clinical_setting,mental health settings,0.0,0.804251838631073,1.0
+Development,Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.777934447762174,0.8
+Development,Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7327937812157405,1.0
+Development,Gold10,duration_value,92,0.0,0.7422355279161206,0.5
+Development,Gold10,duration_text,June-August 2022,1.0,0.7431179184555657,1.0
+Development,Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7576941416039223,1.0
+Development,Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7840940165727055,1.0
+Development,Gold10,studies_tool,yes,0.0,0.7208095455674991,0.8571428571428571
+Development,Gold10,tool_name,Depression Symptom Index-Suicide Subscale (DSI-SS),1.0,0.7240777048346643,1.0
+Development,Gold10,tool_type,assessment,0.0,0.7174416564783984,1.0
+Development,Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7647306265339328,1.0
+Development,Gold10,clinical_setting,mental health settings,0.0,0.7933751904438298,1.0
+Development,Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.778226754091001,0.8
+Development,Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7374975332344716,1.0
+Development,Gold10,duration_value,92,0.0,0.7421921105330905,0.5
+Development,Gold10,duration_text,June-August 2022,1.0,0.736259458522491,1.0
+Development,Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7576667204443398,1.0
+Development,Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7840940165727055,1.0
+Development,Gold10,studies_tool,yes,0.0,0.7189335976447351,1.0
+Development,Gold10,tool_name,Measures the perception or belief of possible situations after COVID-19 infection (MPBS – COVID-19),1.0,0.6793161033784347,1.0
+Development,Gold10,tool_type,assessment,0.0,0.7243784028846562,1.0
+Development,Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7671211276981671,1.0
+Development,Gold10,clinical_setting,mental health settings,0.0,0.805147060378264,1.0
+Development,Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7851049015542529,0.8
+Development,Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7374675800923769,1.0
+Development,Gold10,duration_value,92,0.0,0.7422355279161206,0.5
+Development,Gold10,duration_text,June-August 2022,1.0,0.723025332751237,1.0
+Development,Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7593372153508554,1.0
+Development,Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7840308650033491,1.0
+Development,Gold10,studies_tool,yes,0.0,0.7190442348592526,1.0
+Development,Gold10,tool_name,Beck Suicidal Ideas Scale (SSI),0.5,0.739781160251759,1.0
+Development,Gold10,tool_type,assessment,0.0,0.7215043528140105,1.0
+Development,Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.764730157199551,1.0
+Development,Gold10,clinical_setting,mental health settings,0.0,0.8051817926807093,1.0
+Development,Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7852139866842068,0.8
+Development,Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7259683100288651,1.0
+Development,Gold10,duration_value,92,0.0,0.7420433796929736,0.5
+Development,Gold10,duration_text,June-August 2022,1.0,0.7366179763867712,1.0
+Development,Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7576941416039226,1.0
+Development,Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
+Development,Gold10,studies_tool,yes,0.0,0.7205699531093086,0.8461538461538461
+Development,Gold10,tool_name,Beck Depression Inventory (BDI-II),1.0,0.7700612627339067,1.0
+Development,Gold10,tool_type,assessment,0.0,0.7243250455484228,1.0
+Development,Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.764730157199551,1.0
+Development,Gold10,clinical_setting,mental health settings,0.0,0.8041280379418461,1.0
+Development,Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7779582053568532,0.8
+Development,Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7327913832866422,1.0
+Development,Gold10,duration_value,92,0.0,0.7420433796929736,0.5
+Development,Gold10,duration_text,June-August 2022,1.0,0.7319516234041893,1.0
+Development,Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7559769076400412,1.0
+Development,Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
+Development,Gold10,studies_tool,yes,0.0,0.7327449325701968,0.9
+Development,Gold10,tool_name,State-Trait Anxiety Inventory (STAI),1.0,0.7550646894067863,1.0
+Development,Gold10,tool_type,assessment,0.0,0.7270797162442811,1.0
+Development,Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.76475011594825,1.0
+Development,Gold10,clinical_setting,mental health settings,0.0,0.8048476462143762,1.0
+Development,Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.777934447762174,0.8
+Development,Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7233749030096608,1.0
+Development,Gold10,duration_value,92,0.0,0.7420433796929736,1.0
+Development,Gold10,duration_text,June-August 2022,1.0,0.7227502846293481,1.0
+Development,Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7593372153508554,1.0
+Development,Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
+Development,Gold11,studies_tool,yes,0.0,0.7191073810723868,0.0
+Development,Gold11,tool_name,Suicidal Behaviors Questionnaire-Revised (SBQ-R),1.0,0.7364836156713169,1.0
+Development,Gold11,tool_type,assessment,1.0,0.7189969694207817,1.0
+Development,Gold11,outcome_summary,"The study identifies significant predictors of mental health issues, particularly gender identity and sexual orientation. The inclusion of DHEQ factors improved the model's explanatory power, indicating that gender expression and family rejection influence mental health outcomes. There are significant correlations between suicidal behaviors and depression, highlighting the overlap between these issues. The findings suggest a need for a multifaceted approach to address mental health in LGBTQ+ populations.",0.75,0.7552084985329905,1.0
+Development,Gold11,clinical_setting,clinical settings,0.0,0.8357173411219753,1.0
+Development,Gold11,demographics_summary,"The study included 509 LGBTQ+ identifying adults aged 18 to 60 years, with a mean age of 29.70 years. The gender identity breakdown shows 33.3% cisgender women, 43.0% cisgender men, 2.6% trans women, 8.4% trans men, and 12.6% non-binary/other. In terms of sexual orientation, 12.4% identified as lesbian, 39.6% as gay, and 39.5% as bisexual. The majority of participants were Caucasian (86.2%) and resided in urban areas (83%).",1.0,0.8363547817020202,1.0
+Development,Gold11,location,Spain,1.0,0.7434781982804148,1.0
+Development,Gold11,duration_value,21900,0.0,0.7824360068876159,0.0
+Development,Gold11,duration_text,March - May 2021,1.0,0.7393507982739725,1.0
+Development,Gold11,population_size,509,1.0,0.748895878811146,1.0
+Development,Gold11,population_text,509 LGBTQ+ adults aged 18 to 60 years,1.0,0.7488074237398277,1.0
+Development,Gold12,studies_tool,yes,0.0,0.7191073810723868,0.0
+Development,Gold12,tool_name,Safety Planning Intervention (SPI),1.0,0.7251002109851618,1.0
+Development,Gold12,tool_type,assessment,1.0,0.7268846549723573,1.0
+Development,Gold12,outcome_summary,"The study found that the performance of large language models (LLMs) varied significantly across different scoring systems and steps of the safety plan. LLaMA 3 achieved the highest predictive performance for warning signs, while o3-mini excelled in scoring internal coping strategies. The three-point scoring systems improved predictive power compared to the original four-point system, with mean performance scores ranging from 59.53 to 91.72. Automated tools like SPIFR can provide timely feedback to clinicians, potentially improving safety planning interventions and reducing patient suicide risk.",1.0,0.777195063221172,1.0
+Development,Gold12,clinical_setting,outpatient behavioral health settings,1.0,0.8121603377913588,1.0
+Development,Gold12,location,"New York State, USA",1.0,0.7854155868356884,1.0
+Development,Gold12,population_size,266,1.0,0.7487299311150716,1.0
+Development,Gold12,population_text,266 deidentified Safety Planning Interventions (SPIs) from outpatient mental health settings in New York,1.0,0.7284104787452425,1.0
+Development,Gold13,studies_tool,yes,0.0,0.7061027194997388,0.0
+Development,Gold13,tool_name,Suicide Crisis Inventory-2 (SCI-2),1.0,0.7533766411266879,1.0
+Development,Gold13,tool_type,assessment,1.0,0.7120261785611842,1.0
+Development,Gold13,outcome_summary,"The study validated the Korean version of the Suicide Crisis Inventory-2 (SCI-2) through exploratory and confirmatory factor analyses, revealing a four-factor structure related to suicidal ideation. The tool demonstrated strong model fits and excellent internal consistency (α=0.97), indicating its effectiveness in assessing suicidal thoughts and symptoms. Limitations included a non-representative sample and the cross-sectional nature of the data, which restricts predictive validity. Further research is needed to enhance its applicability across diverse populations.",0.875,0.780357016536294,1.0
+Development,Gold13,clinical_setting,"emergency departments, mental health clinics, primary care settings",0.0,0.7627328774175192,1.0
+Development,Gold13,demographics_summary,"The participants in the study consisted of 1,061 individuals, with a majority being women (72.2%, n=766) and men making up 27.8% (n=295). The average age of participants was 30.56 years (±8.49), with ages ranging from 19 to 68 years. In terms of education, 59.8% had completed a bachelor's degree, while 20.3% had a master's degree, and 2.8% held a doctorate. The marital status of the participants showed that 69.1% were single or never married, 28.7% were married, and a small percentage were cohabitating, separated, divorced, or widowed.",1.0,0.836653164171144,1.0
+Development,Gold13,location,South Korea,1.0,0.7700547166709285,1.0
+Development,Gold13,duration_value,62,0.0,0.742074216509592,0.0
+Development,Gold13,duration_text,August 2020 - October 2020,1.0,0.7753504279394561,1.0
+Development,Gold13,population_size,1061,1.0,0.7487793679615343,1.0
+Development,Gold13,population_text,"N=1,061 participants",1.0,0.7696628102482285,1.0
+Development,Gold13,medical_conditions,"depression, anxiety, suicidality",0.0,0.7863648926157464,1.0
+Development,Gold14,studies_tool,yes,0.0,0.7321591734902773,0.0
+Development,Gold14,tool_name,Computerized Adaptive Screen for Suicidal Youth (CASSY),1.0,0.7065726806942386,1.0
+Development,Gold14,tool_type,screening,1.0,0.7302204738859274,1.0
+Development,Gold14,outcome_summary,"The CASSY tool effectively stratified youth into four levels of predicted suicide risk, demonstrating strong predictive validity with actual suicide attempts aligning with predicted thresholds. For instance, only 2.1% of those classified as low risk made a suicide attempt, indicating the tool's effectiveness. Limitations included the exclusion of non-English speaking youths and potential biases from missing data. Overall, the CASSY was validated as a valuable resource for assessing suicide risk in youth, enhancing accuracy compared to traditional methods.",1.0,0.771383559236746,1.0
+Development,Gold14,clinical_setting,emergency department,1.0,0.7375279644475294,1.0
+Development,Gold14,demographics_summary,"The demographics of participants indicate a diverse group of adolescents, with a notable representation of females and a majority identifying as White. The median age of participants is 15.2 years. The sample includes 40.5% males and 59.5% females, with various racial backgrounds including 55.6% White and 22.0% Black or African American. Additionally, 42.8% of participants’ families received public assistance.",1.0,0.8391474240831753,1.0
+Development,Gold14,location,USA,0.0,0.7364840730233654,0.0
+Development,Gold14,duration_value,90,0.0,0.742222633959002,0.0
+Development,Gold14,population_size,10664,1.0,0.762372759641177,1.0
+Development,Gold14,population_text,"N=10,664 youths approached",1.0,0.7629927843406848,1.0
+Development,Gold14,medical_conditions,"mental health conditions, unintentional injuries, non-suicidal self-injury, psychiatric complaints, suicidal ideation, suicide attempts",1.0,0.7829564955196068,1.0
+Development,Gold15,studies_tool,yes,0.0,0.7062913841970365,0.0
+Development,Gold15,tool_name,Ask Suicide-Screening Questions (ASQ),0.0,0.7046103707295718,1.0
+Development,Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7816432787309436,0.75
+Development,Gold15,clinical_setting,pediatric emergency departments,1.0,0.7347542674667369,1.0
+Development,Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7465870205420074,1.0
+Development,Gold15,duration_value,14235,0.0,0.7824360068876159,1.0
+Development,Gold15,duration_text,January 2004 - December 2024,1.0,0.7775808841193402,1.0
+Development,Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7695222007627861,1.0
+Development,Gold15,studies_tool,yes,0.0,0.7250327318913966,0.0
+Development,Gold15,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),0.0,0.6954683976643201,1.0
+Development,Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7775860831283433,1.0
+Development,Gold15,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Development,Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7581911154020601,1.0
+Development,Gold15,duration_value,14235,0.0,0.7824475797744913,1.0
+Development,Gold15,duration_text,January 2004 - December 2024,1.0,0.7807698531547494,1.0
+Development,Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7655693941559695,1.0
+Development,Gold15,studies_tool,yes,0.0,0.7165652737450912,0.0
+Development,Gold15,tool_name,Child and Adolescent Needs and Strengths Mental Health (CANS-MH 3.0),1.0,0.7480230692478017,1.0
+Development,Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7778899714135971,0.75
+Development,Gold15,clinical_setting,pediatric emergency departments,1.0,0.7351196829439569,1.0
+Development,Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7524019099311038,1.0
+Development,Gold15,duration_value,14235,0.0,0.7824360068876159,1.0
+Development,Gold15,duration_text,January 2004 - December 2024,1.0,0.7808443307059493,1.0
+Development,Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7655237269360353,1.0
+Development,Gold15,studies_tool,yes,0.0,0.7248092141692893,0.0
+Development,Gold15,tool_name,Computerized Adaptive Screen for Suicidal Youth (CASSY),1.0,0.7065726806942386,1.0
+Development,Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7779163225441547,0.75
+Development,Gold15,clinical_setting,pediatric emergency departments,1.0,0.7347542674667369,1.0
+Development,Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7410750096189435,1.0
+Development,Gold15,duration_value,14235,0.0,0.774487024431739,1.0
+Development,Gold15,duration_text,January 2004 - December 2024,1.0,0.7741638131911466,1.0
+Development,Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7598072260689195,1.0
+Development,Gold15,studies_tool,yes,0.0,0.7147699063169979,0.0
+Development,Gold15,tool_name,MyHEARTSMAP digital psychosocial self-assessment,1.0,0.7131239283462273,1.0
+Development,Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7778925203212882,0.75
+Development,Gold15,clinical_setting,pediatric emergency departments,1.0,0.7347542674667369,1.0
+Development,Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7408671843914728,1.0
+Development,Gold15,duration_value,14235,0.0,0.7824360068876159,1.0
+Development,Gold15,duration_text,January 2004 - December 2024,1.0,0.7808443307059493,1.0
+Development,Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7694794618172188,1.0
+Development,Gold15,studies_tool,yes,0.0,0.7188355349669625,0.0
+Development,Gold15,tool_name,HEADS-ED tool,1.0,0.7893304140129397,1.0
+Development,Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7817380911030182,0.75
+Development,Gold15,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Development,Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7466725642620995,1.0
+Development,Gold15,duration_value,14235,0.0,0.774487024431739,1.0
+Development,Gold15,duration_text,January 2004 - December 2024,1.0,0.7723058373956294,1.0
+Development,Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7655994505899123,1.0
+Development,Gold15,studies_tool,yes,0.0,0.7188355349669625,0.0
+Development,Gold15,tool_name,Childhood Acuity of Psychiatric Illness scale (CAPI),1.0,0.725850145496134,1.0
+Development,Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7778953194509596,0.75
+Development,Gold15,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Development,Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.740770568253589,1.0
+Development,Gold15,duration_value,14235,0.0,0.7838544748511725,1.0
+Development,Gold15,duration_text,January 2004 - December 2024,1.0,0.780882228619283,1.0
+Development,Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7559947224458732,1.0
+Development,Gold16,studies_tool,yes,0.0,0.7188297859148374,0.0
+Development,Gold16,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.709473517665754,1.0
+Development,Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.7734093669170935,1.0
+Development,Gold16,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Development,Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7387772028321787,1.0
+Development,Gold16,location,USA,1.0,0.7325516034650045,1.0
+Development,Gold16,duration_value,7665,0.0,0.7824360068876159,1.0
+Development,Gold16,duration_text,1990-2021,1.0,0.7423266195957262,1.0
+Development,Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,1.0,0.7149642535797248,1.0
+Development,Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",1.0,0.7655506324310285,1.0
+Development,Gold16,studies_tool,yes,0.0,0.7246315580651693,0.0
+Development,Gold16,tool_name,The Suicidal Ideation Questionnaire Junior (SIQ-JR),1.0,0.7318084258795631,1.0
+Development,Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.7732082379293105,1.0
+Development,Gold16,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Development,Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7517002617800155,1.0
+Development,Gold16,location,USA,1.0,0.7364840730233654,1.0
+Development,Gold16,duration_value,7665,0.0,0.7689717978227352,1.0
+Development,Gold16,duration_text,1990-2021,1.0,0.7637895819751582,1.0
+Development,Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,0.2727272727272727,0.7156217083884754,1.0
+Development,Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",1.0,0.7706647437241556,1.0
+Development,Gold16,studies_tool,yes,0.0,0.7148026442154674,0.0
+Development,Gold16,tool_name,The Columbia Suicide Severity Rating Scale (C-SSRS),1.0,0.7010346909037138,1.0
+Development,Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.7732082379293104,1.0
+Development,Gold16,clinical_setting,pediatric emergency departments,1.0,0.7346276125118433,1.0
+Development,Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7425315318455935,1.0
+Development,Gold16,location,USA,1.0,0.7364551544477154,1.0
+Development,Gold16,duration_value,7665,0.0,0.7824656273232381,1.0
+Development,Gold16,duration_text,1990-2021,1.0,0.7485354815476971,1.0
+Development,Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,1.0,0.7142391568158205,1.0
+Development,Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",1.0,0.7757272025754207,1.0
+Development,Gold16,studies_tool,yes,0.0,0.723435934936505,0.0
+Development,Gold16,tool_name,The Self-Harm Behavior Questionnaire (SHBQ),1.0,0.7510187993497788,1.0
+Development,Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.776131630904331,1.0
+Development,Gold16,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Development,Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7425095157559102,1.0
+Development,Gold16,location,USA,1.0,0.734085092439642,1.0
+Development,Gold16,duration_value,7665,0.0,0.7824360068876159,1.0
+Development,Gold16,duration_text,1990-2021,1.0,0.7538259207375525,1.0
+Development,Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,0.2727272727272727,0.7197934077372358,1.0
+Development,Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",0.6666666666666666,0.7764869208400776,1.0
+Development,Gold16,studies_tool,yes,0.0,0.7234592308823681,0.0
+Development,Gold16,tool_name,The Suicide Probability Scale (SPS),1.0,0.7298516288284495,1.0
+Development,Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.7731807375641683,1.0
+Development,Gold16,clinical_setting,pediatric emergency departments,1.0,0.7346909041825641,1.0
+Development,Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7375517656677989,1.0
+Development,Gold16,location,USA,1.0,0.7364339020282822,1.0
+Development,Gold16,duration_value,7665,0.0,0.7824162994797346,1.0
+Development,Gold16,duration_text,1990-2021,1.0,0.7528238577792766,1.0
+Development,Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,1.0,0.7167896386796025,1.0
+Development,Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",1.0,0.7752812100763234,1.0
+Development,Gold17,studies_tool,yes,0.0,0.7191073810723868,0.0
+Development,Gold17,tool_name,Harkavy-Asnis Suicide Scale (HASS),1.0,0.7252500499686235,1.0
+Development,Gold17,outcome_summary,"Certain interventions like Dialectical Behavior Therapy (DBT) and Brief Cognitive Behavioral Therapy (BCBT) show significant reductions in self-harm behaviors compared to treatment as usual. DBT has an odds ratio of 0.46, indicating a substantial reduction in the likelihood of repeat self-harm. However, family interventions show no clear advantage, with an odds ratio of 1.00. Overall, findings are mixed, highlighting the need for further research to identify effective strategies.",1.0,0.0,1.0
+Development,Gold17,clinical_setting,"pediatric emergency departments, inpatient and acute care hospitals, specialty behavioral health clinics, primary care settings, specialty medical clinics, school-based clinics",1.0,0.760758295815449,1.0
+Development,Gold17,demographics_summary,"The demographics of participants for whom the tools are used vary based on the specific screening and assessment measures. Many tools are applicable to a wide age range, starting from as young as 8 years old up to adults. Some tools are specifically designed for adolescents, such as the Suicidal Ideation Questionnaire for ages 14 to 17. The tools are designed to assess suicidal risk among diverse populations, including adolescents and adults.",0.7142857142857143,0.7809086247094719,1.0
+Development,Gold17,medical_conditions,"mental health disorders, depression, anxiety, mood disorders",1.0,0.7973196044313489,1.0
+Development,Gold18,studies_tool,yes,0.0,0.7062913841970365,0.0
+Development,Gold18,tool_name,Suicide Behaviors Questionnaire–Autism Spectrum Conditions (SBQ-ASC),1.0,0.7271487379888231,1.0
+Development,Gold18,tool_type,assessment,1.0,0.721977916888572,1.0
+Development,Gold18,outcome_summary,"The study found that feelings of entrapment significantly mediated the relationship between defeat and suicidal ideation in autistic adults. This indicates that when individuals feel defeated, they are more likely to experience entrapment, which increases suicidal thoughts. While camouflaging and intolerance of uncertainty were associated with suicidal ideation, they did not moderate the relationship between defeat and entrapment. The findings emphasize the need for targeted interventions for suicide prevention in the autistic community.",0.6666666666666666,0.7854053491526388,1.0
+Development,Gold18,clinical_setting,mental health care for autistic individuals,1.0,0.7462075002462286,1.0
+Development,Gold18,demographics_summary,"The participants in the study were predominantly adults aged between 18 and 63 years, with a mean age of 32.14 years. The gender distribution was roughly equal, although more females participated. Nearly 70% of participants had A-Level qualifications or above, indicating a cognitively able group. The study did not measure socioeconomic status, which is an important factor related to suicide risk.",1.0,0.8206506066745881,1.0
+Development,Gold18,population_size,247,1.0,0.7487299311150716,0.0
+Development,Gold18,population_text,247 data sets used in the final analysis,1.0,0.7470674011590063,1.0
+Development,Gold19,studies_tool,yes,0.0,0.7189335976447351,0.0
+Development,Gold19,tool_name,Nurses' Global Assessment of Suicide Risk (NGASR),1.0,0.7070609414384187,1.0
+Development,Gold19,tool_type,assessment,1.0,0.7247301009719992,1.0
+Development,Gold19,outcome_summary,"The study concluded that the Spanish version of the Nurses' Global Assessment of Suicide Risk (NGASR) is a reliable and valid tool for assessing suicide risk in young, nonclinical populations. It demonstrated high reliability with a Kuder-Richardson Index of 0.83 and strong correlations with established measures of depression and suicidal behavior. Limitations included a lack of gender equity and a small sample size, which may affect generalizability. Future research should aim to include more diverse populations and conduct confirmatory factor analysis.",1.0,0.788756271880597,0.7142857142857143
+Development,Gold19,clinical_setting,clinical settings,1.0,0.859024306868167,0.5
+Development,Gold19,demographics_summary,"The participants in the study consisted of 151 university students with a mean age of 22.83 years, ranging from 19 to 51 years. The demographic breakdown included 35 females (23.2%) and 116 males (76.8%). Most participants were single (69.5%) and a significant portion reported health problems (36.4%).",1.0,0.8363917793452741,0.6666666666666666
+Development,Gold19,location,Spain,1.0,0.7503381896569721,1.0
+Development,Gold19,duration_value,30660,0.0,0.7824360068876159,0.0
+Development,Gold19,duration_text,May 2022 - May 2023,1.0,0.7756930870526939,1.0
+Development,Gold19,population_size,181,1.0,0.7409376679467456,1.0
+Development,Gold19,population_text,151 university students and 30 mental health experts,1.0,0.7377618758586271,1.0
+Development,Gold19,medical_conditions,"mental health problems, history of mental health issues, depression",1.0,0.7812567074520401,1.0
+Development,Gold20,studies_tool,yes,0.0,0.7191073810723868,0.0
+Development,Gold20,tool_name,Mental Wellness Tool-13 (mwTool-13),1.0,0.7869767536975217,1.0
+Development,Gold20,tool_type,screening,1.0,0.7141601237649335,1.0
+Development,Gold20,outcome_summary,"The mwTool-13 demonstrated high sensitivity for identifying common mental disorders (CMD) at 91.50% and suicide risk (SR) at 86.84%, indicating its effectiveness in detection. However, it showed lower sensitivity for alcohol use disorder (AUD) at 56.67% and substance use disorder (SUD) at 64.52%, suggesting areas for improvement. The study highlighted a significant burden of mental health disorders in South Africa, with 36% of participants diagnosed with at least one disorder. The findings support the need for expanded mental health screening services in primary and community care settings.",1.0,0.7601439891681103,1.0
+Development,Gold20,clinical_setting,primary and community care settings,1.0,0.8039999465794017,1.0
+Development,Gold20,demographics_summary,"The study included 1885 individuals with an average age of 39 years, ranging from 18 to 88 years. 65% of participants were female, while 35% were male. The majority identified as black (97.3%), with small percentages identifying as white (0.9%), Indian (0.1%), colored (1.6%), and other (0.1%). Most participants spoke isiXhosa (97.4%), and a significant portion were single (59.1%).",1.0,0.8366076920773006,1.0
+Development,Gold20,location,"Eastern Cape Province, South Africa",1.0,0.7741487237815456,1.0
+Development,Gold20,duration_value,14,0.0,0.7421921105330905,0.0
+Development,Gold20,duration_text,over a 2-week period,1.0,0.7977473398800358,1.0
+Development,Gold20,population_size,1885,1.0,0.7115486768612307,1.0
+Development,Gold20,population_text,"1,885 participants who were eligible to participate in the study",1.0,0.7648725004998297,1.0
+Development,Gold20,medical_conditions,"Common Mental Disorders (CMD), Severe Mental Disorders (SMD), Alcohol Use Disorder (AUD), Substance Use Disorder (SUD), Suicide Risk (SR), tuberculosis (TB), HIV",1.0,0.8054443572871659,1.0
+Held-out,HO01,studies_tool,no,0.0,0.6941085893258772,0.0
+Held-out,HO02,studies_tool,yes,0.0,0.7061027194997388,0.0
+Held-out,HO02,tool_name,Beck Scale for Suicide Ideation (BSS),1.0,0.7355022652303081,1.0
+Held-out,HO02,tool_type,screening,1.0,0.730193267905563,1.0
+Held-out,HO02,outcome_summary,The study concluded that the German version of the Beck Scale for Suicide Ideation (BSS) is a reliable and valid screening instrument for identifying suicidal individuals. It effectively detected suicidal thoughts in the general population with a prevalence rate of 4.6%. The study highlighted good construct validity through substantial correlation coefficients with other self-report measures. Limitations include reliance on self-report data and the need for further research on predictive validity and test-retest reliability.,1.0,0.7800956381575861,1.0
+Held-out,HO02,clinical_setting,various clinical settings,1.0,0.0,1.0
+Held-out,HO02,demographics_summary,"The participants included 2450 individuals, with 1130 men and 1320 women. The mean age was 50.51 years, with ages ranging from 18 to 95 years. A significant portion, 59.9%, lived with a partner, and 22.4% had at least one child. The educational background varied, with 36.0% having completed Year 9 and 10.4% holding a university degree.",1.0,0.8225981300951156,1.0
+Held-out,HO02,location,Federal Republic of Germany,1.0,0.7329595452190031,1.0
+Held-out,HO02,duration_value,6570,0.0,0.755529670971832,
+Held-out,HO02,duration_text,2014,0.0,0.7285490279957171,1.0
+Held-out,HO02,population_size,2450,1.0,0.7487299311150716,1.0
+Held-out,HO02,population_text,N=2450 individuals aged 18 years and older,0.5,0.7644007278020098,1.0
+Held-out,HO02,medical_conditions,"mental health issues, depression, anxiety",0.6666666666666666,0.7864150980620542,1.0
+Held-out,HO03,studies_tool,yes,0.0,0.7191073810723868,0.0
+Held-out,HO03,tool_name,nomogram,1.0,0.7737098260908452,1.0
+Held-out,HO03,tool_type,screening,0.0,0.7203314612848328,1.0
+Held-out,HO03,outcome_summary,"The nomogram demonstrated favorable predictive accuracy with a C-index of 0.746 in the training cohort and 0.703 in the validation cohort. Time-dependent ROC analysis indicated strong accuracy in predicting suicide risk, with AUC values of 0.831 for 1-year predictions. Kaplan-Meier survival analysis confirmed significant differences in suicide survival rates between high-risk and low-risk groups. Limitations include reliance on the SEER database and the need for external validation.",1.0,0.7846843913863522,1.0
+Held-out,HO03,clinical_setting,"oncology clinics, mental health services, primary care settings, hospitals, palliative care",0.0,0.7523227531852177,1.0
+Held-out,HO03,demographics_summary,"The study analyzed a total of 176,730 prostate cancer patients. 52.4% were aged 64 years or younger, while 57.6% were older than 64 years. In terms of race, 12.8% were Black, 79.3% were White, and 7.9% were of other races. The marital status showed that 12.6% were separated, divorced, or widowed, 76.0% were married, and 11.4% were single.",0.8888888888888888,0.7954672390420564,1.0
+Held-out,HO03,location,United States,1.0,0.7408468405851178,1.0
+Held-out,HO03,duration_value,6205,0.0,0.7823983655170238,0.0
+Held-out,HO03,duration_text,"January 1, 2004 - December 31, 2021",1.0,0.7604422478913166,1.0
+Held-out,HO03,population_size,176730,1.0,0.762359203839671,1.0
+Held-out,HO03,population_text,"N=176,730 prostate cancer patients diagnosed",1.0,0.7551102380640126,1.0
+Held-out,HO03,medical_conditions,prostate cancer,1.0,0.7627324903959236,1.0
+Held-out,HO04,studies_tool,no,0.0,0.736290730496312,0.0
+Held-out,HO05,studies_tool,yes,0.0,0.7188297859148374,0.0
+Held-out,HO05,tool_name,SBQ-ASC,1.0,0.6934889109155179,1.0
+Held-out,HO05,tool_type,screening,0.0,0.7258915188175732,1.0
+Held-out,HO05,outcome_summary,"The study concluded that the Suicide Behaviours Questionnaire—Autism Spectrum Conditions (SBQ-ASC) is a valid and reliable tool for assessing suicidality in autistic and possibly autistic adults. It demonstrated strong measurement invariance, high reliability, and excellent sensitivity and specificity in identifying individuals at risk of suicidality. Key adaptations were made to enhance the tool's relevance for autistic individuals, addressing a significant gap in assessment tools for this population.",0.5,0.7864073938830537,1.0
+Held-out,HO05,demographics_summary,"The study included a total of 421 individuals divided into groups based on autism status: 308 autistic individuals, 113 possibly autistic individuals, and 268 non-autistic individuals. The majority were UK residents, with a significant representation of White or Caucasian ethnicity. The mean age for the autistic group was 39.71 years, while the possibly autistic group had a mean age of 40.34 years, and the non-autistic group had a mean age of 41.57 years. Living arrangements varied, with some participants living independently and others with flatmates.",1.0,0.8197424126556182,1.0
+Held-out,HO05,location,UK,1.0,0.7259736143753233,1.0
+Held-out,HO05,population_size,421,1.0,0.7487299311150716,0.0
+Held-out,HO05,population_text,"421 participants consisting of 308 autistic adults, 113 possibly autistic adults, and 268 non-autistic adults.",0.75,0.7524493340507888,1.0
+Held-out,HO05,medical_conditions,Autism Spectrum Condition (ASC),0.5,0.7264999077425807,0.4545454545454545
+Held-out,HO05,studies_tool,yes,0.0,0.7062913841970365,0.0
+Held-out,HO05,tool_name,SBQ-R,0.0,0.7104759729858783,1.0
+Held-out,HO05,tool_type,screening,0.0,0.730204195225223,1.0
+Held-out,HO05,outcome_summary,"The study concluded that the Suicide Behaviours Questionnaire—Autism Spectrum Conditions (SBQ-ASC) is a valid and reliable tool for assessing suicidality in autistic and possibly autistic adults. It demonstrated strong measurement invariance, high reliability, and excellent sensitivity and specificity in identifying individuals at risk of suicidality. Key adaptations were made to enhance the tool's relevance for autistic individuals, addressing a significant gap in assessment tools for this population.",0.6666666666666666,0.7864073938830537,1.0
+Held-out,HO05,demographics_summary,"The study included a total of 421 individuals divided into groups based on autism status: 308 autistic individuals, 113 possibly autistic individuals, and 268 non-autistic individuals. The majority were UK residents, with a significant representation of White or Caucasian ethnicity. The mean age for the autistic group was 39.71 years, while the possibly autistic group had a mean age of 40.34 years, and the non-autistic group had a mean age of 41.57 years. Living arrangements varied, with some participants living independently and others with flatmates.",1.0,0.8220458532585077,1.0
+Held-out,HO05,location,UK,1.0,0.725841412467132,1.0
+Held-out,HO05,population_size,421,1.0,0.7487630903130555,1.0
+Held-out,HO05,population_text,"421 participants consisting of 308 autistic adults, 113 possibly autistic adults, and 268 non-autistic adults.",1.0,0.752205354995422,1.0
+Held-out,HO05,medical_conditions,Autism Spectrum Condition (ASC),0.0,0.7265710013604809,0.4545454545454545
+Held-out,HO06,studies_tool,no,0.0,0.7326340667936323,0.0
+Held-out,HO07,studies_tool,yes,0.0,0.7191073810723868,0.0
+Held-out,HO07,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6952016483076812,1.0
+Held-out,HO07,tool_type,assessment,1.0,0.7268846549723573,1.0
+Held-out,HO07,outcome_summary,"The study validated the International Trauma Questionnaire (ITQ) for assessing PTSD and Complex PTSD (CPTSD) in Chilean young adults. It found that both a second-order bifactor model and a first-order six-factor model provided acceptable fit indices, with the bifactor model showing superior fit. The ITQ demonstrated concurrent validity, correlating PTSD and DSO symptoms with traumatic events and mental health issues. This validation offers reliable psychometric evidence for the ITQ in diagnosing trauma-related disorders in Latin America.",1.0,0.7819501350543931,0.4
+Held-out,HO07,clinical_setting,mental health services,0.0,0.7424718176590646,1.0
+Held-out,HO07,demographics_summary,"The study involved a sample of 275 Chilean young adults, with a mean age of 21.26 years (SD = 2.42). A significant majority, 74.2%, of the participants were female. Additionally, 16% of participants indicated they were currently in psychological or psychiatric treatment, while 32% reported having had a mental health problem or received a psychiatric diagnosis during childhood or adolescence.",1.0,0.8028853800488963,1.0
+Held-out,HO07,location,Chile,1.0,0.7645132735471729,1.0
+Held-out,HO07,duration_value,92,0.0,0.7421921105330905,1.0
+Held-out,HO07,duration_text,October-December 2020,1.0,0.7329626584729354,1.0
+Held-out,HO07,population_size,275,1.0,0.7488782774193102,1.0
+Held-out,HO07,population_text,N=275 undergraduate students from the Maule region in Chile,1.0,0.7683673138074546,1.0
+Held-out,HO07,medical_conditions,"Post-Traumatic Stress Disorder (PTSD), Complex Post-Traumatic Stress Disorder (CPTSD), depression, anxiety",0.5,0.7970448746404012,1.0
+Held-out,HO08,studies_tool,yes,0.0,0.7061782376013233,0.0
+Held-out,HO08,tool_name,Columbia Suicide Severity Rating Scale (C-SSRS),1.0,0.6953412606905071,1.0
+Held-out,HO08,tool_type,screening,1.0,0.7302204738859274,1.0
+Held-out,HO08,outcome_summary,"The study found that integrating face-to-face screening using the Columbia Suicide Severity Rating Scale (C-SSRS) with the Vanderbilt Suicide Attempt and Ideation Likelihood (VSAIL) model improved the prediction of suicide attempts (SA) and suicidal ideation (SI). Ensemble models combining both approaches showed higher AUROC and AUPR values compared to individual models. Sensitivity and positive predictive value (PPV) were also higher in ensemble methods, indicating better identification of at-risk individuals. This integration can enhance the accuracy of suicide risk detection in clinical settings.",0.8,0.7879631102039033,0.6
+Held-out,HO08,clinical_setting,"inpatient settings, ambulatory surgical settings, emergency department settings",1.0,0.797991092067332,1.0
+Held-out,HO08,demographics_summary,"The study included 83,394 patients with a mean age of 51.2 years (SD 20.6). The sample consisted of 63,820 females (53%) and 56,563 males (47%), with 15 individuals classified as 'unknown'. Racially, 21,542 identified as Black (18%), 91,315 as White (76%), and 6,138 as Other. There was a significant gender imbalance and a predominance of White individuals.",0.7333333333333333,0.8363547817020202,1.0
+Held-out,HO08,location,USA,0.0,0.7364339020282822,1.0
+Held-out,HO08,duration_value,459,0.0,0.7422237649470267,0.0
+Held-out,HO08,duration_text,June 2019 - September 2020,1.0,0.785920355442752,1.0
+Held-out,HO08,population_size,83394,0.0,0.7566557793159281,1.0
+Held-out,HO08,population_text,"N=83,394 patients",1.0,0.7754229802784933,1.0
+Held-out,HO08,medical_conditions,"psychiatric conditions, mental health disorders, depression, anxiety, bipolar disorder",1.0,0.8347051321537996,1.0
+Held-out,HO09,studies_tool,yes,0.0,0.7191073810723868,0.0
+Held-out,HO09,tool_name,Columbia Suicide Severity Rating Scale (C-SSRS),1.0,0.6953412606905071,1.0
+Held-out,HO09,tool_type,assessment,1.0,0.7243061265976509,1.0
+Held-out,HO09,outcome_summary,"The study found that patients with multiple suicide attempts exhibited greater severity of symptoms compared to those with a single attempt, particularly in suicidal behaviors. The Columbia Suicide Severity Rating Scale indicated significant differences in suicidal ideation, with the reattempt group showing greater severity. The findings suggest that understanding the interconnectedness of symptoms can help tailor interventions effectively. Overall, the study emphasizes the importance of considering both clinical and psychosocial factors in suicide prevention efforts.",1.0,0.7865363593705503,1.0
+Held-out,HO09,clinical_setting,"psychiatric hospitals, emergency departments, therapeutic settings, research studies, community health programs",0.4,0.7836476657579744,1.0
+Held-out,HO09,demographics_summary,"The study included a total sample of 1043 individuals, with a mean age of 40.29 years. The sample consisted of 28.1% males and 71.9% females, with 75% identifying as Spanish. Participants had diverse educational backgrounds and employment statuses.",1.0,0.8489444178749989,1.0
+Held-out,HO09,location,Spain,1.0,0.7289566287008064,1.0
+Held-out,HO09,duration_value,821,0.0,0.7420433796929736,0.0
+Held-out,HO09,duration_text,December 2020 - March 2023,1.0,0.7775522115417361,1.0
+Held-out,HO09,population_size,1043,1.0,0.7488294087090235,1.0
+Held-out,HO09,population_text,N=1043 patients admitted due to a suicide attempt,1.0,0.7496727506249957,1.0
+Held-out,HO09,medical_conditions,"Psychiatric Disorders, Substance Abuse, Psychiatric Symptomatology, Impulsivity, Childhood Trauma",1.0,0.7769310578989698,1.0
+Held-out,HO09,studies_tool,yes,0.0,0.720396690108447,0.0
+Held-out,HO09,tool_name,Acquired Capability for Suicide Scale Fearlessness About Death (ACSS-FAD),1.0,0.7014854657725241,1.0
+Held-out,HO09,tool_type,assessment,1.0,0.716971808645158,1.0
+Held-out,HO09,outcome_summary,"The study found that patients with multiple suicide attempts exhibited greater severity of symptoms compared to those with a single attempt, particularly in suicidal behaviors. The Columbia Suicide Severity Rating Scale indicated significant differences in suicidal ideation, with the reattempt group showing greater severity. The findings suggest that understanding the interconnectedness of symptoms can help tailor interventions effectively. Overall, the study emphasizes the importance of considering both clinical and psychosocial factors in suicide prevention efforts.",0.8333333333333334,0.7778869179120961,1.0
+Held-out,HO09,clinical_setting,"psychiatric hospitals, emergency departments, therapeutic settings, research studies, community health programs",0.4,0.7781145903016605,1.0
+Held-out,HO09,demographics_summary,"The study included a total sample of 1043 individuals, with a mean age of 40.29 years. The sample consisted of 28.1% males and 71.9% females, with 75% identifying as Spanish. Participants had diverse educational backgrounds and employment statuses.",1.0,0.8491772951683565,1.0
+Held-out,HO09,location,Spain,1.0,0.748005237703865,1.0
+Held-out,HO09,duration_value,821,0.0,0.7422048948114854,0.0
+Held-out,HO09,duration_text,December 2020 - March 2023,1.0,0.7793325049632079,1.0
+Held-out,HO09,population_size,1043,1.0,0.7513417176765321,1.0
+Held-out,HO09,population_text,N=1043 patients admitted due to a suicide attempt,1.0,0.7497994630909353,1.0
+Held-out,HO09,medical_conditions,"Psychiatric Disorders, Substance Abuse, Psychiatric Symptomatology, Impulsivity, Childhood Trauma",1.0,0.7770566196219497,1.0
+Held-out,HO09,studies_tool,yes,0.0,0.7191966738765244,0.0
+Held-out,HO09,tool_name,Childhood Trauma Questionnaire (CTQ-SF),1.0,0.734098144362864,1.0
+Held-out,HO09,tool_type,assessment,1.0,0.7217571967865147,1.0
+Held-out,HO09,outcome_summary,"The study found that patients with multiple suicide attempts exhibited greater severity of symptoms compared to those with a single attempt, particularly in suicidal behaviors. The Columbia Suicide Severity Rating Scale indicated significant differences in suicidal ideation, with the reattempt group showing greater severity. The findings suggest that understanding the interconnectedness of symptoms can help tailor interventions effectively. Overall, the study emphasizes the importance of considering both clinical and psychosocial factors in suicide prevention efforts.",0.8333333333333334,0.7865935152508595,1.0
+Held-out,HO09,clinical_setting,"psychiatric hospitals, emergency departments, therapeutic settings, research studies, community health programs",0.4,0.7679715215276174,1.0
+Held-out,HO09,demographics_summary,"The study included a total sample of 1043 individuals, with a mean age of 40.29 years. The sample consisted of 28.1% males and 71.9% females, with 75% identifying as Spanish. Participants had diverse educational backgrounds and employment statuses.",1.0,0.8489444178749989,1.0
+Held-out,HO09,location,Spain,1.0,0.7444315638155276,1.0
+Held-out,HO09,duration_value,821,0.0,0.7422355279161206,0.0
+Held-out,HO09,duration_text,December 2020 - March 2023,1.0,0.7744650921686057,1.0
+Held-out,HO09,population_size,1043,1.0,0.7488782774193102,1.0
+Held-out,HO09,population_text,N=1043 patients admitted due to a suicide attempt,1.0,0.7497011927651266,1.0
+Held-out,HO09,medical_conditions,"Psychiatric Disorders, Substance Abuse, Psychiatric Symptomatology, Impulsivity, Childhood Trauma",1.0,0.7801790936982752,1.0
+Held-out,HO09,studies_tool,yes,0.0,0.7233309075569183,0.0
+Held-out,HO09,tool_name,Brief Symptom Inventory (BSI),1.0,0.7344353275849129,1.0
+Held-out,HO09,tool_type,assessment,1.0,0.7119555834412297,1.0
+Held-out,HO09,outcome_summary,"The study found that patients with multiple suicide attempts exhibited greater severity of symptoms compared to those with a single attempt, particularly in suicidal behaviors. The Columbia Suicide Severity Rating Scale indicated significant differences in suicidal ideation, with the reattempt group showing greater severity. The findings suggest that understanding the interconnectedness of symptoms can help tailor interventions effectively. Overall, the study emphasizes the importance of considering both clinical and psychosocial factors in suicide prevention efforts.",0.8333333333333334,0.7865508173097542,1.0
+Held-out,HO09,clinical_setting,"psychiatric hospitals, emergency departments, therapeutic settings, research studies, community health programs",0.4,0.7806207630166525,1.0
+Held-out,HO09,demographics_summary,"The study included a total sample of 1043 individuals, with a mean age of 40.29 years. The sample consisted of 28.1% males and 71.9% females, with 75% identifying as Spanish. Participants had diverse educational backgrounds and employment statuses.",1.0,0.8421320361582841,1.0
+Held-out,HO09,location,Spain,1.0,0.748584766299353,1.0
+Held-out,HO09,duration_value,821,0.0,0.7422048948114854,0.0
+Held-out,HO09,duration_text,December 2020 - March 2023,1.0,0.7785375654614288,1.0
+Held-out,HO09,population_size,1043,1.0,0.7487793679615343,1.0
+Held-out,HO09,population_text,N=1043 patients admitted due to a suicide attempt,1.0,0.7496727506249957,1.0
+Held-out,HO09,medical_conditions,"Psychiatric Disorders, Substance Abuse, Psychiatric Symptomatology, Impulsivity, Childhood Trauma",1.0,0.7770084177654256,1.0
+Held-out,HO10,studies_tool,yes,0.0,0.7364484591891388,0.0
+Held-out,HO10,tool_name,Edinburgh Postnatal Depression Scale,0.0,0.719581669950239,0.0
+Held-out,HO10,outcome_summary,"The study provides a comprehensive overview of preventive interventions for paternal perinatal depression (PPD), highlighting their effectiveness and characteristics. It categorizes findings based on intervention types, delivery modes, and relevant outcomes. The structured analysis aims to inform healthcare professionals about current practices and promote mental health among new fathers. Limitations include the variability in study designs and the need for further research to solidify findings.",0.5555555555555556,0.750806478339077,0.0
+Held-out,HO10,clinical_setting,"various clinical settings including hospitals, community settings, and homes",1.0,0.8563788485251809,
+Held-out,HO10,demographics_summary,"Participants include men whose wives or partners are pregnant and new fathers who are less than 1 year postpartum. This group consists of both biological and non-biological fathers. They may be at no known risk or identified as at-risk for developing paternal perinatal depression (PPD). At-risk individuals may have a previous history of mental disorders, marital dissatisfaction, unplanned pregnancy, stressful life events, unemployment, or economic instability.",1.0,0.7206375051111721,0.6666666666666666
+Held-out,HO10,location,Japan,1.0,0.7503765534994716,1.0
+Held-out,HO10,duration_value,3650,0.0,0.7517690925331476,0.0
+Held-out,HO10,duration_text,2012-present,0.0,0.7685951811118619,0.3333333333333333
+Held-out,HO10,population_text,various studies with sample sizes ranging from 32 to 556 participants,1.0,0.7624360212051347,0.0
+Held-out,HO10,medical_conditions,paternal perinatal depression (PPD),1.0,0.759337733155966,1.0
+Held-out,HO10,studies_tool,yes,0.0,0.7190033714948025,0.0
+Held-out,HO10,tool_name,Whooley Questions,0.0,0.7298313722975164,0.0
+Held-out,HO10,outcome_summary,"The study provides a comprehensive overview of preventive interventions for paternal perinatal depression (PPD), highlighting their effectiveness and characteristics. It categorizes findings based on intervention types, delivery modes, and relevant outcomes. The structured analysis aims to inform healthcare professionals about current practices and promote mental health among new fathers. Limitations include the variability in study designs and the need for further research to solidify findings.",0.5555555555555556,0.7563182051294909,0.0
+Held-out,HO10,clinical_setting,"various clinical settings including hospitals, community settings, and homes",1.0,0.8551986330652999,
+Held-out,HO10,demographics_summary,"Participants include men whose wives or partners are pregnant and new fathers who are less than 1 year postpartum. This group consists of both biological and non-biological fathers. They may be at no known risk or identified as at-risk for developing paternal perinatal depression (PPD). At-risk individuals may have a previous history of mental disorders, marital dissatisfaction, unplanned pregnancy, stressful life events, unemployment, or economic instability.",1.0,0.7207652245067129,0.6666666666666666
+Held-out,HO10,location,Japan,1.0,0.7504515806298816,1.0
+Held-out,HO10,duration_value,3650,0.0,0.7483385852006208,0.0
+Held-out,HO10,duration_text,2012-present,0.0,0.7685951811118619,0.3333333333333333
+Held-out,HO10,population_text,various studies with sample sizes ranging from 32 to 556 participants,1.0,0.7611849717994311,0.0
+Held-out,HO10,medical_conditions,paternal perinatal depression (PPD),1.0,0.7608926985471781,1.0
+Held-out,HO11,studies_tool,no,0.0,0.7003632774094637,0.0
+Held-out,HO12,studies_tool,no,0.0,0.7325247049667022,0.0
+Held-out,HO13,studies_tool,yes,0.0,0.7189335976447351,1.0
+Held-out,HO13,tool_name,Beck Scale,0.0,0.7304732369240684,1.0
+Held-out,HO13,tool_type,screening,1.0,0.7185020431288204,1.0
+Held-out,HO13,outcome_summary,"The GCN model achieved a high precision of 92.68% and a macro-F1 score of 60.56%, indicating strong performance in detecting suicidal ideation. The model's stability across different training sizes suggests robustness for practical applications. Compared to traditional models like Logistic Regression and Decision Trees, the GCN outperformed in recall metrics, crucial for identifying individuals with high suicidal ideation. The study highlights the potential for automated methods to facilitate early detection and intervention in mental health.",0.875,0.7635853695725582,0.6666666666666666
+Held-out,HO13,clinical_setting,mental health assessments for adolescents and young adults,1.0,0.7325821732456773,1.0
+Held-out,HO13,demographics_summary,"The study involved 806 participants from primary and secondary schools in Shaanxi Province, China. There were 392 males and 414 females, indicating a relatively balanced gender distribution. The participants are likely school-aged children and adolescents.",1.0,0.8004265806723457,0.5
+Held-out,HO13,location,"Shaanxi Province, China",1.0,0.7774289318441184,1.0
+Held-out,HO13,population_size,806,1.0,0.7488782774193102,1.0
+Held-out,HO13,population_text,"806 primary and middle school students from Shaanxi Province, China",0.6666666666666666,0.7456169568613897,1.0
+Held-out,HO13,medical_conditions,"depressive disorders, schizophrenia",1.0,0.8036443586262331,1.0
+Held-out,HO14,studies_tool,yes,0.0,0.7190033714948025,0.0
+Held-out,HO14,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6952757025534922,1.0
+Held-out,HO14,tool_type,screening,1.0,0.722172071006654,1.0
+Held-out,HO14,outcome_summary,"The study found a concerning prevalence of mental health problems among undergraduate students in Santiago, Chile, particularly during the pandemic. Significant associations were observed between a history of mental health disorders and higher levels of depression, anxiety, stress, and insomnia. The findings highlight the urgent need for targeted mental health interventions within academic institutions to support affected students. Overall, the study emphasizes the importance of addressing mental health challenges in this population.",1.0,0.761768093927169,1.0
+Held-out,HO14,clinical_setting,"mental health clinics, psychiatric hospitals, primary care settings, university counseling centers, research studies",0.0,0.7481020910493862,1.0
+Held-out,HO14,demographics_summary,"The study included 5,037 students, predominantly females (70.4%) and freshmen (25.2%). The mean age ranged from 19.6 years in the 1st academic year to 24.0 years in the 5th or higher academic year. Most participants were Chilean (96.5%) and Non-Indigenous (98.1%). A significant portion of the students reported studying only (87.5%).",1.0,0.8213600012470952,1.0
+Held-out,HO14,location,Chile,1.0,0.7645132735471729,1.0
+Held-out,HO14,duration_value,30,0.0,0.7422048948114854,1.0
+Held-out,HO14,duration_text,"August 5-September 4, 2020",1.0,0.7365695228562466,1.0
+Held-out,HO14,population_size,5037,1.0,0.7487299311150716,1.0
+Held-out,HO14,population_text,"N=5,037 students",1.0,0.7659173762712866,1.0
+Held-out,HO14,medical_conditions,"depression, anxiety, stress, insomnia, suicide risk, anxiety disorders, ADHD",0.8571428571428571,0.7872686809197879,1.0
+Held-out,HO15,studies_tool,yes,0.0,0.7191073810723868,0.0
+Held-out,HO15,tool_name,Inventory of Depressive Symptoms-Clinician Rated-30 (IDSC-30),1.0,0.7604731957713197,1.0
+Held-out,HO15,tool_type,assessment,1.0,0.7169671658890477,1.0
+Held-out,HO15,outcome_summary,"The study suggests that the emma application is a promising tool for increasing awareness and addressing suicidal thoughts and behaviors among high-risk populations. Completion rates for daily ecological momentary assessments (EMAs) were high, particularly among patients with suicidal ideation and/or depression, with a mean completion rate of 0.83. Participants reported a mean satisfaction score of 6.92, indicating a willingness to recommend the app. However, limitations included a non-randomized sample and a dropout rate after the first month, which may affect long-term analysis.",1.0,0.783780727975724,1.0
+Held-out,HO15,clinical_setting,mental health,1.0,0.7487361305300859,1.0
+Held-out,HO15,demographics_summary,"The demographics of participants are not explicitly detailed, but the study involved a total of 100 recruited patients, with 75 completing at least one Ecological Momentary Assessment (EMA). Variables analyzed included sex, depression severity, suicidal ideation, and various psychiatric disorders. The study aimed to avoid socio-economic biases, indicating an awareness of diverse backgrounds.",1.0,0.0,0.75
+Held-out,HO15,location,France,1.0,0.7391619168816924,1.0
+Held-out,HO15,duration_value,611,0.0,0.7420433796929736,0.0
+Held-out,HO15,duration_text,May 2018 - January 2020,1.0,0.7650577855212495,1.0
+Held-out,HO15,population_size,100,1.0,0.7486279687630932,1.0
+Held-out,HO15,population_text,100 patients at high risk of suicide,1.0,0.7518019720214708,1.0
+Held-out,HO15,medical_conditions,"major depressive disorder, bipolar disorder, anxiety disorders, suicidal ideation, suicide attempt",0.6,0.8065524189166138,1.0
+Held-out,HO15,studies_tool,yes,0.0,0.7165652737450912,0.0
+Held-out,HO15,tool_name,Columbia–Suicide Severity Rating Scale (CSSRS),1.0,0.6997381368868543,1.0
+Held-out,HO15,tool_type,assessment,1.0,0.719337410531403,1.0
+Held-out,HO15,outcome_summary,"The study suggests that the emma application is a promising tool for increasing awareness and addressing suicidal thoughts and behaviors among high-risk populations. Completion rates for daily ecological momentary assessments (EMAs) were high, particularly among patients with suicidal ideation and/or depression, with a mean completion rate of 0.83. Participants reported a mean satisfaction score of 6.92, indicating a willingness to recommend the app. However, limitations included a non-randomized sample and a dropout rate after the first month, which may affect long-term analysis.",1.0,0.7804256006608372,1.0
+Held-out,HO15,clinical_setting,mental health,1.0,0.7460291524736302,0.5
+Held-out,HO15,demographics_summary,"The demographics of participants are not explicitly detailed, but the study involved a total of 100 recruited patients, with 75 completing at least one Ecological Momentary Assessment (EMA). Variables analyzed included sex, depression severity, suicidal ideation, and various psychiatric disorders. The study aimed to avoid socio-economic biases, indicating an awareness of diverse backgrounds.",1.0,0.0,0.75
+Held-out,HO15,location,France,1.0,0.744303321032907,1.0
+Held-out,HO15,duration_value,611,0.0,0.7421921105330905,0.0
+Held-out,HO15,duration_text,May 2018 - January 2020,1.0,0.7650076807987783,1.0
+Held-out,HO15,population_size,100,1.0,0.7487793679615343,1.0
+Held-out,HO15,population_text,100 patients at high risk of suicide,1.0,0.7518435423222933,1.0
+Held-out,HO15,medical_conditions,"major depressive disorder, bipolar disorder, anxiety disorders, suicidal ideation, suicide attempt",0.6,0.8172355563615374,0.7142857142857143
+Held-out,HO16,studies_tool,yes,0.0,0.7061231946428791,1.0
+Held-out,HO16,tool_name,Columbia-Suicide Severity Rating Scale (CSSRS),1.0,0.6997381368868543,1.0
+Held-out,HO16,tool_type,assessment,0.0,0.7222312414138018,1.0
+Held-out,HO16,outcome_summary,"The study found a significant reduction in MADRS scores, with a mean change of -24.00 points (76.3% reduction from baseline) at week 3, which was statistically significant (p < .001). Effects remained stable at week 12, indicating sustained antidepressant effects. Secondary outcomes, including QIDS-SR and Q-LES-Q-SF, also showed significant improvements over time. No significant changes were observed in mania or suicidality measures, suggesting psilocybin treatment did not exacerbate these issues.",1.0,0.7806624236778079,1.0
+Held-out,HO16,clinical_setting,clinical trial setting,1.0,0.7808475585870918,1.0
+Held-out,HO16,demographics_summary,"The study included 15 individuals with a mean age of 37.8 years. Among the participants, 60% were female and 40% were male. Ethnically, 80% identified as White, while 20% were from non-White backgrounds. The mean age at the onset of bipolar II disorder was 29.1 years.",1.0,0.80266242267747,1.0
+Held-out,HO16,location,USA,0.0,0.7302722245783994,1.0
+Held-out,HO16,duration_value,84,0.0,0.7421921105330905,0.0
+Held-out,HO16,duration_text,12 weeks,1.0,0.7570816420612054,1.0
+Held-out,HO16,population_size,15,1.0,0.7488704233914514,1.0
+Held-out,HO16,population_text,15 participants with treatment-resistant bipolar II disorder currently experiencing a major depressive episode,1.0,0.721239623080506,1.0
+Held-out,HO16,medical_conditions,"bipolar II disorder, major depressive episode, treatment-resistant depression",1.0,0.8314574355677292,1.0
+Held-out,HO17,studies_tool,no,0.0,0.7325581417743848,0.0
+Held-out,HO18,studies_tool,no,0.0,0.7364484591891388,0.0
+Held-out,HO19,studies_tool,yes,0.0,0.7062913841970365,0.0
+Held-out,HO19,tool_name,Inventory of Suicide Orientation (ISO-30),1.0,0.7410834013314677,0.0
+Held-out,HO19,tool_type,assessment,0.0,0.7167598490651415,
+Held-out,HO19,outcome_summary,"The study outcomes reveal a mixed effectiveness of various interventions for depression, particularly focusing on problem-solving therapy (PST). The second study demonstrated a significant reduction in postnatal depression among participants receiving PST, while the third study reported significant improvements in depression scores among high school and university students diagnosed with Major Depressive Disorder (MDD). However, the first study indicated limited efficacy for a text-based program mimicking Rogerian psychotherapy. Overall, the effectiveness of PST varied significantly based on the demographic and the nature of the depression being treated.",0.8571428571428571,0.7994711229671997,0.75
+Held-out,HO19,clinical_setting,"mental health clinics, community settings, schools, juvenile detention centers, pregnancy and postpartum contexts",0.8333333333333334,0.7561960428599602,1.0
+Held-out,HO19,demographics_summary,"Participants included adolescents aged 12-18, young adults aged 18-25, and mothers aged 16-45. Some studies also included individuals aged 9-17 and those up to 70 years old. The studies encompassed various settings, including mental health clinics, community settings, schools, and juvenile detention centers. This diversity is crucial for understanding the generalizability of the findings.",1.0,0.764108837167743,1.0
+Held-out,HO19,location,"Sri Lanka, India, Brazil, Turkey, Zimbabwe, The United States",1.0,0.7261580602313132,1.0
+Held-out,HO19,population_text,Sample sizes ranged from 26 to 686 participants.,1.0,0.7681438237666445,1.0
+Held-out,HO19,medical_conditions,"Postnatal Depression, Major Depressive Disorder, Suicidal Ideation, General Depression Symptoms, Diabetes Distress",1.0,0.794092791092656,0.7142857142857143
+Held-out,HO20,studies_tool,yes,0.0,0.7191073810723868,0.0
+Held-out,HO20,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.7048671344324738,1.0
+Held-out,HO20,tool_type,screening,1.0,0.730193267905563,1.0
+Held-out,HO20,outcome_summary,"The study found that the Ask Suicide-Screening Questions (ASQ) tool effectively identified suicidal thoughts and behaviors among preadolescents in a pediatric emergency department. Key findings included that 42% wished they were dead and 37% had thoughts of killing themselves in the past week. Racial differences were noted, with Black preadolescents reporting lower rates of suicidal thoughts despite similar histories of past attempts. The study emphasizes the need for culturally adapted practices to address the unique needs of Black children at risk for suicide.",0.8571428571428571,0.7815685926207707,0.6
+Held-out,HO20,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Held-out,HO20,demographics_summary,"The study sample consisted of 504 preadolescents aged 8–12 years, with a mean age of 10.6 years. The participants were predominantly male and Black, residing in an urban area. The racial breakdown included 31% White, 53% Black, and 6% other or multiracial. Those who screened positive included 221 respondents, with 30% White, 62% Black, and 8% other or multiracial.",0.5,0.8488465974262754,1.0
+Held-out,HO20,location,Mid-Atlantic region of the United States,1.0,0.7863025204953621,1.0
+Held-out,HO20,duration_value,4380,0.0,0.7422048948114854,1.0
+Held-out,HO20,duration_text,2019,1.0,0.7285490279957171,1.0
+Held-out,HO20,population_size,504,1.0,0.7487793679615343,1.0
+Held-out,HO20,population_text,N=504 preadolescents aged 8–12 years,1.0,0.7426174330135935,1.0
+Held-out,HO20,medical_conditions,"suicidal thoughts and behaviors, externalizing disorders, internalizing disorders, medical concerns",1.0,0.7839992892186709,1.0
+Held-out,HO21,studies_tool,yes,0.0,0.7061027194997388,0.0
+Held-out,HO21,tool_name,Mini+ Suicidality screening tool,0.0,0.765947414364106,1.0
+Held-out,HO21,outcome_summary,"The study found that 62% of participants treated for alcohol use disorder reported experiencing suicidal ideation. Key findings included a high prevalence of suicidal thoughts, with 82% indicating a desire to end their pain. The tools used demonstrated good reliability and validity, highlighting the need for systematic screening and psychosocial interventions. The study emphasizes the importance of addressing mental health alongside substance use disorders to reduce suicide risk.",0.8571428571428571,0.7759353927414031,0.75
+Held-out,HO21,clinical_setting,"Addiction Treatment Centers, Psychiatric Hospitals, Emergency Departments, Community Mental Health Clinics, Research Settings",0.4,0.7541632958596699,1.0
+Held-out,HO21,demographics_summary,"The mean age of participants was 35.5 years. A significant majority, 82%, belonged to the below poverty line category. Most participants were married (57%) and lived with their family of origin (62%). The majority were from urban areas (72%) and belonged to nuclear families (69%).",1.0,0.8363917793452741,1.0
+Held-out,HO21,location,India,0.0,0.7476018931442582,0.0
+Held-out,HO21,duration_value,1,0.0,0.7279600785644429,0.0
+Held-out,HO21,duration_text,February 2020,1.0,0.7197018915389227,1.0
+Held-out,HO21,population_size,47,1.0,0.7538566993547303,1.0
+Held-out,HO21,population_text,N=47 individuals availing in-patient care at a center for addiction medicine,1.0,0.7358728066329929,1.0
+Held-out,HO21,medical_conditions,Alcohol Use Disorder,1.0,0.8034313239416949,0.6666666666666666
+Held-out,HO21,studies_tool,yes,0.0,0.7188707428295532,1.0
+Held-out,HO21,tool_name,Columbia Suicide Severity Rating Scale,1.0,0.7282933308236964,1.0
+Held-out,HO21,outcome_summary,"The study found that 62% of participants treated for alcohol use disorder reported experiencing suicidal ideation. Key findings included a high prevalence of suicidal thoughts, with 82% indicating a desire to end their pain. The tools used demonstrated good reliability and validity, highlighting the need for systematic screening and psychosocial interventions. The study emphasizes the importance of addressing mental health alongside substance use disorders to reduce suicide risk.",0.8571428571428571,0.7827768200275432,0.75
+Held-out,HO21,clinical_setting,"Addiction Treatment Centers, Psychiatric Hospitals, Emergency Departments, Community Mental Health Clinics, Research Settings",0.4,0.749959624461049,1.0
+Held-out,HO21,demographics_summary,"The mean age of participants was 35.5 years. A significant majority, 82%, belonged to the below poverty line category. Most participants were married (57%) and lived with their family of origin (62%). The majority were from urban areas (72%) and belonged to nuclear families (69%).",1.0,0.8363823174291842,1.0
+Held-out,HO21,location,India,0.0,0.744158977980002,0.0
+Held-out,HO21,duration_value,1,0.0,0.7202359834933278,0.0
+Held-out,HO21,duration_text,February 2020,1.0,0.6974849659933098,1.0
+Held-out,HO21,population_size,47,1.0,0.7488782774193102,1.0
+Held-out,HO21,population_text,N=47 individuals availing in-patient care at a center for addiction medicine,1.0,0.7444058171304644,1.0
+Held-out,HO21,medical_conditions,Alcohol Use Disorder,1.0,0.8054701265951204,0.6666666666666666
+Held-out,HO22,studies_tool,yes,0.0,0.7190033714948025,1.0
+Held-out,HO22,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6954683976643201,1.0
+Held-out,HO22,tool_type,screening,1.0,0.7307723779903785,1.0
+Held-out,HO22,outcome_summary,"The study supports the Columbia-Suicide Severity Rating Scale Screen Version (C-SSRS Screen) as an effective tool for identifying suicide risk in psychiatric emergency departments. It demonstrated significant predictive validity, with a fourfold increase in the odds of dying by suicide within one week based on ideation severity. However, limitations include a low positive predictive value for actual suicide incidence, indicating that while the tool identifies at-risk individuals, the overall risk remains low. The findings suggest the need for further research to enhance its application in mental health settings.",0.8571428571428571,0.771724107543906,1.0
+Held-out,HO22,clinical_setting,psychiatric emergency departments,1.0,0.7356932094130849,1.0
+Held-out,HO22,demographics_summary,"The study cohort consisted of a total sample of 18,684 participants, with a mean age of 39.7 years. Among these participants, 52.1% were women. The sample included individuals with various mental disorders, as defined by ICD-10 codes, recorded during the follow-up period.",1.0,0.7966775250318839,1.0
+Held-out,HO22,location,"Stockholm, Sweden",0.5,0.7367182777870717,1.0
+Held-out,HO22,duration_value,610,0.0,0.7420433796929736,0.0
+Held-out,HO22,duration_text,"May 1, 2016 - December 31, 2017",1.0,0.7505748904315723,1.0
+Held-out,HO22,population_size,18684,1.0,0.7544381889855428,1.0
+Held-out,HO22,population_text,"N=18,684 individuals who attended a psychiatric emergency department",1.0,0.7620108977105735,1.0
+Held-out,HO22,medical_conditions,"Anxiety Disorders, Mood Disorders, Substance Use Disorders, Attention-Deficit Hyperactivity Disorder, Autism Spectrum Disorder, Psychotic Disorders, Personality Disorders",1.0,0.797790709922888,1.0
+Held-out,HO23,studies_tool,yes,0.0,0.7062913841970365,0.0
+Held-out,HO23,tool_name,Mental Health Screening Tool for Suicide Risk (MHS-S),1.0,0.7466272602990927,1.0
+Held-out,HO23,tool_type,screening,1.0,0.7127050257723494,1.0
+Held-out,HO23,outcome_summary,"The study found that depressive symptoms were stable over time, with higher levels at one time predicting higher levels later. Increased participation in daily activities was associated with reduced depressive symptoms, while anxiety levels also showed stability and were negatively influenced by daily activities. Overall well-being was moderate, with stress levels low and a trend of decreasing depressive and anxiety symptoms over the study period.",0.6666666666666666,0.7828119843223603,0.75
+Held-out,HO23,clinical_setting,"various clinical environments including mental health clinics, primary care settings, community health centers, hospitals, and research settings",0.2,0.8211569909329394,1.0
+Held-out,HO23,demographics_summary,"The participants in the study are well-educated, with a significant majority holding undergraduate degrees (406, 69.28%). The average age is 46.80 years, indicating a mature sample. Gender distribution is nearly balanced, with 295 males (50.3%) and 291 females (49.7%). Most participants are married (360, 61.43%), suggesting a stable marital status within the sample.",1.0,0.8388650266023562,0.75
+Held-out,HO23,location,South Korea,1.0,0.7707173539161771,1.0
+Held-out,HO23,duration_value,210,0.0,0.7342874820425959,1.0
+Held-out,HO23,duration_text,"September 1-8, 2020; December 16-23, 2020; April 19-28, 2021",1.0,0.7452029644015299,1.0
+Held-out,HO23,population_size,586,1.0,0.7487793679615343,1.0
+Held-out,HO23,population_text,N=586 participants,1.0,0.7695605875279098,1.0
+Held-out,HO23,medical_conditions,"depressive symptoms, anxiety, suicidality",1.0,0.7863407872560932,1.0
+Held-out,HO24,studies_tool,yes,0.0,0.7061027194997388,1.0
+Held-out,HO24,tool_name,Columbia–Suicide Severity Rating Scale (C‑SSRS),1.0,0.6923659638344827,1.0
+Held-out,HO24,tool_type,assessment,0.0,0.7247664954331078,1.0
+Held-out,HO24,outcome_summary,"Intravenous ketamine therapy is an effective alternative to electroconvulsive therapy (ECT) for patients suffering from depression with suicidal ideation. Significant improvements in both depression and suicidality were observed at all evaluation points following treatment. The treatment provides immediate relief and sustains efficacy over time, with consistent decreases in suicidal thoughts. This supports ketamine's use as a viable treatment option for patients unresponsive to traditional antidepressants or ECT.",0.3333333333333333,0.7156846238881983,1.0
+Held-out,HO24,clinical_setting,psychiatric departments in teaching hospitals,1.0,0.7477713525990528,1.0
+Held-out,HO24,demographics_summary,"The study included 10 patients diagnosed with depression and suicidal ideation, with ages ranging from 22 to 49 years and a mean age of 33.1 years. The majority were Hindu (80%) and had education up to secondary level (75%). A significant portion were unemployed (55%) and most were married (70%). All participants lived with their joint family and most came from an urban background (70%).",1.0,0.7953277985488819,1.0
+Held-out,HO24,duration_value,397,0.0,0.7420433796929736,1.0
+Held-out,HO24,duration_text,June 2019 - July 2020,1.0,0.785920355442752,1.0
+Held-out,HO24,population_size,10,1.0,0.7488294087090235,1.0
+Held-out,HO24,population_text,10 patients suffering from depression with suicidal ideation,1.0,0.7432203725450284,1.0
+Held-out,HO24,medical_conditions,major depression with suicidal ideation,1.0,0.7778804663186151,1.0
+Held-out,HO25,studies_tool,no,0.0,0.6939298848038551,0.0
+Held-out,HO26,studies_tool,yes,0.0,0.7061782376013233,0.0
+Held-out,HO26,tool_name,single-item assessments of suicidal ideation,1.0,0.7086369471048081,1.0
+Held-out,HO26,tool_type,assessment,0.0,0.7120261785611842,1.0
+Held-out,HO26,outcome_summary,"The study demonstrates that the Virtual Hope Box (VHB) is perceived as a useful tool for individuals experiencing suicidal ideation (SI). Participants reported high engagement with the VHB, completing an average of 43.1 surveys during the 10-day study. The tool was rated positively for its usefulness in improving mood, with a likelihood of future use averaging 0.64. Additionally, higher SI severity was significantly associated with increased VHB use, indicating its potential effectiveness in managing distress and suicidal thoughts.",1.0,0.7777959058994736,0.8
+Held-out,HO26,clinical_setting,outpatient Veterans and undergraduate college students,0.5,0.7241055033238188,1.0
+Held-out,HO26,demographics_summary,"The study included 50 undergraduate students with an average age of 19.20 years. The racial/ethnic breakdown was predominantly White (66%), followed by Black/African American (20%), Asian/Asian-American (4%), Latino(a)(Latinx) (4%), and Biracial (6%). In terms of gender, 70% identified as women, 16% as men, and 10% as gender non-conforming. The sexual orientation varied, with 44% identifying as straight, 12% as gay or lesbian, and 32% as bisexual.",1.0,0.8366076920773006,1.0
+Held-out,HO26,duration_value,24,0.0,0.7333878088007472,1.0
+Held-out,HO26,duration_text,10 days,1.0,0.7612928730252779,0.5
+Held-out,HO26,population_size,50,1.0,0.7488704233914514,1.0
+Held-out,HO26,population_text,50 undergraduate students who endorsed SI either in the past year or the past 2 weeks,1.0,0.729236947638085,1.0
+Held-out,HO26,medical_conditions,suicidal ideation,0.0,0.7678888451833067,1.0
+Held-out,HO26,studies_tool,yes,0.0,0.7191073810723868,0.0
+Held-out,HO26,tool_name,ecological momentary assessment (EMA),1.0,0.7277632490002504,1.0
+Held-out,HO26,tool_type,assessment,0.0,0.7241167713601686,1.0
+Held-out,HO26,outcome_summary,"The study demonstrates that the Virtual Hope Box (VHB) is perceived as a useful tool for individuals experiencing suicidal ideation (SI). Participants reported high engagement with the VHB, completing an average of 43.1 surveys during the 10-day study. The tool was rated positively for its usefulness in improving mood, with a likelihood of future use averaging 0.64. Additionally, higher SI severity was significantly associated with increased VHB use, indicating its potential effectiveness in managing distress and suicidal thoughts.",1.0,0.7782828303523891,0.8
+Held-out,HO26,clinical_setting,outpatient Veterans and undergraduate college students,0.5,0.7226816277088726,1.0
+Held-out,HO26,demographics_summary,"The study included 50 undergraduate students with an average age of 19.20 years. The racial/ethnic breakdown was predominantly White (66%), followed by Black/African American (20%), Asian/Asian-American (4%), Latino(a)(Latinx) (4%), and Biracial (6%). In terms of gender, 70% identified as women, 16% as men, and 10% as gender non-conforming. The sexual orientation varied, with 44% identifying as straight, 12% as gay or lesbian, and 32% as bisexual.",1.0,0.8365931643297665,1.0
+Held-out,HO26,duration_value,24,0.0,0.7334208733753812,1.0
+Held-out,HO26,duration_text,10 days,1.0,0.760205757323412,0.5
+Held-out,HO26,population_size,50,1.0,0.7488782774193102,1.0
+Held-out,HO26,population_text,50 undergraduate students who endorsed SI either in the past year or the past 2 weeks,1.0,0.729236947638085,1.0
+Held-out,HO26,medical_conditions,suicidal ideation,1.0,0.7678888451833067,1.0
+Held-out,HO27,studies_tool,yes,0.0,0.7191073810723868,0.0
+Held-out,HO27,tool_name,unspecified_tool,0.0,0.0,1.0
+Held-out,HO27,tool_type,assessment,0.0,0.7168502295032182,1.0
+Held-out,HO27,outcome_summary,"The study highlights the challenges of predicting suicide risk in low prevalence populations, emphasizing the need for large sample sizes to observe sufficient outcome events for model development. For example, detecting a relative risk of 2 with 90% power requires over 5,000 participants if the outcome prevalence is 1%. Even with adequate sample sizes, the predictive performance of models may remain inadequate, particularly in achieving high positive predictive values. The authors conclude that prediction tools should complement clinical assessments rather than be used in isolation.",1.0,0.7761062398133463,1.0
+Held-out,HO27,clinical_setting,"mental health services, emergency departments, primary care, inpatient psychiatric units, community health programs",0.8,0.7394952421354103,0.0
+Held-out,HO27,medical_conditions,mental health issues related to suicidal behaviors and ideation,1.0,0.7569410657359678,1.0
+Held-out,HO28,studies_tool,no,0.0,0.7326340667936323,0.0
+Held-out,HO29,studies_tool,yes,0.0,0.7191073810723868,0.0
+Held-out,HO29,tool_name,caregiver-STBs screener,1.0,0.7399668930465135,1.0
+Held-out,HO29,tool_type,screening,1.0,0.730204195225223,1.0
+Held-out,HO29,outcome_summary,"The caregiver-STBs screener demonstrated promising psychometric properties for detecting suicidal thoughts and behaviors in young children aged 4 to 7 years, with high specificity (98.3%) and good sensitivity (85%) compared to caregiver reports. However, sensitivity dropped to 50% when compared to child reports and 68% relative to combined reports. The screener is effective for identifying active suicidal ideation but less so for passive ideation. Further validation with larger and more diverse samples is necessary to enhance its utility.",1.0,0.7647444516893703,1.0
+Held-out,HO29,clinical_setting,pediatric outpatient settings,1.0,0.8079935598901585,1.0
+Held-out,HO29,demographics_summary,"The study included 80 children with a mean age of 6.06 years. The gender distribution was 45% female, 53.8% male, and 1.3% identified as other/nonbinary. Racially, 1.3% were Asian, 8.8% biracial/multiracial, 38.8% Black, and 51.2% White. The sample reflects a diverse group in terms of gender, race, and socioeconomic status.",0.9166666666666666,0.8262076617190273,0.75
+Held-out,HO29,location,"St. Louis, Missouri metropolitan area",1.0,0.7569691086662212,1.0
+Held-out,HO29,duration_value,9185,0.0,0.7824360068876159,0.0
+Held-out,HO29,duration_text,initial phone screen followed by in-person clinical interviews approximately 3 weeks later,1.0,0.7187483362938788,1.0
+Held-out,HO29,population_size,80,1.0,0.7487299311150716,1.0
+Held-out,HO29,population_text,80 participants aged 4 to 7 years,1.0,0.7393581141396126,1.0
+Held-out,HO29,medical_conditions,"autism spectrum disorders, severe speech or developmental delays, serious chronic medical illnesses",1.0,0.8148740487871743,1.0
+Held-out,HO30,studies_tool,no,0.0,0.732697550952793,0.0

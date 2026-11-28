@@ -1,0 +1,34 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold07,studies_tool,yes,0.0,0.7062913841970365,0.0
+Gold07,tool_name,Beck Scale for Suicidal Ideation (SSI),1.0,0.7366783313849927,0.5
+Gold07,tool_type,assessment,1.0,0.721977916888572,1.0
+Gold07,outcome_summary,"The study found that individuals with a lifetime history of substance use disorder (AT+SUD) had a higher mean number of lifetime suicide attempts (2.7) compared to those without (2.1), indicating a significant association between substance use disorder and increased frequency of suicide attempts. Impulsivity and aggression levels were also significantly higher in the AT+SUD group. However, there were no significant differences in suicidal ideation scores or subjective distress between the two groups. The findings suggest the need for tailored interventions focusing on impulsivity and aggression in individuals with substance use disorders.",1.0,0.786300468174227,1.0
+Gold07,clinical_setting,"various clinical settings including psychiatric hospitals, outpatient clinics, research studies, primary care settings, substance abuse treatment centers",0.6,0.8305144167276095,1.0
+Gold07,demographics_summary,"The study included 354 suicide attempters divided into two groups based on substance use disorder history. The mean age for participants with a history of SUD is 36.1 years, while for those without is 36.7 years. The sex distribution shows 29.7% females in the AT+SUD group compared to 70.3% in the AT−SUD group. Education levels differ significantly, with 52.6% of the AT+SUD group being less than high school graduates.",1.0,0.8011039053140273,1.0
+Gold07,location,"New York, NY and Pittsburgh, PA",0.5,0.7481004638678604,1.0
+Gold07,duration_value,9983,0.0,0.7824781510367012,0.0
+Gold07,duration_text,January 1990 - May 2017,1.0,0.7706808053054829,1.0
+Gold07,population_size,354,1.0,0.7488123377807928,1.0
+Gold07,population_text,N=354 participants,1.0,0.7696110260570772,1.0
+Gold07,studies_tool,yes,0.0,0.7105306452570171,0.0
+Gold07,tool_name,Beck Suicide Intent Scale (SIS),1.0,0.7380809158549265,1.0
+Gold07,tool_type,assessment,1.0,0.7166556446654669,1.0
+Gold07,outcome_summary,"The study found that individuals with a lifetime history of substance use disorder (AT+SUD) had a higher mean number of lifetime suicide attempts (2.7) compared to those without (2.1), indicating a significant association between substance use disorder and increased frequency of suicide attempts. Impulsivity and aggression levels were also significantly higher in the AT+SUD group. However, there were no significant differences in suicidal ideation scores or subjective distress between the two groups. The findings suggest the need for tailored interventions focusing on impulsivity and aggression in individuals with substance use disorders.",1.0,0.7800219745239515,1.0
+Gold07,clinical_setting,"various clinical settings including psychiatric hospitals, outpatient clinics, research studies, primary care settings, substance abuse treatment centers",0.6,0.8218629327176411,1.0
+Gold07,demographics_summary,"The study included 354 suicide attempters divided into two groups based on substance use disorder history. The mean age for participants with a history of SUD is 36.1 years, while for those without is 36.7 years. The sex distribution shows 29.7% females in the AT+SUD group compared to 70.3% in the AT−SUD group. Education levels differ significantly, with 52.6% of the AT+SUD group being less than high school graduates.",1.0,0.8011039053140273,1.0
+Gold07,location,"New York, NY and Pittsburgh, PA",0.0,0.748359231200392,1.0
+Gold07,duration_value,9983,0.0,0.7823983655170238,0.0
+Gold07,duration_text,January 1990 - May 2017,1.0,0.7732056592526418,1.0
+Gold07,population_size,354,1.0,0.7488842119821076,1.0
+Gold07,population_text,N=354 participants,1.0,0.7698795760948814,1.0
+Gold07,studies_tool,yes,0.0,0.7190442348592526,0.0
+Gold07,tool_name,Beck Lethality Scale (BLS),1.0,0.7214968270198977,1.0
+Gold07,tool_type,assessment,1.0,0.7120261785611842,1.0
+Gold07,outcome_summary,"The study found that individuals with a lifetime history of substance use disorder (AT+SUD) had a higher mean number of lifetime suicide attempts (2.7) compared to those without (2.1), indicating a significant association between substance use disorder and increased frequency of suicide attempts. Impulsivity and aggression levels were also significantly higher in the AT+SUD group. However, there were no significant differences in suicidal ideation scores or subjective distress between the two groups. The findings suggest the need for tailored interventions focusing on impulsivity and aggression in individuals with substance use disorders.",1.0,0.786374831367222,1.0
+Gold07,clinical_setting,"various clinical settings including psychiatric hospitals, outpatient clinics, research studies, primary care settings, substance abuse treatment centers",0.6,0.8157990116774275,1.0
+Gold07,demographics_summary,"The study included 354 suicide attempters divided into two groups based on substance use disorder history. The mean age for participants with a history of SUD is 36.1 years, while for those without is 36.7 years. The sex distribution shows 29.7% females in the AT+SUD group compared to 70.3% in the AT−SUD group. Education levels differ significantly, with 52.6% of the AT+SUD group being less than high school graduates.",1.0,0.8011039053140274,1.0
+Gold07,location,"New York, NY and Pittsburgh, PA",0.0,0.7506590971447911,1.0
+Gold07,duration_value,9983,0.0,0.767042960287689,0.0
+Gold07,duration_text,January 1990 - May 2017,1.0,0.7706977401102253,1.0
+Gold07,population_size,354,1.0,0.7487793679615343,1.0
+Gold07,population_text,N=354 participants,1.0,0.7695605875279098,1.0

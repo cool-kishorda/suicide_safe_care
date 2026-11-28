@@ -1,0 +1,152 @@
+﻿rank_base,canonical_tool_name,candidate_tier,rank_leave_out_frequency,rank_leave_out_geographic,rank_leave_out_setting,rank_leave_out_population,rank_leave_out_condition,rank_leave_out_scope,rank_adoption_weighted,rank_breadth_only,rank_evidence_volume,rank_frequency_only
+1,Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,,1,1,1,1,1,1,1,1,1,1
+2,Beck Scale for Suicide Ideation (BSS),,2,2,2,2,2,2,2,2,2,4
+3,Ask Suicide-Screening Questions (ASQ),,3,3,3,4,3,4,3,5,3,2
+4,Suicidal Behaviors Questionnaire-Revised (SBQ-R),verified,4,4,5,3,4,5,4,4,7,5
+5,Adult Suicidal Ideation Questionnaire (ASIQ),,5,5,7,5,5,8,5,7,16,8
+6,Beck Suicide Intent Scale (SIS),verified,7,8,4,6,7,10,6,16,5,6
+7,Patient Health Questionnaire-9 (PHQ-9),,8,10,10,8,8,3,7,3,4,3
+8,Self-rating Idea of Suicide Scale (SIOSS),,6,6,9,9,9,11,8,12,12,17
+9,Suicide Crisis Inventory-2,unresolved,10,11,11,10,6,12,9,18,11,10
+10,Computerized Adaptive Screen for Suicidal Youth (CASSY),,11,7,8,13,11,13,10,21,8,11
+11,SIQ-JR (Suicide Ideation Questionnaire-Junior),,9,9,13,11,12,15,13,13,18,18
+12,Mini International Neuropsychiatric Interview (MINI),,13,14,14,14,16,6,11,6,9,7
+13,SAD PERSONS Scale (SPS),unresolved,12,13,6,17,13,16,12,22,10,14
+14,Suicidal Ideation Attributes Scale (SIDAS),verified,14,12,16,7,14,17,14,14,26,12
+15,Hamilton Depression Rating Scale (HDRS),verified,15,16,12,18,19,7,15,9,6,9
+16,Suicide Ideation and Behavior Assessment Tool (SIBAT),,16,20,15,12,18,20,16,15,31,19
+17,Beck Depression Inventory (BDI),,20,21,17,19,21,9,17,10,13,13
+18,Suicidal Ideation Questionnaire (SIQ),,18,19,19,20,10,21,18,24,20,20
+19,Paykel Suicide Scale (PSS),,19,17,18,15,22,22,19,19,34,21
+20,Self-Harm Behavior Questionnaire (SHBQ),,17,15,22,23,15,23,21,28,17,27
+21,Suicide Probability Scale (SPS),,21,22,23,16,17,26,20,20,35,22
+22,Depressive Symptom Inventory-Suicidality Subscale,unresolved,22,24,20,26,23,14,22,17,14,15
+23,Montgomery Asberg Depression Rating Scale (MADRS),,24,25,33,21,27,18,23,8,38,23
+24,Edinburgh Postnatal Depression Scale (EPDS),,25,26,27,25,29,19,24,11,33,24
+25,Positive and Negative Suicide Ideation Inventory (PANSI),,23,29,24,22,25,29,26,27,41,28
+26,Suicidal Behaviours Questionnaire (SBQ-ASC),,27,18,31,27,31,31,25,36,30,25
+27,HAMD-3 (Hamilton Depression rating scale),,29,37,26,28,32,24,28,23,29,29
+28,Beck Depression Inventory (BDI-II),,32,32,21,31,35,25,27,30,15,26
+29,Depression Scale of the Center for Epidemiological Studies (CES-D),,26,31,28,32,33,27,30,26,24,36
+30,Risk of Suicide Questionnaire (RSQ),,30,30,35,30,20,32,29,47,25,30
+31,Behavioral Health Screen (BHS),,36,33,41,37,26,28,31,34,19,31
+32,Oxford Suicide Assessment Tool after Self-harm (OxSATS),,31,23,25,41,37,35,32,67,21,37
+33,Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS),,35,34,36,24,34,37,33,25,73,38
+34,Reasons for Living inventories,,38,41,42,33,24,39,36,48,36,39
+35,Nurses Global Assessment of Suicide Risk (NGASR),,41,39,44,29,30,41,35,42,44,32
+36,Electronic Mental Wellness Tool (E-mwTool),,40,42,45,35,39,30,37,29,39,40
+37,Beck Scale for Suicidal Ideation - Chinese Version (BSI-CV),,42,27,47,49,28,43,38,91,23,41
+38,Concise Health Risk Tracking Self-Report (CHRT-SR),,48,28,32,38,38,44,34,77,28,16
+39,STOP Suicidality Assessment Scale (STOP-SAS),,28,44,34,34,50,47,46,33,84,51
+40,Self-Injurious Thoughts and Behaviors Interview (SITBI),,33,47,29,52,48,48,48,54,46,52
+41,Suicide Behavior Questionnaire (SBQ),,34,48,30,53,49,49,49,55,47,53
+42,Massachusetts Youth Screening Instrument – 2nd Version (MAYSI-2),,52,38,51,43,57,33,39,40,37,33
+43,Schedule for Affective Disorders and Schizophrenia for School-Age Children,,37,54,38,57,62,34,50,31,52,54
+44,5-item brief symptom rating scale (BSRS-5),,50,46,39,65,41,36,40,68,22,42
+45,Mental Health Screening Tool for Suicide Risk (MHS: S),,51,40,40,56,42,52,41,93,32,43
+46,"P4 ( 4‑item suicide‑risk screener assessing past attempts, plan, probability, and protective factors.)",,55,49,43,48,40,56,43,74,43,44
+47,Survival and Coping Beliefs subscale,,39,50,56,55,36,60,53,59,71,55
+48,"Home, Education, Activities/peers, Drugs/alcohol, Suicidality, Emotions/behaviour, Discharge resources tool (HEADS-ED)",,73,53,52,39,60,38,42,35,57,34
+49,Multi-Attitude Suicide Tendency Scale (MAST),,62,43,46,36,76,61,45,60,77,45
+50,Suicidal Ideation Index of the General Health Questionnaire (GHQ-28),,43,52,67,61,44,40,54,37,58,56
+51,Suicide History Interview (SHI),,44,35,68,70,45,63,55,83,49,57
+52,Modified Columbia-Suicide Severity Rating Scale (C-SSRS),,45,36,69,71,46,64,56,84,50,58
+53,Patient Health Questionnaire for adolescents (PHQ-A),,79,55,49,69,47,42,44,75,27,35
+54,Okasha Suicidality Scale,,74,58,37,42,72,65,47,69,75,46
+55,Symptom Checklist-90 (SCL-90),,46,45,57,77,77,45,58,46,45,59
+56,"Structured Clinical Interview for DSM-IV Axis I Disorders (First et al., 1997)",,47,82,50,87,51,46,59,56,42,60
+57,revised Pierce Suicidal Intent Scale (PSIS),,49,73,70,40,65,66,60,38,128,61
+58,Risk-Rescue Rating Scale (RRRS),,84,78,53,50,52,68,51,92,69,47
+59,Suicidal Intrusions Attributes Scale (SINAS),,53,51,77,51,68,72,61,51,110,62
+60,Structured Clinical Interview for DSM-IV (SCID),,54,96,48,81,81,50,62,50,51,63
+61,suicidal ideation subscale of the suicidal risk scale,,56,99,99,44,43,75,63,41,129,64
+62,Minnesota Multiphasic Personality Inventory (MMPI-3),,91,94,55,59,73,51,52,49,62,48
+63,Suicide Potential Scale (SPS),,57,101,81,45,53,76,64,43,130,65
+64,Columbia Suicide Severity Rating Scale  Clinical Practice Screener (C-SSRS screener),,58,102,82,46,54,77,65,44,131,66
+65,Modified Screening for Suicide Risk of Prisoners (Modified SSRP),,59,103,83,47,55,78,66,45,132,67
+66,Computerized Adaptive Test Suicide Scale (CAT-SS),,60,56,58,62,91,81,67,72,100,68
+67,Orbach & Mikulincer Mental Pain Scale,,61,57,71,88,86,53,68,57,59,69
+68,Modular Assessment of Risk for Imminent Suicide (MARIS),,63,59,59,67,89,83,69,78,96,70
+69,Psychiatric Diagnostic Screening Questionnaire (PDSQ),,64,60,73,94,83,54,70,63,54,71
+70,Redeemer's University Suicidality Scale (RUSS),,65,61,87,66,63,84,71,76,97,72
+71,Korean Version of the Self-Injurious Thoughts and Behaviors Interview for Kids (SITBI-K),,66,62,108,60,64,85,72,64,115,73
+72,Columbia Suicide Severity Rating Scale-Lifetime version (C-SSRS),,67,63,60,63,93,86,73,73,105,74
+73,Suicide Assessment Scale Self-report version (SUAS-S),,68,64,74,54,90,87,74,58,124,75
+74,Inventory of Statements About Self-Injury (ISAS),,69,65,88,85,78,55,75,52,66,76
+75,Minnesota Multiphasic Personality Inventory-Adolescent (MMPI-A),,70,66,112,58,104,57,76,32,122,77
+76,self-administered computerized version of the Kiddie Schedule for Affective Disorders and Schizophrenia for DSM-5 (Lifetime Version),,71,67,92,100,70,58,77,70,53,78
+77,"Historical, Clinical and Risk (HCR-20) Management scale",,72,112,61,91,71,59,78,61,60,79
+78,"RAPSS (Risk Assessment of People with Suicidal Symptoms, a structured suicide‑risk assessment tool )",,75,68,62,78,82,90,79,94,85,80
+79,Barwon Health suicide risk assessment instrument,,76,69,63,101,67,91,80,116,56,81
+80,Self-rated Columbia-Suicide Severity Rating Scale (CSSR),,103,70,64,76,61,92,57,124,48,49
+81,Tool for Assessment of Suicide Risk,,77,71,79,97,56,93,81,113,63,82
+82,Recurrence of Overdose Suicide Attempt (ROSA) index,,78,74,66,79,84,94,82,95,89,83
+83,three-item scale adapted in French by Chabrol and Choquet,,80,75,84,98,58,95,83,114,68,84
+84,mwTool,,81,76,105,86,87,62,84,53,82,85
+85,Arabic-validated Columbia-Suicide Severity Rating Scale (C-SSRS),,82,77,54,84,99,96,85,102,83,86
+86,Ultra Brief Checklist for Suicidality (UBCS),,83,79,90,99,59,100,86,115,74,87
+87,Suicide Attempt Self-Injury Interview (SASII),,85,81,75,102,80,106,87,117,80,88
+88,Geriatric Suicide Ideation Scale (GSIS),,86,85,123,80,66,107,88,99,104,89
+89,eight-item Spanish Suicidality Scale (S-SS),,87,86,100,82,74,108,89,100,98,90
+90,SS-S (Suicide Screening Tool),,88,87,101,83,75,109,90,101,99,91
+91,Item 15 of the Symptom Checklist-90-R,,89,119,125,64,100,67,91,39,133,92
+92,Modified Suicide Stroop Task (M-SST),,90,88,78,74,108,110,92,87,123,93
+93,VA Comprehensive Suicide Risk Evaluation (CSRE),,92,89,80,75,113,111,93,88,126,94
+94,Suicide Exposure Experience Screener (SEES),,93,126,111,68,69,112,95,79,134,95
+95,DetectaWeb-Distress Scale,,94,91,65,113,132,69,96,82,78,96
+96,Mental Wellness Tool-13 (mwTool-13),,95,92,85,115,115,70,97,89,72,97
+97,Chem-Sex Inventory (CSI),,96,93,114,107,106,71,98,71,88,98
+98,Beck Lethality Scale (BLS),,97,95,86,103,88,114,99,118,95,99
+99,Plutchik’s Suicide Risk Scale,,98,97,117,72,95,115,100,85,135,100
+100,ERS Suicide Risk Scale (Emergency Room Suicide Risk Scale),,99,98,118,73,96,116,101,86,136,101
+101,Patient Health Questionnaire Modified for Teenagers (PHQ-9M),,100,72,129,124,98,73,102,98,61,102
+102,McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD),,101,100,91,111,125,74,103,80,86,103
+103,Scale of Resilience to Suicide Attempts (SRSA),,102,105,93,110,85,118,104,125,92,104
+104,Multidimensional Capability for Suicide Scale (MCSS),,104,106,94,118,79,120,105,130,79,105
+105,Minnesota Multiphasic Personality Inventory-2 (MMPI-2),,105,107,95,128,102,79,106,104,55,106
+106,Brief Adolescent Depression Screen (BADS),,106,108,96,112,128,80,107,81,90,107
+107,Suicide Assessment Kit-Modified Interview (SAK-MI),,107,109,97,89,103,121,108,105,117,108
+108,Chinese language Suicide Screening Questionnaire-Observer Rating (CL-SSQ-OR),,108,110,72,106,118,122,109,121,103,109
+109,DSM-5-TR Self-Rated Level 1 Cross-Cutting Measure (CCSM-Item-12),,109,80,146,92,124,82,110,62,114,110
+110,Brief Suicide Cognitions Scale (B-SCS),,110,114,102,104,97,123,111,119,112,111
+111,Columbia-Suicide Severity Rating Scale-Children Baseline Screening (C-SSRS),,111,115,76,93,127,124,112,111,118,112
+112,Schedule for Affective Disorders and Schizophrenia Lifetime and Anxiety disorder version,,112,116,103,129,109,88,113,106,64,113
+113,Diagnostic Interview for Genetic Studies (DIGS),,113,117,104,130,110,89,114,107,65,114
+114,Kiddie-Computerized Adaptive Test-Suicide Scale (K-CAT-SS),,114,83,109,109,123,126,115,123,108,115
+115,Mini-International Neuropsychiatric Interview (MINI) suicidality module,,115,84,144,90,101,127,116,110,127,116
+116,Death/Suicide Implicit Association Test (DS-IAT),,116,120,115,105,107,128,117,120,121,117
+117,MDRS-7 (Montgomery Asberg Depression Rating Scale),,117,121,119,131,122,97,118,108,81,118
+118,Suicide Crisis Scale (SCI),,118,122,120,119,92,130,119,131,101,119
+119,Quick Inventory of Depressive Symptomatology (QIDS),,119,123,122,122,130,98,120,96,94,120
+120,Case-finding and Help Assessment Tool (YouthCHAT),,120,90,89,150,131,99,121,136,40,121
+121,Reasons for Living - Older Adults,,121,124,124,120,94,131,122,132,106,122
+122,Child and Adolescent Needs and Strengths Mental Health (CANS-MH 3.0),,122,136,135,95,116,101,123,65,137,123
+123,Childhood Acuity of Psychiatric Illness scale (CAPI),,123,137,136,96,117,102,124,66,138,124
+124,Personality Inventory for DSM-5 (PID-5),,124,125,126,116,139,103,125,90,113,125
+125,Inventory of Depression and Anxiety Symptoms-II (IDAS-II),,125,127,98,123,142,104,126,97,102,126
+126,QIDS-SR16 (QIDS‑SR16 = a 16‑item self‑report depression severity scale covering the 9 DSM symptom domains.),,138,128,127,117,112,105,94,126,67,50
+127,A-LIFE Self-Injurious/Suicidal Behavior Scale,,126,104,128,127,114,133,127,138,91,127
+128,Patient Safety Screener-3,,127,111,106,108,145,134,128,122,139,128
+129,electronic Columbia-Suicide Severity Rating Scale (eC-SSRS),,128,113,107,143,120,135,129,149,70,129
+130,caregiver-STBs screener,,129,129,130,121,105,136,130,133,119,130
+131,International Suicide Prevention Trial (InterSePT) Scale for Suicidal Thinking (ISST),,130,130,110,125,121,137,131,137,107,131
+132,Suicide Rumination Scale (SRS),,131,131,113,134,111,138,132,139,93,132
+133,CYP-MH SAPHe Tool,,132,132,116,126,144,113,133,103,111,133
+134,Suicidal Possibility Scale,,133,118,121,114,146,140,134,129,140,134
+135,Goldbergs General Health Questionnaire (GHQ-28),,134,133,134,146,119,117,135,134,76,135
+136,Inventory of Depressive Symptoms-Clinician Rated-30 (IDSC-30),,135,135,143,132,141,119,136,109,116,136
+137,University Personality Inventory (UPI),,136,138,145,147,126,125,137,135,87,137
+138,Suicide Status Form,,137,139,131,135,129,141,138,140,120,138
+139,Short-Term Assessment of Risk and Treatability (START),,139,140,132,144,143,129,139,127,109,139
+140,MINI-KID,,140,141,133,133,150,132,140,112,141,140
+141,Korean Geriatric Suicidal Risk Scale,,141,142,137,136,133,143,141,141,142,141
+142,Suicidal Dangerousness Scale for Military Soldiers,,142,143,138,137,134,144,142,142,143,142
+143,Suicidal Imagery Questionnaire (SIQ),,143,144,139,138,135,145,143,143,144,143
+144,Suicide Resilience Inventory (SRI),,144,145,140,139,136,146,144,144,145,144
+145,Suicide Risk Screening Scale for Incarcerated Offenders (SRSSIO),,145,146,141,140,137,147,145,145,146,145
+146,Suicide Risk Scale for Medical Inpatients,,146,147,142,141,138,148,146,146,147,146
+147,Oxford Self-harm in Prison screening tool,,147,134,148,142,140,149,147,148,148,147
+148,Oxford Mental Illness and Suicide (OxMIS),,148,150,147,145,151,139,148,128,149,148
+149,Harkavy Asnis Suicide Scale,,149,148,149,148,147,150,149,150,150,149
+150,Concise Health Risk Tracking (CHRT) Scale,,150,149,150,149,148,151,150,151,151,150
+151,Structured Clinical Interview for DSM-5 Research (SCID-5-RV),,151,151,151,151,149,142,151,147,125,151

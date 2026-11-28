@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO22,studies_tool,yes,0.0,0.7190033714948025,1.0
+HO22,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6954683976643201,1.0
+HO22,tool_type,screening,1.0,0.7307723779903785,1.0
+HO22,outcome_summary,"The study supports the Columbia-Suicide Severity Rating Scale Screen Version (C-SSRS Screen) as an effective tool for identifying suicide risk in psychiatric emergency departments. It demonstrated significant predictive validity, with a fourfold increase in the odds of dying by suicide within one week based on ideation severity. However, limitations include a low positive predictive value for actual suicide incidence, indicating that while the tool identifies at-risk individuals, the overall risk remains low. The findings suggest the need for further research to enhance its application in mental health settings.",0.8571428571428571,0.771724107543906,1.0
+HO22,clinical_setting,psychiatric emergency departments,1.0,0.7356932094130849,1.0
+HO22,demographics_summary,"The study cohort consisted of a total sample of 18,684 participants, with a mean age of 39.7 years. Among these participants, 52.1% were women. The sample included individuals with various mental disorders, as defined by ICD-10 codes, recorded during the follow-up period.",1.0,0.7966775250318839,1.0
+HO22,location,"Stockholm, Sweden",0.5,0.7367182777870717,1.0
+HO22,duration_value,610,0.0,0.7420433796929736,0.0
+HO22,duration_text,"May 1, 2016 - December 31, 2017",1.0,0.7505748904315723,1.0
+HO22,population_size,18684,1.0,0.7544381889855428,1.0
+HO22,population_text,"N=18,684 individuals who attended a psychiatric emergency department",1.0,0.7620108977105735,1.0
+HO22,medical_conditions,"Anxiety Disorders, Mood Disorders, Substance Use Disorders, Attention-Deficit Hyperactivity Disorder, Autism Spectrum Disorder, Psychotic Disorders, Personality Disorders",1.0,0.797790709922888,1.0

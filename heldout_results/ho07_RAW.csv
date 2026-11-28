@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO07,studies_tool,yes,0.0,0.7191073810723868,0.0
+HO07,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6952016483076812,1.0
+HO07,tool_type,assessment,1.0,0.7268846549723573,1.0
+HO07,outcome_summary,"The study validated the International Trauma Questionnaire (ITQ) for assessing PTSD and Complex PTSD (CPTSD) in Chilean young adults. It found that both a second-order bifactor model and a first-order six-factor model provided acceptable fit indices, with the bifactor model showing superior fit. The ITQ demonstrated concurrent validity, correlating PTSD and DSO symptoms with traumatic events and mental health issues. This validation offers reliable psychometric evidence for the ITQ in diagnosing trauma-related disorders in Latin America.",1.0,0.7819501350543931,0.4
+HO07,clinical_setting,mental health services,0.0,0.7424718176590646,1.0
+HO07,demographics_summary,"The study involved a sample of 275 Chilean young adults, with a mean age of 21.26 years (SD = 2.42). A significant majority, 74.2%, of the participants were female. Additionally, 16% of participants indicated they were currently in psychological or psychiatric treatment, while 32% reported having had a mental health problem or received a psychiatric diagnosis during childhood or adolescence.",1.0,0.8028853800488963,1.0
+HO07,location,Chile,1.0,0.7645132735471729,1.0
+HO07,duration_value,92,0.0,0.7421921105330905,1.0
+HO07,duration_text,October-December 2020,1.0,0.7329626584729354,1.0
+HO07,population_size,275,1.0,0.7488782774193102,1.0
+HO07,population_text,N=275 undergraduate students from the Maule region in Chile,1.0,0.7683673138074546,1.0
+HO07,medical_conditions,"Post-Traumatic Stress Disorder (PTSD), Complex Post-Traumatic Stress Disorder (CPTSD), depression, anxiety",0.5,0.7970448746404012,1.0

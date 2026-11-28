@@ -1,0 +1,182 @@
+{
+  "HO01": {
+    "studies_tool": "Judgment call: the tool is a deep learning NLP classifier that assigns each clinical note a probability of documenting suicidality and is meant to flag patients without a suicide ICD code. It scores documentation rather than administering a risk instrument, but it is a machine learning model producing an individual-level suicidality classification, which the guide counts.",
+    "tool_type": "Could also be read as screening (identifies existing suicidality documentation).",
+    "duration_value": "Data period, not a stated study length: training notes 2016-2019, test notes 2020.",
+    "population_size": "Unique patients in the two training corpora (9,170 stringAndDx + 8,638 noDx). The unit of analysis was notes: 20,000 + 20,000 training notes, 10,000 test notes (testSet1 and testSet2), 200 clinician-reviewed notes, and 16 notes in the second evaluation.",
+    "outcome_summary": "Metrics from Table 4 (0.5 threshold); the Table 3 and 5 values are partly garbled in the PDF text."
+  },
+  "HO02": {
+    "tool_name": "PHQ-2, FLZ-8 and Beck Hopelessness Scale (BHS) were used only as validity measures.",
+    "tool_type": "Could also be read as assessment (full BSS rates the severity of ideation).",
+    "clinical_setting": "Data collected by an independent opinion and social research institute (USUMA, Berlin) commissioned by the University of Leipzig.",
+    "demographics_summary": "Table 1 gives 1,320 women; the measurement invariance section says female n=1,230, which does not add up to 2,450. Table 1 used.",
+    "population_size": "2,527 were interviewed (response rate 54.8%); the 2,450 aged 18 or older completed the BSS-Screen, and 112 completed the full BSS.",
+    "medical_conditions": "4.6% had suicidal ideation; 2.0% reported one and 0.3% several lifetime suicide attempts."
+  },
+  "HO03": {
+    "location": "Authors are based in Dongguan, China; data are US-only.",
+    "duration_value": "Diagnoses from January 1, 2004 to December 31, 2021; Kaplan-Meier follow-up up to about 16 years.",
+    "population_size": "From 256,066 eligible men after excluding missing data; split into training (n=123,711) and validation (n=53,019) cohorts. 314 (0.18%) died by suicide.",
+    "outcome_summary": "The predictor list differs between Results (includes TTI) and Discussion (lists age instead of TTI); Results/Table 2 used. Income tiers are labeled $75,000-$89,999 in Methods but $80,000-$90,000 in the tables."
+  },
+  "HO04": {
+    "studies_tool": "Qualitative co-design study of a digital mental health intervention. Participants rated desired features of self-report assessments in general, but no suicide-risk instrument was used or evaluated.",
+    "clinical_setting": "Not a clinical care setting.",
+    "demographics_summary": "Ethnicity, socioeconomic status and language data were collected but largely missing.",
+    "duration_value": "Recruitment November 2020 - February 2021; workshop dates not given separately.",
+    "medical_conditions": "Diagnoses and severity were not collected."
+  },
+  "HO05": {
+    "tool_name": "SBQ-ASC is the adapted tool under development; SBQ-R is the original tool, used as the comparator/criterion. Other measures (AQ, CAT-Q, PHQ-9, ASA-A, INQ-15) were validity measures.",
+    "tool_type": "Authors stress it is a research tool and not for predicting future suicide attempts.",
+    "demographics_summary": "Demographics from Table 1. Age range not reported. Development stage: 9 cognitive interviews and a survey of 251 autistic/possibly autistic adults (30.7% male, mean age 41.91).",
+    "population_size": "Validation sample: 308 autistic + 113 possibly autistic + 268 non-autistic adults. Earlier development stages involved 9 interviewees and 251 survey respondents (not counted). Test-retest subsample: 172 autistic/possibly autistic + 72 non-autistic."
+  },
+  "HO06": {
+    "studies_tool": "Systematic review of a treatment (deep brain stimulation for OCD). Suicide attempts and deaths are discussed as adverse events, but no suicide-risk instrument is used or evaluated; Y-BOCS is an OCD severity outcome.",
+    "clinical_setting": "Review authors at the OCD Clinical and Research Unit, Hospital de Bellvitge, Barcelona.",
+    "demographics_summary": "From Table 3 (study-level averages).",
+    "duration_value": "Search from database inception to December 31, 2020. Included studies' mean follow-up was 18.5 months (short-term) and 63.7 months (long-term).",
+    "population_size": "Number of included articles: 29 short-term (230 patients) and 11 long-term (155 patients), with 41 patients overlapping. Three meta-analyses were also assessed."
+  },
+  "HO07": {
+    "studies_tool": "The study's focus is validating the International Trauma Questionnaire (ITQ), a PTSD/CPTSD measure. It uses the Columbia-Suicide Severity Rating Scale (brief self-report version) to measure suicidal risk and reports results from it (correlations; group differences), which meets the guide's 'uses... or reports results from' criterion. The C-SSRS itself is not evaluated.",
+    "tool_name": "Other measures: Brief List of Traumatic Life Events, Adverse Childhood Experiences Questionnaire, DASS-21.",
+    "clinical_setting": "16% of participants were currently in psychological or psychiatric treatment.",
+    "duration_value": "Data collected October - December 2020, during the COVID-19 pandemic.",
+    "population_size": "Initial sample 289; 14 excluded for missing data or no reported traumatic event.",
+    "medical_conditions": "Probable PTSD 4.7%; probable CPTSD 11.3%.",
+    "outcome_summary": "No accuracy metrics for the C-SSRS reported."
+  },
+  "HO08": {
+    "demographics_summary": "Patient-level counts from the abstract/Results; Table 1 counts are per visit (e.g., 63,820 female visits).",
+    "location": "City inferred from institution; the article names VUMC.",
+    "duration_value": "June 2019 - September 2020; outcomes assessed 7-180 days after each index visit.",
+    "population_size": "Unique patients; the unit of analysis was 120,398 unique index visits."
+  },
+  "HO09": {
+    "studies_tool": "The study uses the clinician-administered Columbia Suicide Severity Rating Scale (C-SSRS) to measure suicidal ideation severity and behavior and reports its results (ideation items as network nodes; Table 2 group comparisons). The C-SSRS is a measure, not the object of evaluation; the study is a network analysis of risk factors.",
+    "tool_name": "Other measures: Brief Symptom Inventory (BSI), Barratt Impulsivity Scale (BIS-11), Childhood Trauma Questionnaire short form (CTQ-SF), structured DSM-5 diagnostic interview.",
+    "duration_value": "Data collection December 2020 - March 2023."
+  },
+  "HO10": {
+    "studies_tool": "Scoping review protocol on preventive interventions for paternal perinatal depression. Suicide is mentioned only in the background; no suicide-risk instrument is used or evaluated, and no results are reported.",
+    "duration_value": "Planned literature search covers 2012 onward (last 10 years).",
+    "population_size": "N/A - protocol with no included studies or participants yet; 0 entered because the field requires digits only."
+  },
+  "HO11": {
+    "studies_tool": "Bibliometric analysis of the literature on high school students' mental health. Suicidal ideation appears as a research hotspot, but no suicide-risk instrument is used or evaluated.",
+    "duration_value": "Literature window January 1, 2004 - January 1, 2024 per Methods; the abstract says to January 1, 2023.",
+    "population_size": "Number of documents analysed (not studies of participants); 1,764 initially retrieved per the abstract."
+  },
+  "HO12": {
+    "studies_tool": "Borderline. This meta-analysis examines impulsivity and aggression as risk factors for suicidality. Included studies measured suicidality in various ways (attempt history, ideation, 'suicide risk' scales, lethality, cause of death), and the review tests suicidality measure category as a moderator, but it does not use, evaluate or report results for any specific suicide-risk instrument. Measures are listed only in supplementary material not included in the PDF.",
+    "demographics_summary": "From Table 1 (study-level characteristics).",
+    "duration_value": "Web of Science searched from inception to December 31, 2021; included studies published 1990-2021.",
+    "population_size": "Number of included studies (from 75 samples, 445 results); 10,348 records screened."
+  },
+  "HO13": {
+    "tool_name": "BSSI scores (cut-off mean + 1 SD) supplied the reference labels. Baselines: LR, DT, SVM, RF, AlexNet, VGG16, Inception, ResNet, GAT, HAN, S-HGN.",
+    "duration_value": "IRB approval December 30, 2021; cross-sectional data.",
+    "population_size": "80% of images used for training and 20% for testing.",
+    "outcome_summary": "Metrics from Table 4."
+  },
+  "HO14": {
+    "studies_tool": "The C-SSRS is used as the outcome measure of suicide risk and its results reported (prevalence; associated factors). The study is a prevalence/risk factor survey, not an evaluation of the instrument.",
+    "tool_name": "Other outcome measures: Depression, Anxiety and Stress Scale (DASS-21) and Insomnia Severity Index (ISI).",
+    "demographics_summary": "Overall mean age not reported.",
+    "duration_value": "Recruitment campaign June 11 - September 4, 2020; survey data entry August 5 - September 4, 2020 (about 1 month).",
+    "population_size": "Global response rate 63.5%.",
+    "outcome_summary": "No accuracy metrics for the C-SSRS reported."
+  },
+  "HO15": {
+    "studies_tool": "Judgment call: the main subject is the emma app (ecological momentary assessment and intervention), a prevention intervention whose usability is evaluated. The study also uses the C-SSRS suicidal ideation items (and IDS-C30 suicide item) for inclusion and baseline assessment and reports their results (Table 1), meeting the 'uses... or reports results from' criterion. The app's EMAs track suicidal ideation but are not scored as a risk instrument here.",
+    "tool_name": "Other measures: IDS-C30, QIDS, MINI, Mobile App Rating Scale (MARS).",
+    "demographics_summary": "Group values from Table 1.",
+    "duration_value": "Inclusion May 2018 - January 2020; each patient used emma for 6 months.",
+    "population_size": "100 patients agreed to participate; one was wrongly included. 91 connected to the app at least once and 75 completed at least one EMA.",
+    "outcome_summary": "No accuracy metrics for C-SSRS reported."
+  },
+  "HO16": {
+    "studies_tool": "Judgment call: the article is a treatment trial (psilocybin with psychotherapy), but it uses the Columbia Suicide Severity Rating Scale at every visit as a safety measure and reports results (suicidal ideation severity over time), which meets the guide's 'uses... or reports results from' criterion. The C-SSRS is not evaluated as a tool.",
+    "tool_name": "Other measures: MADRS (primary outcome), QIDS-SR, Q-LES-Q-SF, YMRS, 5D-ASC.",
+    "duration_value": "Trial conducted April 14, 2021 - January 5, 2023; each participant followed for 12 weeks after dosing.",
+    "population_size": "70 approached, 19 enrolled; 15 received psilocybin and were analyzed (one withdrew before dosing for intolerance of medication withdrawal; the others did not proceed). One dosed participant withdrew after week 6 (LOCF used)."
+  },
+  "HO17": {
+    "studies_tool": "Meta-analysis of resilience and successful aging in older adults. Studies of populations with suicidal ideation were explicitly excluded; no suicide-risk instrument is used or evaluated.",
+    "location": "Country list read from the study characteristics table; may be incomplete.",
+    "duration_value": "Databases searched up to December 2021; included studies published 2006-2021.",
+    "population_size": "Number of included studies (24 correlations; 11,381 participants in total; 8,934 records initially identified)."
+  },
+  "HO18": {
+    "demographics_summary": "From Table 1.",
+    "duration_value": "Diagnoses 2000-2020.",
+    "population_size": "Training set n=136,208; validation set n=58,376 (7:3). 197 patients died by suicide; the text gives this as 1.01%, but 197/194,584 is about 0.10%."
+  },
+  "HO19": {
+    "studies_tool": "Systematic review of problem-solving interventions for depression. Some included studies report suicidality outcomes (for example on the Beck Scale for Suicide Ideation or the Suicide Probability Scale), but the review is about intervention effectiveness, not screening or assessment tools, so under the guide's review rule it is no.",
+    "duration_value": "Covers studies published 2000-2022; searches run June 4, 2020 and updated June 11, 2022.",
+    "population_size": "Number of included studies (25 of 874 screened), covering 20 interventions."
+  },
+  "HO20": {
+    "studies_tool": "The study uses item-level results from the ASQ suicide risk screen given in the ED and reports them by race; it does not validate the tool.",
+    "demographics_summary": "Black share calculated from 345/504; the article reports male predominance without a figure in the text.",
+    "location": "The text names only the Mid-Atlantic region; Baltimore is inferred from the Johns Hopkins affiliation.",
+    "population_size": "504 preadolescents out of 1,646 patients with a psychiatric chief complaint in 2019; 398 (79%) completed the ASQ."
+  },
+  "HO21": {
+    "demographics_summary": "The abstract gives mean age as 35 years; Table 1 gives 35.5.",
+    "duration_value": "Methods say data were collected January-March 2020 in one place and over one month in February 2020 in another.",
+    "population_size": "47 inpatients screened; the 29 (62%) with suicidal ideation were assessed with the C-SSRS and analyzed."
+  },
+  "HO22": {
+    "duration_value": "Screening May 1, 2016 - December 31, 2017, with suicide follow-up of up to 1 year in the National Cause of Death Register.",
+    "population_size": "20.7% (3,864) were missing ratings on either scale; handled by multiple imputation."
+  },
+  "HO23": {
+    "studies_tool": "The study uses the four-item MHS-S suicide risk screen as an outcome measure across three waves; it does not validate the tool.",
+    "tool_name": "Daily activities were measured with the Core Life Activities Inventory.",
+    "demographics_summary": "Methods say people aged 18-68 were recruited, but the analyzed sample ranged from 20 to 68.",
+    "population_size": "817 responded at Wave 1, 684 at Wave 2 and 586 at Wave 3; only the 586 who completed all three waves were analyzed."
+  },
+  "HO24": {
+    "studies_tool": "Judgment call: this is a retrospective treatment study of IV ketamine, but the C-SSRS was used to measure suicidality at baseline, after each infusion and at follow-up, and those results are reported. Under the guide, using an instrument and reporting its results counts as yes. The C-SSRS is not evaluated as a tool.",
+    "tool_name": "Depression was measured with the Hamilton Depression Rating Scale (HAM-D).",
+    "demographics_summary": "With n=10, the 75% and 55% figures cannot be whole-person counts; reported as printed.",
+    "duration_value": "Methods say records from June 2019-June 2020; Results say patients were treated June 2019-July 2020.",
+    "population_size": "Three patients were lost to follow-up at 1 month (last observation carried forward)."
+  },
+  "HO25": {
+    "studies_tool": "The VR environment is designed to assess depressive symptoms, not suicide risk, and no suicide-risk instrument is used or reported. The authors' center is a suicide research center, but that does not make this a suicide-tool study.",
+    "tool_name": "Measures were the PHQ-9 (group allocation), a TFA-based acceptability questionnaire, the System Usability Scale and the Simulator Sickness Questionnaire.",
+    "population_size": "266 screened; 50 with mild-to-moderate depressive symptoms (PHQ-9 of 9 or more) and 50 healthy controls. Some acceptability items had 83-84 respondents; SUS had 99."
+  },
+  "HO26": {
+    "studies_tool": "Judgment call: the Virtual Hope Box is a coping/emotion-regulation app (an intervention), which the guide excludes. Single SBQ-R and DSI-SS items were used only for eligibility prescreening, and the EMA suicidal ideation items are ad hoc single items rather than a named screening instrument, so no instrument is evaluated or reported as a tool.",
+    "tool_name": "Eligibility used a single SBQ-R item (past-year SI) or a single DSI-SS item (past-2-week SI).",
+    "duration_value": "Calendar dates of data collection are not reported.",
+    "population_size": "Participants completed an average of 43.1 of 50 surveys (range 20-50), 2,112 observations in total."
+  },
+  "HO27": {
+    "studies_tool": "Borderline call: this is a methodological commentary with no new data, but its subject is how well suicide risk prediction tools can perform (sample size, PPV, sensitivity, likelihood ratios) and how they should be used clinically. It discusses the class of tools generically rather than one named instrument (the authors note their own OxMIS tool only as a competing interest). A stricter reading could code this as no.",
+    "population_size": "N/A - no participants or included studies; worked examples use a hypothetical 1% outcome prevalence."
+  },
+  "HO28": {
+    "studies_tool": "Systematic review and meta-analysis of the association between drug use and suicidal ideation. Included studies measured ideation with surveys such as the YRBS, but the review is about a risk factor, not screening or assessment tools, so under the guide's review rule it is no.",
+    "duration_value": "Included studies published 1991-2020; searches up to January 2022.",
+    "population_size": "Number of studies in the qualitative synthesis (32 in the meta-analysis; 19,732 records screened). Reported sample size across studies was 1,122,111 responses."
+  },
+  "HO29": {
+    "demographics_summary": "The article gives 24 Black children as 38.8%, but 24/80 is 30%; it also gives 1 Hispanic child as 1.6% (1/80 is 1.25%). Counts reported here.",
+    "population_size": "80 child-caregiver dyads; 18 screeners were positive."
+  },
+  "HO30": {
+    "studies_tool": "Judgment call: the article develops and validates a scale, but it measures digital self-harm (posting or sharing self-harming content online), which the authors treat as an extension of non-suicidal self-injury. Its criterion measure (Ottawa Self-Injury Inventory) is explicitly limited to self-harm without suicidal intent. It does not produce a score or classification of suicide risk, so it does not meet the guide's instrument definition. A broader reading that counts self-harm measures could code this as yes.",
+    "tool_name": "Criterion measures were the RCBI cyber victimization subscale, TBQ traditional victimization, DASS-21, Ottawa Self-Injury Inventory, MSI-BPD and sleep duration.",
+    "demographics_summary": "Male/female split for Samples 2 and 3 read from Table 1, whose extracted text is jumbled; the counts add up to each sample total.",
+    "duration_value": "Interviews May-September 2022, Sample 1 October 2022, Sample 2 December 2022, retest after 3 weeks.",
+    "population_size": "Sum of the two independent validation samples: 1,651 (item analysis and EFA) and 843 (CFA, validity and reliability). The 200 retest participants were drawn from Sample 2, and 215 pilot respondents during item development are not counted."
+  }
+}

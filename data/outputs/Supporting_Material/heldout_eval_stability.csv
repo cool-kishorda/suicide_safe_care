@@ -1,0 +1,25 @@
+variant,field,method,n_compared,n_agree,pct_agree,n_not_comparable,cohen_kappa,kappa_95ci,gwet_ac1,ac1_95ci,mean_jaccard,semantic_mean,semantic_median,semantic_min,chance_baseline_mean,chance_baseline_p95,n_above_baseline_p95
+original vs rerun | raw,studies_tool,exact (yes/no),30,25.0,83.3,0,0.634,"(0.308, 0.918)",0.694,"(0.416, 0.937)",,,,,,,
+original vs rerun | raw,tool_name,abbreviation Jaccard,30,20.0,66.7,0,,,,,0.804,0.866,1.0,0.073,0.358,1.0,3.0
+original vs rerun | raw,tool_type,category,30,25.0,83.3,0,0.74,"(0.511, 0.938)",0.755,"(0.554, 0.95)",,0.87,1.0,0.098,0.474,1.0,0.0
+original vs rerun | raw,clinical_setting,semantic similarity,0,,,30,,,,,,0.655,0.741,-0.055,0.339,1.0,0.0
+original vs rerun | raw,demographics_summary,semantic similarity,0,,,30,,,,,,0.735,0.885,-0.051,0.315,1.0,2.0
+original vs rerun | raw,location,country-set Jaccard,17,12.0,70.6,13,,,,,0.733,0.862,1.0,0.084,0.39,1.0,1.0
+original vs rerun | raw,duration_value,months (within 10% or 1 month),30,17.0,56.7,0,,,,,,,,,,,
+original vs rerun | raw,duration_text,semantic similarity,0,,,30,,,,,,0.765,1.0,0.028,0.386,1.0,0.0
+original vs rerun | raw,population_size,integer N (within 5%),16,14.0,87.5,14,,,,,,,,,,,
+original vs rerun | raw,population_text,semantic similarity,0,,,30,,,,,,0.709,0.743,-0.014,0.354,1.0,3.0
+original vs rerun | raw,medical_conditions,semantic similarity,0,,,30,,,,,,0.679,0.858,-0.016,0.337,1.0,2.0
+original vs rerun | raw,outcome_summary,semantic similarity,0,,,30,,,,,,0.757,0.916,-0.059,0.306,1.0,2.0
+original vs rerun | filtered,studies_tool,exact (yes/no),30,26.0,86.7,0,0.733,"(0.467, 0.933)",0.735,"(0.476, 0.937)",,,,,,,
+original vs rerun | filtered,tool_name,both N/A,30,23.0,76.7,0,,,,,0.866,0.871,1.0,0.062,0.4,1.0,0.0
+original vs rerun | filtered,tool_type,category,30,28.0,93.3,0,0.888,"(0.717, 1.0)",0.905,"(0.757, 1.0)",,0.953,1.0,0.194,0.499,1.0,5.0
+original vs rerun | filtered,clinical_setting,semantic similarity,0,,,30,,,,,,0.655,0.741,-0.055,0.339,1.0,0.0
+original vs rerun | filtered,demographics_summary,semantic similarity,0,,,30,,,,,,0.735,0.885,-0.051,0.315,1.0,2.0
+original vs rerun | filtered,location,country-set Jaccard,17,12.0,70.6,13,,,,,0.733,0.862,1.0,0.084,0.39,1.0,1.0
+original vs rerun | filtered,duration_value,months (within 10% or 1 month),30,17.0,56.7,0,,,,,,,,,,,
+original vs rerun | filtered,duration_text,semantic similarity,0,,,30,,,,,,0.765,1.0,0.028,0.386,1.0,0.0
+original vs rerun | filtered,population_size,integer N (within 5%),16,14.0,87.5,14,,,,,,,,,,,
+original vs rerun | filtered,population_text,semantic similarity,0,,,30,,,,,,0.709,0.743,-0.014,0.354,1.0,3.0
+original vs rerun | filtered,medical_conditions,semantic similarity,0,,,30,,,,,,0.679,0.858,-0.016,0.337,1.0,2.0
+original vs rerun | filtered,outcome_summary,semantic similarity,0,,,30,,,,,,0.757,0.916,-0.059,0.306,1.0,2.0

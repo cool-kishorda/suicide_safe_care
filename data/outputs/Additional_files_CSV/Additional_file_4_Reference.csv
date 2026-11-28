@@ -1,0 +1,361 @@
+﻿Article,Field,Adjudicated reference
+HO01,studies_tool,yes
+HO01,tool_name,Zero-shot learning deep neural network (ZSL DNN) NLP classifier for suicidality documentation in clinical notes; bag-of-words bigram baseline deep neural network (Baseline DNN)
+HO01,tool_type,prediction (NLP/deep learning classifier of electronic health record clinical notes; model development and evaluation study)
+HO01,clinical_setting,"US Department of Veterans Affairs (VA) integrated health care system; electronic health record clinical notes, with training notes drawn from outpatient encounters"
+HO01,demographics_summary,"Participants were US Veterans whose VA clinical notes were analyzed. Age, gender, and race/ethnicity distributions are not reported for the study sample. Patients in the comparison training corpus (noDx) were matched to the suicide-related corpus (stringAndDx) on age, race, and ethnicity. The authors state that Veterans Health Administration data largely cover older men, with growing numbers of women and younger patients."
+HO01,location,"United States (national VA data; research teams in Washington, DC and West Haven, Connecticut)"
+HO01,duration_value,~5 years
+HO01,duration_text,Training notes from outpatient encounters recorded 2016-2019; test notes recorded in 2020
+HO01,population_size,17808
+HO01,population_text,"N=17808 unique VA patients in the two training corpora (9170 stringAndDx and 8638 noDx); patient counts for the two 5,000-note test sets are not reported."
+HO01,medical_conditions,"Suicidality (suicidal ideation and suicide attempt); intentional self-harm; suicide risk factors (depression and other mental health disorders, substance use disorder, family history of suicide or mental illness, family violence, firearm access, incarceration)"
+HO01,outcome_summary,"Against review by two clinical psychologists, the ZSL DNN achieved AUC 0.946 versus 0.47 for the bag-of-words baseline. At a 0.5 probability threshold, the ZSL DNN had combined sensitivity 91%, specificity 92% and PPV 90%, versus 91%, 9% and 46% for the baseline. Applying a 0.90 threshold to notes without a suicide ICD-10-CM code identified 16 notes, of which 15 (93.8%) documented suicidality and/or suicide risk factors. Authors conclude the method identifies suicidality without manual annotation and could complement VA surveillance; limitations include a mostly older male VA population, reliance on clinicians' use of ICD-10-CM codes for training labels, and training on a 20,000-note subsample per corpus due to computing limits."
+HO02,studies_tool,yes
+HO02,tool_name,"Beck Scale for Suicide Ideation, German version (BSS; Beck-Suizidgedanken-Skala), including its 5-item screen (BSS-Screen)"
+HO02,tool_type,screening (21-item self-report questionnaire with a 5-item screening section; psychometric validation in a population survey)
+HO02,clinical_setting,"Non-clinical community setting: nationally representative household survey, with participants completing self-report questionnaires during in-home interview visits"
+HO02,demographics_summary,"Representative German general-population adults aged 18-95 years (mean 50.51, SD 17.0). 1,320 (53.9%) were female and 1,130 male. 88 (3.6%) had a nationality other than German; race/ethnicity was not reported. The risk group identified by the BSS-Screen (n=112, 4.6%) had a mean age of 49.7 years and was 53% male."
+HO02,location,Germany (nationwide random sample across 258 regional areas)
+HO02,duration_value,N/A
+HO02,duration_text,Population survey data collected in 2014; cross-sectional
+HO02,population_size,2450
+HO02,population_text,"N=2,450 adults aged 18 or older from a representative German population sample who completed the BSS-Screen (112 completed the full BSS)."
+HO02,medical_conditions,Suicidal ideation (active or passive); previous suicide attempts; depressive symptoms (possible depression on the PHQ-2); hopelessness
+HO02,outcome_summary,"The German BSS showed high internal consistency (alpha .97 for the BSS-Screen in the population; alpha .94 for the full BSS in the risk group). CFA supported a one-factor BSS-Screen (CFI .998, TLI .995, RMSEA .045), with strict measurement invariance across gender, age and depression status. BSS-Screen scores correlated in expected directions with PHQ-2 (.33), BHS (.36), life satisfaction (-.27) and past suicide attempts (.35), and 4.6% of the population screened positive for suicidal ideation. Authors conclude it is a reliable, valid screening instrument for general and specialized care; limitations include a 54.8% response rate, no clinical interview to test diagnostic accuracy, self-report only, no CFA of the full BSS, limited divergent validity, and a cross-sectional design with no predictive validity or retest reliability."
+HO03,studies_tool,yes
+HO03,tool_name,Nomogram suicide risk prediction model for prostate cancer patients (SEER-based; LASSO feature selection with Cox proportional hazards regression)
+HO03,tool_type,prediction (registry-based nomogram/Cox model giving individual suicide risk; retrospective cohort development and internal validation)
+HO03,clinical_setting,"No direct point-of-care use; population-based cancer registry data from the Surveillance, Epidemiology, and End Results (SEER) database (17 registries)"
+HO03,demographics_summary,"All participants were men diagnosed with prostate cancer; 57.6% were older than 64 years and 42.4% were 64 or younger, and no mean age or age range is reported. The sample was 79.3% White, 12.8% Black, and 7.9% other races. Most were married (about 76%) and lived in metropolitan counties (about 86%)."
+HO03,location,United States (SEER registries covering about 34.6% of the US population)
+HO03,duration_value,~18 years
+HO03,duration_text,"Prostate cancer diagnoses January 1, 2004 - December 31, 2021; follow-up up to ~16 years; 1-, 3- and 5-year predictions"
+HO03,population_size,176730
+HO03,population_text,"N=176,730 men with prostate cancer in the SEER database (123,711 training; 53,019 validation)."
+HO03,medical_conditions,"Prostate cancer (localized, regional, distant stage); death by suicide/self-inflicted injury; first malignant neoplasm vs prior malignancy"
+HO03,outcome_summary,"Seven independent predictors (race, marital status, surgery, stage, annual household income, first malignant neoplasm and time to treatment initiation) were built into a nomogram, with C-index 0.746 in training and 0.703 in bootstrapped validation. Time-dependent AUCs were 0.831, 0.780 and 0.777 at 1, 3 and 5 years in training and 0.704, 0.700 and 0.729 in validation; calibration was good, and a cut-off of 306.5 points separated high- and low-risk groups (about 0.7% vs 0.2% suicide at the end of follow-up). Authors conclude the nomogram can help clinicians identify high-risk patients for timely intervention. Limitations include retrospective SEER data lacking clinical and mental health detail, possible coding and reporting errors, no causal inference, and only internal validation."
+HO04,studies_tool,no
+HO04,tool_name,N/A
+HO04,tool_type,N/A
+HO04,clinical_setting,"Face-to-face co-design workshops at three universities in Brisbane; recruitment via social media, professional networks, Kids Helpline and a Special Assistance School"
+HO04,demographics_summary,"Participants were 68 young people aged 7-17 years (mean 12.60, SD 3.02): 26 in child workshops (mean 9.42) and 42 in adolescent workshops (mean 14.57). Overall, 72.1% identified as female, 23.5% as male, and 4.4% as another gender. Three participants (4.4%) identified as Aboriginal or Torres Strait Islander, and no other ethnicity breakdown is reported. To be eligible, young people needed current or past emotional problems or experience with digital health or mental health apps; 67.6% endorsed emotional problems."
+HO04,location,"Australia (Brisbane, Queensland)"
+HO04,duration_value,~4 months
+HO04,duration_text,Participants recruited November 2020 - February 2021; workshops of about two hours
+HO04,population_size,68
+HO04,population_text,"N=68 young people aged 7-17 (26 children, 42 adolescents) who took part in 20 co-design workshops."
+HO04,medical_conditions,"Anxiety; depression; emotional problems (current or past, self-reported); related issues such as sleep and substance use (platform targets)"
+HO04,outcome_summary,"No suicide-risk instrument was evaluated. Thematic analysis identified six design themes (interactive, relatable, customisable, intuitive, inclusive, and personalised, transparent and trustworthy content), with clear differences between children's and adolescents' preferences that support two age-specific versions of the platform. Authors give recommendations for designing youth digital mental health interventions and for running co-design research with young people. Limitations include gender imbalance in adolescent workshops, no confirmation of type or severity of emotional difficulties, missing ethnicity and socioeconomic data (likely a higher-SES, English-speaking sample), and incomplete activity data."
+HO05,studies_tool,yes
+HO05,tool_name,Suicidal Behaviours Questionnaire - Autism Spectrum Conditions (SBQ-ASC); Suicidal Behaviours Questionnaire - Revised (SBQ-R)
+HO05,tool_type,assessment (5-item self-report suicidality questionnaire adapted for autistic adults; development and psychometric validation for research use)
+HO05,clinical_setting,"Online survey of community samples recruited via the Cambridge Autism Research Database, Autistica network, Cambridge Psychology Research Database and social media; not a clinical setting"
+HO05,demographics_summary,"The validation sample included autistic (n=308), possibly autistic (n=113), and non-autistic (n=268) adults who were about 27%, 29%, and 31% male, respectively. Mean age was 39.88 years (SD 13.81) in the combined autistic/possibly autistic group and 41.57 years (SD 14.05) in the non-autistic group; no age range is reported, but participants had to be 18 or older. About 92% in each of these two groups were White or Caucasian. Co-occurring mental health or other conditions were reported by 66.75% of the combined autistic/possibly autistic group and 32.09% of non-autistic adults."
+HO05,location,United Kingdom (research team); online sample with 75.06% of the autistic/possibly autistic group and 67.91% of the non-autistic group resident in the UK
+HO05,duration_value,N/A
+HO05,duration_text,Dates not reported; test-retest interval of 2 weeks
+HO05,population_size,689
+HO05,population_text,"N=689 adults (308 autistic, 113 possibly autistic, 268 non-autistic) who completed the SBQ-ASC validation survey online."
+HO05,medical_conditions,"Autism spectrum conditions (diagnosed or suspected); suicidal thoughts and behaviours, including past suicide attempt; non-suicidal self-injury; depression; anxiety; PTSD; obsessive-compulsive disorder; personality disorder; bipolar disorder; eating disorders; ADHD and other developmental conditions"
+HO05,outcome_summary,"The SBQ-ASC had a one-factor structure, acceptable internal consistency (alpha 0.792 autistic/possibly autistic; 0.848 non-autistic), high 2-week test-retest reliability (ICC 0.928 and 0.921), and a strong correlation with the SBQ-R (rs=0.877 in the autistic/possibly autistic group). For identifying lifetime suicide attempt in autistic/possibly autistic adults, AUC was 0.888, with sensitivity 0.822 and specificity 0.81 at the 12.5 cut-off. Measurement differences mean scores should not be compared between autistic and non-autistic adults, and the authors recommend the tool for research, not for predicting future suicide attempts or guiding treatment. Stated limitations include mostly female samples largely diagnosed in adulthood, self-reported autism status, exclusion of co-occurring intellectual disability, and no assessment of current suicidal thoughts."
+HO06,studies_tool,no
+HO06,tool_name,N/A
+HO06,tool_type,N/A
+HO06,clinical_setting,"Specialized neurosurgery/psychiatry centers delivering DBS to patients with severe treatment-resistant OCD (clinical trials, observational studies, case series)"
+HO06,demographics_summary,"Adults with severe treatment-resistant OCD in the included studies. Mean age was 41.7 years in short-term studies (study averages 28-72) and 40.5 years in long-term studies (32-45). The average percentage female was 54% (short-term) and 61.5% (long-term), and mean illness duration was 24 and 20.4 years. Race/ethnicity was not reported."
+HO06,location,"Review conducted in Spain (Barcelona); included patients came from different parts of the world, and the countries of the included studies are not listed"
+HO06,duration_value,N/A
+HO06,duration_text,"Databases searched from inception to December 31, 2020; follow-up in included studies averaged 18.5 months (short-term) and 63.7 months (long-term)"
+HO06,population_size,40
+HO06,population_text,N=40 included articles on DBS for OCD (number of studies; 230 short-term and 155 long-term patients).
+HO06,medical_conditions,"Obsessive-compulsive disorder (severe, treatment-resistant); depressive symptoms/comorbid major depressive disorder; hypomania (adverse effect); suicide attempts and death by suicide (adverse events)"
+HO06,outcome_summary,"No suicide-risk instrument was evaluated. Y-BOCS scores fell by a similar amount in short-term (47.4%) and long-term (47.2%) studies, with responders (over 35% reduction) rising from 60.6% to 70.7%; long-term patterns were 49.5% sustained responders, 26.6% non-responders and 22.5% partial responders. Most adverse effects were mild and transient, though intracranial hemorrhage and infections occurred; hypomania was the most common psychiatric side effect, and the link between DBS and suicide risk remains controversial. No clear predictors of response were found; limitations include mostly open studies and case series, marked heterogeneity across studies, and concurrent therapies such as CBT."
+HO07,studies_tool,yes
+HO07,tool_name,"Columbia-Suicide Severity Rating Scale, short version (C-SSRS); International Trauma Questionnaire, Latin American Spanish adaptation (ITQ; assesses PTSD and complex PTSD and is the main instrument validated)"
+HO07,tool_type,assessment (7-item yes/no self-report suicidal risk scale used as a concurrent-validity criterion in a cross-sectional validation of a PTSD/CPTSD questionnaire)
+HO07,clinical_setting,Non-clinical university setting: online questionnaire offered to undergraduate students of the University of Talca through its virtual academic platform
+HO07,demographics_summary,"The final sample was 275 Chilean undergraduate students with a mean age of 21.26 years (SD 2.42); no age range is reported. Of these, 74.2% were female (204 female, 71 male), and race/ethnicity is not reported. All reported at least one potentially traumatic experience; 16% were in psychological or psychiatric treatment, and 32% reported a mental health problem or diagnosis in childhood or adolescence."
+HO07,location,Chile (Maule region; University of Talca)
+HO07,duration_value,~3 months
+HO07,duration_text,Online data collection October - December 2020
+HO07,population_size,275
+HO07,population_text,N=275 Chilean undergraduate students who reported at least one potentially traumatic event.
+HO07,medical_conditions,Post-traumatic stress disorder (PTSD); complex PTSD; suicide risk; depression; anxiety; exposure to traumatic events and adverse childhood experiences
+HO07,outcome_summary,"For the ITQ, the second-order two-factor model (PTSD and disturbances in self-organization, DSO) fit best, with the correlated six-factor model also acceptable. ITQ dimensions and clusters correlated positively with C-SSRS suicidal risk (r .252-.506), depression and anxiety; DSO correlated more strongly with depression and suicide risk than PTSD did (p<.001, p=.022), and the negative self-concept cluster had the highest correlation with suicidal risk (r=.506). People with probable CPTSD had higher suicide risk, depression and anxiety than those with probable PTSD or no diagnosis. Limitations include a young, mostly female student sample, no clinical interviews for PTSD/CPTSD, and a single item for sexual assault that did not separate developmental periods."
+HO08,studies_tool,yes
+HO08,tool_name,"Columbia-Suicide Severity Rating Scale (C-SSRS); Vanderbilt Suicide Attempt and Ideation Likelihood (VSAIL) real-time machine learning model; ensemble models combining C-SSRS and VSAIL (unweighted average, maximum, weighted average, lasso regression)"
+HO08,tool_type,prediction (clinician-administered C-SSRS screening compared and combined with an EHR-based real-time machine learning model; retrospective cohort)
+HO08,clinical_setting,"Vanderbilt University Medical Center (major academic medical center): inpatient (general medical and psychiatric), ambulatory surgical and emergency department encounters with universal C-SSRS screening"
+HO08,demographics_summary,"Adult patients aged 18 or older with a mean age of 51.2 years (SD 20.6). 45,273 (54%) were women and 38,107 (46%) men. 13,644 (16%) were Black and 63,869 (77%) White; other groups included Asian, American Indian or Alaska Native and Native Hawaiian/Pacific Islander. Encounters spanned ED (n=35,312 visits), inpatient and ambulatory surgery settings."
+HO08,location,"United States (Nashville, Tennessee - Vanderbilt University Medical Center)"
+HO08,duration_value,~16 months
+HO08,duration_text,"Encounters June 2019 - September 2020; suicide attempt and ideation outcomes at 7, 30, 60, 90 and 180 days after the discharge date of each visit"
+HO08,population_size,83394
+HO08,population_text,"N=83,394 adult patients with 120,398 index visits where the C-SSRS was administered and a VSAIL prediction generated."
+HO08,medical_conditions,"Suicide attempt; suicidal ideation; self-injurious thoughts and behaviors (ICD-coded); psychiatric and general medical/surgical conditions across inpatient, ED and ambulatory surgery encounters"
+HO08,outcome_summary,"Within 30 days, ensemble models combining C-SSRS and VSAIL had higher AUROC (SA 0.874-0.887; SI 0.869-0.879) than VSAIL (SA 0.729; SI 0.773) or C-SSRS alone (SA 0.823; SI 0.777). In the top risk decile, ensembles had sensitivity of 77.6-79.5% for SA and 67.4-70.1% for SI with PPV of 1.3-1.4% and 8.3-8.7%, outperforming C-SSRS (sensitivity 76.6%/68.8%, PPV 0.5%/3.5%) and VSAIL (28.8%/35.1%, PPV 0.4%/3.9%); C-SSRS performance declined over longer periods while VSAIL held steady. Authors conclude combining in-person screening with EHR machine learning gives optimal prediction without retraining the model. Limitations include a single center, exclusion of unscreened visits, repeated visits per patient, ICD-coded outcomes missing events outside VUMC, no suicide death outcome, and confounding because positive C-SSRS screens triggered preventive care."
+HO09,studies_tool,yes
+HO09,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS); Acquired Capability for Suicide Scale - Fearlessness About Death (ACSS-FAD)
+HO09,tool_type,assessment (clinician-administered suicidal ideation/behavior scale used as a measure in a cross-sectional network analysis)
+HO09,clinical_setting,"Emergency departments: patients admitted after a suicide attempt, recruited in the SURVIVE cohort involving 10 hospitals across Spain and interviewed by specialized mental health personnel"
+HO09,demographics_summary,"The sample comprised 1043 adults older than 18 with a suicide attempt in the previous 10 days (mean age 40.29 years, SD 15.73; no age range reported). Women made up 71.9% (750) and men 28.1% (293). Race/ethnicity is not reported; 75% were Spanish nationals. There were 390 people with a single attempt and 653 with repeat attempts."
+HO09,location,"Spain (10 hospitals across the country, including Madrid, Barcelona, Oviedo, Seville and Vitoria)"
+HO09,duration_value,~28 months
+HO09,duration_text,Data collection December 2020 - March 2023 (baseline data from the SURVIVE cohort)
+HO09,population_size,1043
+HO09,population_text,"N=1,043 adults admitted to Spanish hospital EDs after a recent suicide attempt (390 single attempt, 653 reattempt)."
+HO09,medical_conditions,"Recent suicide attempt; prior suicide attempts; suicidal ideation; non-suicidal self-harm; DSM-5 psychiatric disorders and comorbidity; depressive, anxiety, obsessive-compulsive, psychotic, and other psychiatric symptoms; alcohol and drug abuse; impulsivity; childhood trauma"
+HO09,outcome_summary,"People with previous attempts scored significantly higher on almost all clinical scales, including C-SSRS ideation severity (Cramer's v .13-.23). In the full-sample network, number of diagnoses, anxious symptoms and emotional abuse were the most central nodes, with non-suicidal self-harm also important; the networks of the single-attempt and reattempt groups did not differ in structure (p=.88) or global strength (p=.34), though some nodes and edges differed (e.g., intensity of ideation was more central in the single-attempt group). The C-SSRS ideation scale had low internal consistency in this sample (alpha .53). Authors conclude all risk factors deserve attention regardless of attempt history; limitations include a cross-sectional design, between-center differences, self-reported measures, collapsed symptom scores and culture-specific networks."
+HO10,studies_tool,no
+HO10,tool_name,N/A
+HO10,tool_type,N/A
+HO10,clinical_setting,N/A
+HO10,demographics_summary,"N/A - review protocol with no participant sample. The planned review will include studies of men with a pregnant wife or partner and new fathers less than 1 year postpartum. Men with a current mental disorder, such as diagnosed depression, will be excluded."
+HO10,location,Review authors in Japan (University of Tsukuba; Chiba University); planned review will include English- and Japanese-language studies from any country
+HO10,duration_value,N/A
+HO10,duration_text,"Planned search of literature published from 2012 (last 10 years); protocol received May 26, 2022 and accepted February 18, 2023"
+HO10,population_size,N/A
+HO10,population_text,N/A
+HO10,medical_conditions,Paternal perinatal depression (prevention); suicide mentioned as a serious consequence in the background only
+HO10,outcome_summary,N/A
+HO11,studies_tool,no
+HO11,tool_name,N/A
+HO11,tool_type,N/A
+HO11,clinical_setting,N/A
+HO11,demographics_summary,N/A
+HO11,location,"Literature from multiple countries, with leading institutions mostly in the United States (University of California, Florida State, Harvard, Texas, Ohio); authors based in China (Qingdao and Nantong)"
+HO11,duration_value,N/A
+HO11,duration_text,"Web of Science publications from January 1, 2004 to January 1, 2024 (abstract states January 1, 2023)"
+HO11,population_size,1748
+HO11,population_text,"N=1,748 English-language publications on high school students' mental health (number of documents, not participants)."
+HO11,medical_conditions,Mental health of high school students: depression and stress; suicidal ideation and suicide behavior; anxiety; bullying; substance use (including e-cigarettes); sleep disorders; internet addiction; COVID-19-related mental health
+HO11,outcome_summary,"No suicide-risk instrument was evaluated. Publications on high school students' mental health rose over 2004-2024, especially during 2020-2022, with the University of California the most productive institution and Philip Baiden the most prolific author (14 papers, focused on adolescent suicidal behavior). Six research hotspots were identified (COVID-19, depression and stress, suicidal ideation, bullying, sexual behavior, physical education), with emerging trends in e-cigarette use, sleep disorders and internet addiction. Limitations: a single database (Web of Science) that missed some recent publications, and low citation counts for new papers limiting co-citation analysis."
+HO12,studies_tool,no
+HO12,tool_name,N/A
+HO12,tool_type,N/A
+HO12,clinical_setting,"N/A - systematic review; included studies sampled clinical populations (inpatients, outpatients, and deaths by suicide), community non-clinical populations, or both"
+HO12,demographics_summary,"The review included 77 studies (75 samples) of participants aged 16 and over, with a reported age range of 16-81 years and no pooled mean. By sex, 34 studies had female-biased samples, 24 male-biased, and 19 were categorized as both. Most studies used clinical samples (54), with 8 non-clinical and 15 mixed. Race/ethnicity is not reported."
+HO12,location,"Included studies: North America (47), Asia (13), Europe (12), Africa (2), Australasia (2), and multicenter (1); review conducted in the United Kingdom (Scotland)"
+HO12,duration_value,N/A
+HO12,duration_text,"Web of Science searched from inception to December 31, 2021; included publications dated 1990-2021"
+HO12,population_size,77
+HO12,population_text,N=77 included studies (from 75 samples) of adults with psychometric measures of impulsivity/aggression and suicidality
+HO12,medical_conditions,"Suicidality (suicidal ideation, suicide attempts, suicide risk, lethality, and suicide death); impulsivity; aggression; impulsive aggression; psychiatric disorders implied by the mostly clinical samples"
+HO12,outcome_summary,"No suicide-risk instrument was evaluated; impulsivity (r=0.19), aggression (r=0.23), and impulsive aggression (r=0.16) had weak positive associations with suicidality, with significant heterogeneity. Associations of impulsivity and aggression were strongest for suicide-risk scores (r=0.35 and r=0.46), but the authors urge caution because those scales include aggression items. The authors concluded that the evidence does not support conflating impulsivity or aggression with suicidality. Stated limitations include few studies measuring these traits close to the time of suicidality, inconsistent covariates, conversion of effect sizes to r without linearity checks, possible missed moderators, and uncertain measurement of impulsive aggression."
+HO13,studies_tool,yes
+HO13,tool_name,"Graph Convolutional Network (GCN) suicidal ideation detection model based on the Tree-Drawing Test (TDT); Beck Scale for Suicide Ideation, refined to nine items (used as the reference label)"
+HO13,tool_type,"screening (machine learning/graph learning classifier applied to a projective drawing test, labeled by a self-report scale; model development study)"
+HO13,clinical_setting,School setting: primary and secondary schools (data collected as part of a national education monitoring task); not a clinical setting
+HO13,demographics_summary,"Primary and secondary school students (age range and mean age not reported). 392 (48.6%) were male and 414 (51.4%) female. Race/ethnicity not reported (Chinese sample). The mean 9-item BSSI score was 17.19 (SD 7.01), and 94 students were classified as having high suicidal ideation and 712 low."
+HO13,location,China (Shaanxi Province)
+HO13,duration_value,N/A
+HO13,duration_text,"Dates not reported; cross-sectional, single time point"
+HO13,population_size,806
+HO13,population_text,N=806 primary and secondary school students who completed the Beck Scale for Suicide Ideation and the Tree-Drawing Test.
+HO13,medical_conditions,Suicidal ideation (high vs low)
+HO13,outcome_summary,"The GCN model using automatically extracted tree features had precision0 90.59%, recall1 57.89%, macro-F1 45.50%, G-mean 56.03% and FPR 45.77%, outperforming traditional machine learning and CNN baselines on recall of high-ideation students. With manually annotated tree features, the GCN performed best overall (macro-F1 60.56%, G-mean 65.00%, recall1 52.63%, FPR 19.72%); ablation showed 'leaves and fruits' features were most informative, and the model stayed stable when images were incompletely represented. The refined 9-item BSSI had Cronbach's alpha 0.89. Limitations include a small sample from one province with limited age and cultural diversity, a cross-sectional design, no feature-importance analysis, and imperfect automatic feature recognition."
+HO14,studies_tool,yes
+HO14,tool_name,"Columbia-Suicide Severity Rating Scale (C-SSRS), first five items, Spanish self-report"
+HO14,tool_type,screening (self-report yes/no suicidal ideation and behavior items used as a binary suicide-risk outcome in a cross-sectional survey)
+HO14,clinical_setting,"University online survey at a medium-sized private university (Universidad de los Andes, Santiago); not a clinical setting"
+HO14,demographics_summary,"Participants were 5037 undergraduate students aged 18 or older, of whom 70.4% were female; no overall mean age or range is reported, and mean age rose from 19.6 years in first year to 24.0 years in fifth year or higher. Most were Chilean (96.5%), and 1.9% identified with an Indigenous ethnicity. Most were heterosexual (88.8%), and first-year students were the largest group (25.2%)."
+HO14,location,Chile (Santiago)
+HO14,duration_value,~1 month
+HO14,duration_text,"Online data entry August 5 - September 4, 2020 (recruitment campaign reported from June 11 to September 4, 2020)"
+HO14,population_size,5037
+HO14,population_text,"N=5,037 undergraduate students at a private university in Santiago who completed the online survey."
+HO14,medical_conditions,"Suicide risk; depression; anxiety; stress; insomnia; substance use and substance use disorder risk; self-reported histories of depression, anxiety, bipolar, panic, and eating disorders and ADHD; chronic illness"
+HO14,outcome_summary,"The first five C-SSRS items, covering the past month, identified suicide risk in 20.4% of students (20.9% of females, 19.2% of males), with internal consistency of alpha 0.74 in this sample. In the final model, higher odds of suicide risk were associated with severe family dysfunction (OR 3.64), non-heterosexual orientation (e.g., homosexual OR 3.14), prior depression (OR 1.85), and family history of suicide (OR 1.37). Higher university belonging was associated with lower odds (OR 0.67); the C-SSRS's diagnostic accuracy was not tested. Stated limitations include the cross-sectional self-report design, convenience sampling at one mostly high-income university, many female respondents, instruments not all validated in Chilean undergraduates, and no diagnostic conclusions."
+HO15,studies_tool,yes
+HO15,tool_name,Columbia-Suicide Severity Rating Scale - suicidal ideation items (C-SSRS-SI); Quick Inventory of Depressive Symptomatology (QIDS) and Inventory of Depressive Symptomatology - Clinician Rated (IDS-C30) suicide items
+HO15,tool_type,assessment (clinician-rated suicidal ideation scale at inclusion; study evaluates acceptability and usage of a smartphone EMA/EMI suicide prevention app)
+HO15,clinical_setting,"Psychiatric consultation and psychiatric emergency services at four university hospital centers in France (Brest, Montpellier, Lille, Creteil), with smartphone use between visits"
+HO15,demographics_summary,"Participants were adults (18 or older) with suicidal ideation or a suicide attempt in the last week. Among the 75 patients who completed at least one app assessment, mean age was 29.27 years (SD 11.02, range 18-57) and 76% were women. The 24 patients who completed none had a mean age of 32.39 years (SD 13.12, range 18-59) and 73.9% were reported as women. Race/ethnicity is not reported."
+HO15,location,"France (Brest, Montpellier, Lille and Creteil)"
+HO15,duration_value,~20 months
+HO15,duration_text,"Inclusion May 2018 - January 2020; 6-month follow-up per patient (visits at months 1, 3 and 6); app use analysed for month 1"
+HO15,population_size,99
+HO15,population_text,"N=99 patients at high risk of suicide (100 agreed to participate; one was wrongly included), of whom 75 completed at least one in-app assessment."
+HO15,medical_conditions,Suicidal ideation and suicide attempts; depression and major depressive disorder; bipolar disorder (types 1 and 2); generalized anxiety disorder; panic disorder; PTSD; alcohol and substance use disorders
+HO15,outcome_summary,"Patients with suicidal ideation at inclusion on the C-SSRS had higher completion of the app's daily assessments (OR 2.07), but this was not significant in the multivariate model (OR 0.76, p=0.23). The study did not evaluate the accuracy of the suicide-risk instruments; it assessed use, acceptability, and satisfaction with the emma app, which patients rated moderately to favorably (e.g., MARS overall star rating 3.3 of 5; recommendation score 6.92 of 10). The authors concluded that emma can reach and involve high-risk patients and could become a complementary prevention tool. Stated limitations include the non-randomized sample, small numbers for some outcomes, possible positive bias among those attending follow-up, and especially dropout."
+HO16,studies_tool,yes
+HO16,tool_name,"Columbia-Suicide Severity Rating Scale (C-SSRS), suicidal ideation severity subscore, used as a safety measure in a psilocybin treatment trial"
+HO16,tool_type,assessment (clinician-administered suicidal ideation/behavior safety monitoring scale within an open-label treatment trial)
+HO16,clinical_setting,"Psychiatric research trial at Sheppard Pratt Hospital (Sheppard Pratt Health System), Baltimore, with in-person and some remote follow-up visits"
+HO16,demographics_summary,"Adults aged 18-65 with bipolar II disorder in a treatment-resistant depressive episode; mean age 37.8 years (SD 11.6). 9 (60%) were female and 6 (40%) male. 12 (80%) were White and 3 (20%) non-White (groups combined to protect identity). Mean illness duration was 9.4 years, 33.3% had a lifetime suicide attempt and 46.7% a prior psychiatric hospitalization."
+HO16,location,"United States (Baltimore, Maryland)"
+HO16,duration_value,~21 months
+HO16,duration_text,"Trial April 14, 2021 - January 5, 2023; 12-week follow-up after a single 25 mg psilocybin dose"
+HO16,population_size,15
+HO16,population_text,N=15 adults with treatment-resistant bipolar II depression who received a single dose of psilocybin with psychotherapy.
+HO16,medical_conditions,Bipolar II disorder with current major depressive episode; treatment-resistant depression; suicidal ideation and prior suicide attempts (33.3% lifetime); mania/hypomania symptoms (monitored)
+HO16,outcome_summary,"No patient attempted or died by suicide during the study, and C-SSRS suicidal ideation severity did not change significantly over time (F3,42=2.29, P=.09); YMRS scores also did not worsen. MADRS scores fell by a mean of 24.00 points at week 3 (Cohen d 4.08), with 12 responders and 11 remitters at week 3 and 12 meeting both criteria at week 12, plus improvements on QIDS-SR and quality of life. Authors conclude psilocybin with psychotherapy appears safe and effective in bipolar II depression and warrants further study. Limitations include the uncontrolled open-label design, small, selected and motivated sample, only 12 weeks of follow-up, and a single-dose protocol."
+HO17,studies_tool,no
+HO17,tool_name,N/A
+HO17,tool_type,N/A
+HO17,clinical_setting,N/A - systematic review and meta-analysis; included studies sampled older adults from the general population or from retirement communities and care centers
+HO17,demographics_summary,"The 21 included studies had 11,381 older adult respondents, with a reported cohort age range of 60-96 years and average ages of 69 to 80.4 years. The review targeted adults aged 60 and above without significant pathological conditions and excluded populations with suicidal ideation or chronic or palliative illness. No pooled gender or race/ethnicity data are reported. Studies sampled either the general population or older adults in retirement communities or care centers."
+HO17,location,"Included studies: United States (6), China (5), Italy (2), Brazil (2); South Korea, Scotland (UK), Greece, Turkey, the Philippines and Spain (1 each)"
+HO17,duration_value,N/A
+HO17,duration_text,"Searches of Web of Science, PsycNet and PubMed up to December 2021; included studies published 2006 and 2015-2021"
+HO17,population_size,21
+HO17,population_text,"N=21 included studies of psychological resilience and successful aging in adults aged 60 or older (11,381 respondents in total)"
+HO17,medical_conditions,N/A
+HO17,outcome_summary,"No suicide-risk instrument was evaluated; the meta-analysis found a moderate positive correlation between resilience and successful aging (random-effects ES=0.471, 95% CI 0.398-0.537). Heterogeneity was very high (I2=95.54%), and neither geographic region nor population type was a significant moderator. The authors concluded that resilience supports successful aging but that results should be interpreted cautiously. Stated limitations include few studies due to the age criterion, similar publication dates, exclusion of 20 studies from the narrative synthesis, no preregistration, no in-depth risk of bias assessment, and high heterogeneity."
+HO18,studies_tool,yes
+HO18,tool_name,Nomogram suicide risk prediction model for leukemia patients (Cox proportional hazards regression)
+HO18,tool_type,prediction (registry-based nomogram giving individual suicide risk; retrospective cohort development and internal validation)
+HO18,clinical_setting,"Population-based cancer registry data (SEER database, covering about 26.5% of the US population) for patients diagnosed with leukemia; no specific care setting"
+HO18,demographics_summary,"The cohort comprised 194584 patients with leukemia of all ages, with the largest group aged 61-80 years (43.8%) and 10.4% aged 18 or younger; no mean age is reported. Males made up 58.2% and females 41.8%. Patients were 71.4% White, 14.1% Hispanic, 8.1% Black, and 6.4% other. Most were married (53.9%) and 52.3% had lymphocytic leukemia."
+HO18,location,United States (SEER 17 registries)
+HO18,duration_value,~21 years
+HO18,duration_text,Leukemia patients diagnosed 2000-2020 (SEER 17 registries)
+HO18,population_size,194584
+HO18,population_text,"N=194,584 leukemia patients in the SEER database diagnosed 2000-2020 (136,208 training; 58,376 validation)."
+HO18,medical_conditions,"Leukemia (lymphocytic leukemia, acute myeloid leukemia, myeloproliferative neoplasms, MDS/MPN, and not otherwise specified); suicide death"
+HO18,outcome_summary,"Six predictors (age, gender, race, residence, marital status and histologic type) formed the nomogram, with C-index 0.798 (95% CI 0.759-0.837) in training and 0.776 (0.715-0.837) in validation. Time-dependent AUCs were 0.811, 0.87 and 0.831 at 1, 3 and 5 years in training and 0.784, 0.722 and 0.764 in validation; calibration was good, and a median score of 245 points split patients into high- and low-risk groups with significantly different suicide survival. Males had about 7 times the suicide risk of females, and White race was a risk factor. Limitations include no SEER data on stem cell transplantation, drug use, psychiatric history or population mobility, and only internal validation."
+HO19,studies_tool,no
+HO19,tool_name,N/A
+HO19,tool_type,N/A
+HO19,clinical_setting,"N/A - systematic review; included studies used university and high school students, pregnant or postpartum mothers, and people from mental health clinics, the community, a diabetes clinic, juvenile detention, and a runaway shelter"
+HO19,demographics_summary,"The review covered studies of adolescents and young adults with a mean or median age of 13-25 years, although four studies included participants younger than 13 and four included some older than 25. There was no exclusion by gender or ethnicity, and no pooled gender or race/ethnicity data are reported. Nine studies used university or high school students and five used pregnant or postpartum women. Sixteen studies included participants meeting criteria for a depressive, bipolar, or suicidal disorder."
+HO19,location,"Included studies: high-income countries (United Kingdom, United States, Australia, Netherlands, South Korea; 17 studies), upper-middle-income countries (Brazil, South Africa, Turkey; 4), and low- and middle-income countries (Zimbabwe, Nigeria, India; 4)"
+HO19,duration_value,N/A
+HO19,duration_text,"Studies published 2000-2022; search run June 4, 2020 and updated June 11, 2022"
+HO19,population_size,25
+HO19,population_text,N=25 included studies (23 randomized controlled trials and 2 quasi-experimental designs) of problem-solving interventions for adolescents and young adults aged 13-25
+HO19,medical_conditions,Depression (including major depressive disorder and perinatal depression); suicidal ideation and suicidality; bipolar disorder and mood episodes; common adolescent mental health problems; anxiety; diabetes (type 1) with diabetes distress; HIV in pregnancy
+HO19,outcome_summary,"No suicide-risk instrument was evaluated. Eleven studies found reductions in depressive symptoms and two found reductions in suicidality; pure problem-solving interventions for clinical depression had the strongest evidence, while prevention and multi-component programs showed mixed results. There was little evidence that interventions improved problem-solving skills or that these skills mediated or moderated effects. Limitations include excluding multi-component treatments such as CBT where problem-solving effects could not be separated, reliance on authors' descriptions, English-only studies, high heterogeneity and a small number of included studies."
+HO20,studies_tool,yes
+HO20,tool_name,"Ask Suicide-Screening Questions (ASQ), item-level responses from routine pediatric ED screening"
+HO20,tool_type,screening (four-item suicide risk screening questions plus a follow-up acuity item; completed in the ED; retrospective medical record study)
+HO20,clinical_setting,"Quaternary care urban pediatric emergency department in the Mid-Atlantic region (Johns Hopkins, Baltimore); visits with a psychiatric chief complaint"
+HO20,demographics_summary,"The sample comprised 504 preadolescents aged 8-12 years (mean 10.6, SD 1) who visited the ED with a psychiatric-related chief complaint. They were predominantly male, although gender percentages are not given in the article text. Black children numbered 345 (about 68%), and comparisons were made among Black, White, and other or multiracial groups. Most lived in an urban area and arrived by private transportation."
+HO20,location,United States (urban pediatric ED in the Mid-Atlantic region)
+HO20,duration_value,1 year
+HO20,duration_text,ED visits during calendar year 2019 (before the COVID-19 pandemic)
+HO20,population_size,504
+HO20,population_text,N=504 preadolescents aged 8-12 who visited a pediatric ED with a psychiatric-related chief complaint in 2019.
+HO20,medical_conditions,"Suicidal ideation and suicide attempts; externalizing disorders and behaviors (e.g., ADHD, oppositional defiant, aggressive or disruptive behavior); internalizing disorders (e.g., depression, anxiety, panic, other mood disorders); other presentations such as substance use, ingestion, or abuse"
+HO20,outcome_summary,"Of the 398 who completed the ASQ, 42% wished they were dead, 32% felt they would be better off dead, 37% had thought of killing themselves in the past week, and 28% reported a past suicide attempt; 89% of all patients were discharged. Black preadolescents were less likely to report suicidal thoughts despite similar rates of past attempts, more likely to arrive by police (35%), and more likely to be discharged (93%). This held even among those currently suicidal (82% of Black children discharged vs 53% White and 40% multiracial). Authors call for research into these racial disparities and culturally adapted ED interventions. Limitations include a small single-ED sample, cross-sectional design, only one pre-pandemic year, and no comparison of ASQ responders with non-responders."
+HO21,studies_tool,yes
+HO21,tool_name,Mini International Neuropsychiatric Interview (MINI) Plus suicidality module (Mini+ Suicidality); Columbia-Suicide Severity Rating Scale (C-SSRS)
+HO21,tool_type,"screening and assessment (MINI+ suicidal ideation screen, then interview-based C-SSRS severity rating; cross-sectional study)"
+HO21,clinical_setting,Inpatient addiction treatment: Centre for Addiction Medicine at a tertiary care government teaching hospital in Bangalore (NIMHANS-affiliated authors)
+HO21,demographics_summary,"Participants were inpatients with a primary DSM-5 diagnosis of alcohol dependence, eligible at ages 18-45, and were recruited from the male ward. Among the 29 with suicidal ideation, mean age was 35.5 years (SD 6.6) and mean education 9 years. Of these 29, 82% were below the poverty line, 72% lived in urban areas, and 57% were married. Race/ethnicity is not reported."
+HO21,location,"India (Bangalore, Karnataka)"
+HO21,duration_value,~1-3 months
+HO21,duration_text,Data collected in early 2020 (January-March 2020; elsewhere stated as one month in February 2020); questions cover lifetime and past-month ideation
+HO21,population_size,47
+HO21,population_text,"N=47 inpatients with alcohol use disorder screened for suicidal ideation, of whom 29 had ideation and were assessed with the C-SSRS."
+HO21,medical_conditions,Alcohol use disorder (alcohol dependence); suicidal ideation; tobacco and cannabis use
+HO21,outcome_summary,"Of 47 inpatients screened, 29 (62%) had suicidal ideation, and 43% had thought of killing themselves in the past month. Among those with ideation, 90% had lifetime active ideation without intent (59% in the past month), 69% had ideation with some intent (41% past month) and 65% had ideation with a plan and intent (10% past month). One-third could control suicidal thoughts only with great difficulty, 83% said deterrents stopped them from attempting, and 82% wanted to end their life to stop pain. Authors recommend routine suicide risk assessment in AUD treatment; limitations include a small sample and selection bias from a single government tertiary hospital, so results do not generalize."
+HO22,studies_tool,yes
+HO22,tool_name,Columbia-Suicide Severity Rating Scale Screen Version (C-SSRS Screen): Ideation Severity Scale and Behaviour Scale
+HO22,tool_type,screening (brief clinician-administered suicide risk screen; prospective validation against death by suicide and clinical management)
+HO22,clinical_setting,"Psychiatric emergency department, Stockholm (Norra Stockholms Psykiatri, Region Stockholm); routine initial screening by trained clinicians"
+HO22,demographics_summary,"The cohort included 18684 consecutive patients attending for psychiatric assessment for any reason, with a mean age of 39.7 years (SD 16.9); no age range is reported. Women made up 52.1%. Race/ethnicity is not reported. Common principal disorders recorded during follow-up included anxiety (36.2%), mood (28.6%), and substance use disorders (23.1%)."
+HO22,location,Sweden (Stockholm)
+HO22,duration_value,20 months
+HO22,duration_text,"Screening May 1, 2016 - December 31, 2017; deaths followed in the national register to December 31, 2018"
+HO22,population_size,18684
+HO22,population_text,"N=18,684 consecutive patients attending a psychiatric emergency department in Stockholm, screened with the C-SSRS Screen."
+HO22,medical_conditions,"Psychiatric disorders seen in emergency care (mood, anxiety, substance use, psychotic, personality disorders, ADHD, autism spectrum disorder); suicidal ideation and behaviour; death by suicide"
+HO22,outcome_summary,"107 patients died by suicide during follow-up. Both scales predicted suicide at 1 week, 1 month and 1 year: the behaviour scale gave an OR of 6.1 for suicide within 1 week, and each one-point rise on the ideation severity scale an OR of 1.5. Ideation severity AUCs were 0.72 (1 week), 0.69 (1 month) and 0.62 (1 year); the optimal cut-off of 3 or more (thoughts with method) gave 56.5% sensitivity and 75.6% specificity at 1 week, with an adjusted OR of 4.7 (95% CI 1.5-14.8). Both scales were also associated with immediate inpatient admission and outpatient care. Authors suggest the C-SSRS Screen is feasible as an initial step before full clinical assessment; limitations include no accounting for individual time to follow-up or repeated measures, no causal inference, and uncertain generalizability beyond a specialized psychiatric ED with trained screeners."
+HO23,studies_tool,yes
+HO23,tool_name,"Mental Health Screening Tool for Suicide Risk (MHS-S), 4 items, used with the MHS-D (depression) and MHS-A (anxiety)"
+HO23,tool_type,screening (4-item self-report scale; used as a repeated measure in a three-wave online longitudinal study)
+HO23,clinical_setting,Community / general population online survey (stratified panel via an online research company); not a clinical setting
+HO23,demographics_summary,The analyzed sample comprised 586 adults with a mean age of 46.80 years (SD 12.515) and a reported age range of 20-68 years (recruitment targeted ages 18-68). There were 295 men (50.3%) and 291 women (49.7%). Race/ethnicity is not reported. Most were married (61.43%) and had undergraduate education (69.28%).
+HO23,location,South Korea (nationwide online sample)
+HO23,duration_value,~7 months
+HO23,duration_text,"Three waves during the COVID-19 pandemic: September 1-8, 2020; December 16-23, 2020; April 19-28, 2021"
+HO23,population_size,586
+HO23,population_text,N=586 South Korean adults who completed all three survey waves (817 responded at wave 1).
+HO23,medical_conditions,Suicidality (suicide risk); depressive symptoms; anxiety symptoms
+HO23,outcome_summary,"The MHS-S had good internal consistency (alpha 0.909-0.917) and classified 19.1%, 16.2%, and 18.9% of participants as having moderate-to-severe suicidality in waves 1-3. Suicidality was stable over time, and wave 1 suicidality predicted fewer daily activities at wave 2, while overall daily activities did not significantly predict later suicidality; among specific activities, only social activities had reciprocal effects with suicidality. The authors concluded that maintaining daily activities, especially social engagement, matters for mental health; no diagnostic accuracy of the MHS-S was tested. Stated limitations are self-report data, a 7-month window, and the need to replicate in a larger sample."
+HO24,studies_tool,yes
+HO24,tool_name,"Columbia-Suicide Severity Rating Scale (C-SSRS), used to track suicidal ideation during IV ketamine therapy"
+HO24,tool_type,assessment (clinician-rated suicidal ideation severity scale used as an outcome measure in a retrospective chart review)
+HO24,clinical_setting,"Inpatient psychiatry: Department of Psychiatry affiliated with a teaching institute (GMERS Medical College and Hospital, Sola, Ahmedabad)"
+HO24,demographics_summary,"The sample comprised 10 inpatients aged 22-49 years (mean 33.1, SD 9.01) with depression and suicidal ideation. Gender is not reported, and race/ethnicity is not reported, although 80% were Hindu. Most were married (70%) and from urban backgrounds (70%), and all lived in joint families. The article also reports that most had secondary education and were unemployed."
+HO24,location,"India (Ahmedabad, Gujarat)"
+HO24,duration_value,~12-13 months
+HO24,duration_text,"Records from June 2019 to June/July 2020; six infusions over about 2 weeks, with assessments 2 hours after each session and 7 days and 1 month after the last session"
+HO24,population_size,10
+HO24,population_text,N=10 inpatients with moderate depression and suicidal ideation treated with IV ketamine.
+HO24,medical_conditions,Depression (moderate depressive episode); suicidal ideation; diabetes mellitus (two patients)
+HO24,outcome_summary,"IV ketamine (0.4-0.7 mg/kg, usually six infusions) significantly reduced HAM-D scores from a mean of 22.4 at baseline to 9.4 two hours after the first dose, with improvement sustained at 1 month (Friedman chi-square 36.688). C-SSRS scores fell significantly after the first dose and stayed lower through all assessments; 9 of 10 patients reported no suicidal ideation after the first dose, sustained for 30 days. Mean reductions 2 hours after the first infusion were 58.04% for HAM-D and 88.46% for C-SSRS. There were no completed suicides, side effects were mild and brief, and one patient did not respond and needed ECT. Authors conclude IV ketamine is an effective alternative to ECT; limitations include the retrospective, non-randomized, uncontrolled open-label design, a very small single-site sample, and ketamine given alongside existing antidepressants."
+HO25,studies_tool,no
+HO25,tool_name,N/A
+HO25,tool_type,N/A
+HO25,clinical_setting,"Non-clinical research setting: participants screened and tested at the University of Padua, Italy"
+HO25,demographics_summary,"The sample comprised 100 young adults aged 18-35 years: 50 with mild-to-moderate depressive symptoms (mean age 23.0, SD 1.86) and 50 healthy controls (mean age 23.3, SD 1.52). Each group was 80% female and 20% male. Race/ethnicity is not reported. Participants were highly educated, with a mean of 16.1 and 16.6 years of education in the two groups."
+HO25,location,Italy (Padua)
+HO25,duration_value,12 months
+HO25,duration_text,Continuous enrollment November 2022 - November 2023; single session with about 30 minutes of virtual reality exposure
+HO25,population_size,100
+HO25,population_text,N=100 young adults (50 with depressive symptoms and 50 healthy controls) from 266 screened.
+HO25,medical_conditions,Mild-to-moderate depressive symptoms (no formal diagnosis required); cybersickness
+HO25,outcome_summary,"No suicide-risk instrument was evaluated; most participants found virtual reality acceptable for mental health screening (77%) and treatment (74%), but fewer for diagnosis (34%). Mean System Usability Scale score was 69, and cybersickness was higher in the depressive symptom group than in controls (mean SSQ 39.39 vs 21.77). The authors concluded the technology is acceptable mainly as a supplement to professional assessment. Stated limitations include a young, mostly female, highly educated sample, self-report grouping with mostly moderate symptoms, baseline anxiety and stress differences, no baseline cybersickness measure, study-specific items, and an exploratory observational design."
+HO26,studies_tool,no
+HO26,tool_name,N/A - Virtual Hope Box (VHB) smartphone coping app studied with ecological momentary assessment; not a suicide screening or assessment instrument
+HO26,tool_type,N/A - mobile health intervention (coping/emotion-regulation app); usage study with ecological momentary assessment
+HO26,clinical_setting,"Non-clinical university setting: undergraduates at Louisiana State University (author affiliation), with remote Zoom sessions and smartphone surveys in daily life"
+HO26,demographics_summary,"The sample comprised 50 undergraduates with suicidal ideation in the past year or past 2 weeks (mean age 19.20 years, SD 1.29). Most identified as women (70%), with 16% men, 10% gender non-conforming, and 4% not listed. Race/ethnicity was 66% White, 20% Black or African American, 6% biracial, 4% Asian or Asian American, and 4% Latino or Latinx. At baseline, 80% reported ideation in the past 2 weeks and 24% a lifetime suicide attempt."
+HO26,location,"United States (Baton Rouge, Louisiana)"
+HO26,duration_value,10 days
+HO26,duration_text,10-day ambulatory assessment period with five prompts per day; calendar dates not reported
+HO26,population_size,50
+HO26,population_text,N=50 undergraduates who endorsed suicidal ideation in the past year or past 2 weeks.
+HO26,medical_conditions,Suicidal ideation and wish to die; suicide planning and lifetime suicide attempt; stress
+HO26,outcome_summary,"No suicide-risk instrument was evaluated. Most participants (60%) used the Virtual Hope Box at least once in 10 days and rated it fairly helpful for feeling better (mean 0.66 on a 0-1 scale), with high perceived likelihood of future use (0.64 among users, 0.54 among non-users). Increases in momentary suicidal ideation severity above a person's own average predicted VHB use at the next prompt (OR 3.31), while wish to die and stress did not. Authors conclude the VHB may help undergraduates manage suicidal crises. Limitations include a small, mostly young cisgender female undergraduate sample, ~3-hour gaps between prompts that may miss fluctuations, self-reported app use and single-item SI measures."
+HO27,studies_tool,yes
+HO27,tool_name,"Narrative methodological article (not a systematic review) on clinical prediction rules for suicide risk; it discusses suicide risk prediction models in general, including machine learning models, and names no single model as its subject"
+HO27,tool_type,prediction (methodological commentary on statistical limits of risk prediction tools for low-prevalence outcomes such as suicide)
+HO27,clinical_setting,N/A
+HO27,demographics_summary,N/A
+HO27,location,"N/A - no study location; authors based at the University of Oxford, UK"
+HO27,duration_value,N/A
+HO27,duration_text,N/A
+HO27,population_size,N/A
+HO27,population_text,N/A
+HO27,medical_conditions,Suicide (death by suicide) as a low-prevalence outcome; self-harm and suicidal ideation discussed as alternative outcomes
+HO27,outcome_summary,"The authors describe a 'double whammy' for prediction in low-prevalence outcomes such as suicide (about 1%). First, very large samples are needed: detecting a relative risk of 2 for a risk factor present in half the population takes over 5,000 people, and over 14,000 if it is present in 10%. Second, even with adequate samples, acceptable PPV requires implausibly large effects: a PPV of 50% needs a relative risk of at least 50, and moving risk from 1% to 50% needs a positive likelihood ratio of 99. Machine learning is likely to give only incremental gains. They conclude suicide prediction tools should not be used alone to allocate interventions, but as an adjunct to clinical assessment and safety planning, with outcomes, costs and consequences evaluated."
+HO28,studies_tool,no
+HO28,tool_name,N/A
+HO28,tool_type,N/A
+HO28,clinical_setting,"N/A - systematic review; eligible studies concerned adolescents in the school environment, and studies in psychiatric clinics were excluded"
+HO28,demographics_summary,"The review defined adolescents as ages 10-24 years and excluded studies of university students, adolescents with mental disorders, and specific groups such as ethnic or indigenous minorities. Among studies reporting participant numbers, the total was 1,122,111, with 51.63% women and 48.36% men. No pooled mean age or race/ethnicity data are reported."
+HO28,location,"Included studies: North America (38), Asia (12), Europe (11), Africa (8), South America (4), Oceania (4), and one intercontinental study (USA and France); review conducted in Brazil"
+HO28,duration_value,N/A
+HO28,duration_text,Eight databases searched without date or language limits up to January 2022; included studies published 1991-2020
+HO28,population_size,78
+HO28,population_text,"N=78 included observational studies of adolescents (32 meta-analyzed), with 1,122,111 responses in total."
+HO28,medical_conditions,"Suicidal ideation; psychotropic recreational drug use and abuse (cannabis, cocaine, inhalants, injectable drugs, ecstasy, methamphetamine, glue, heroin, crack)"
+HO28,outcome_summary,"No suicide-risk instrument was evaluated. Suicidal ideation was more likely among adolescents with recurrent drug use (OR 1.96, 95% CI 1.47-2.61) and drug abuse (OR 3.32, 1.86-5.93); cannabis users had 1.57 times (1.34-1.84) and cocaine users 2.57 times (1.47-4.50) the odds of ideation compared with non-users. Most studies had low risk of bias (66 low, 12 moderate). Authors conclude drug use is associated with suicidal ideation regardless of current or past use, abuse or substance type. Limitations include possible social desirability bias and under-reporting of drug use, unclear screening for substance use in most studies, and a predominance of high-income-country studies."
+HO29,studies_tool,yes
+HO29,tool_name,Brief Caregiver-Report Screener for Suicidal Thoughts and Behaviors in Children Under Age 8 (caregiver-STBs screener); reference interviews: Schedule for Affective Disorders and Schizophrenia for School-Age Children - Early Childhood (K-SADS-EC) and K-SADS - Present and Lifetime (K-SADS-PL) suicide items
+HO29,tool_type,screening (4-item caregiver-report screener given by phone; preliminary validation against clinical diagnostic interviews)
+HO29,clinical_setting,"Research study recruiting from community and clinical sites (schools, primary care, mental health and developmental services); screener by phone, reference interviews in person at Washington University School of Medicine"
+HO29,demographics_summary,"The sample comprised 80 children aged 4-7 years (mean 6.06, SD 1.12) and a primary caregiver, 97.5% of whom were mothers. There were 45.0% girls, 53.8% boys, and 1.3% nonbinary. By Table 1, 51.2% were White, 38.8% Black, 8.8% biracial or multiracial, and 1.3% Asian, with one Hispanic child. Children with a history of suicidal thoughts and behaviors were deliberately oversampled."
+HO29,location,"United States (St. Louis, Missouri metropolitan area)"
+HO29,duration_value,~19 months
+HO29,duration_text,Data collected September 2022 - April 2024; screener by phone about 3 weeks before the in-person diagnostic interview
+HO29,population_size,80
+HO29,population_text,N=80 children aged 4-7 years with their primary caregivers (75 children completed the child interview).
+HO29,medical_conditions,"Suicidal thoughts and behaviors (passive and active suicidal ideation, suicide attempts); nonsuicidal self-injury; psychiatric symptoms assessed by interview (e.g., depression, mania, anxiety, PTSD, OCD, ADHD, oppositional defiant and conduct disorders)"
+HO29,outcome_summary,"Of 80 screeners, 18 were positive. Against caregiver diagnostic interviews (K-SADS-EC), the screener had 85% sensitivity and 98.3% specificity; against caregiver or child interviews combined, 68% sensitivity and 98.2% specificity; against child-only interviews, 50% sensitivity and 80% specificity. Authors conclude the screener shows favorable preliminary psychometrics and that, given its high specificity, positive screens warrant follow-up. Limitations include a small sample not powered for subgroup analyses, possible confirmation bias from repeated questioning, the same person giving the screener and interview, an item changed mid-study, exclusion of children with chronic illness or developmental diagnoses, only one reported suicide attempt, and self-selected caregivers."
+HO30,studies_tool,no
+HO30,tool_name,N/A
+HO30,tool_type,N/A
+HO30,clinical_setting,School-based survey of middle school students (three middle schools in Changchun) using an online questionnaire platform; not a clinical setting
+HO30,demographics_summary,"Participants were adolescents eligible at ages 12-19 years. Sample 1 (1651 students; mean age 14.25, SD 1.48) had 833 males and 818 females. Sample 2 (843; mean age 14.83, SD 0.95) is listed in Table 1 as 172 males and 671 females, and a retest subgroup of 200 had mean age 14.72. The earlier interview stage included 215 participants (69 male, 146 female; mean age 15.29), and race/ethnicity is not reported."
+HO30,location,"China (Changchun, Jilin Province)"
+HO30,duration_value,~7 months
+HO30,duration_text,Item development interviews May-September 2022; Sample 1 survey October 2022; Sample 2 December 2022; 3-week retest
+HO30,population_size,2494
+HO30,population_text,"N=2,494 Chinese middle school students across two survey samples (1,651 for exploratory and 843 for confirmatory analyses)."
+HO30,medical_conditions,"Digital self-harm; non-suicidal self-injury; depression, anxiety, and stress; borderline personality tendencies; sleep duration; cyberbullying and traditional bullying victimization"
+HO30,outcome_summary,"No suicide-risk instrument was evaluated. The final Digital Self-Harm Scale had 8 items in two factors (External self-image harm and Inner self emotional harm) explaining 73.47% of variance, with good model fit (CFI 0.994, TLI 0.989, RMSEA 0.062). Scores correlated positively with cyber and traditional victimization, depression, anxiety, stress, self-injury and borderline traits, and negatively with sleep duration. Cronbach's alpha was 0.938-0.965 and 3-week retest reliability 0.983-0.991. Authors conclude the scale is valid and reliable for Chinese adolescents; limitations include few items in the Inner self emotional harm dimension and limited study of how digital self-harm relates to non-suicidal self-injury."

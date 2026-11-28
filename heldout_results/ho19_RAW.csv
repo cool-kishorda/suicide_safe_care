@@ -1,0 +1,10 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO19,studies_tool,yes,0.0,0.7062913841970365,0.0
+HO19,tool_name,Inventory of Suicide Orientation (ISO-30),1.0,0.7410834013314677,0.0
+HO19,tool_type,assessment,0.0,0.7167598490651415,
+HO19,outcome_summary,"The study outcomes reveal a mixed effectiveness of various interventions for depression, particularly focusing on problem-solving therapy (PST). The second study demonstrated a significant reduction in postnatal depression among participants receiving PST, while the third study reported significant improvements in depression scores among high school and university students diagnosed with Major Depressive Disorder (MDD). However, the first study indicated limited efficacy for a text-based program mimicking Rogerian psychotherapy. Overall, the effectiveness of PST varied significantly based on the demographic and the nature of the depression being treated.",0.8571428571428571,0.7994711229671997,0.75
+HO19,clinical_setting,"mental health clinics, community settings, schools, juvenile detention centers, pregnancy and postpartum contexts",0.8333333333333334,0.7561960428599602,1.0
+HO19,demographics_summary,"Participants included adolescents aged 12-18, young adults aged 18-25, and mothers aged 16-45. Some studies also included individuals aged 9-17 and those up to 70 years old. The studies encompassed various settings, including mental health clinics, community settings, schools, and juvenile detention centers. This diversity is crucial for understanding the generalizability of the findings.",1.0,0.764108837167743,1.0
+HO19,location,"Sri Lanka, India, Brazil, Turkey, Zimbabwe, The United States",1.0,0.7261580602313132,1.0
+HO19,population_text,Sample sizes ranged from 26 to 686 participants.,1.0,0.7681438237666445,1.0
+HO19,medical_conditions,"Postnatal Depression, Major Depressive Disorder, Suicidal Ideation, General Depression Symptoms, Diabetes Distress",1.0,0.794092791092656,0.7142857142857143

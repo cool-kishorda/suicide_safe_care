@@ -1,0 +1,21 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO10,studies_tool,yes,0.0,0.7364484591891388,0.0
+HO10,tool_name,Edinburgh Postnatal Depression Scale,0.0,0.719581669950239,0.0
+HO10,outcome_summary,"The study provides a comprehensive overview of preventive interventions for paternal perinatal depression (PPD), highlighting their effectiveness and characteristics. It categorizes findings based on intervention types, delivery modes, and relevant outcomes. The structured analysis aims to inform healthcare professionals about current practices and promote mental health among new fathers. Limitations include the variability in study designs and the need for further research to solidify findings.",0.5555555555555556,0.750806478339077,0.0
+HO10,clinical_setting,"various clinical settings including hospitals, community settings, and homes",1.0,0.8563788485251809,
+HO10,demographics_summary,"Participants include men whose wives or partners are pregnant and new fathers who are less than 1 year postpartum. This group consists of both biological and non-biological fathers. They may be at no known risk or identified as at-risk for developing paternal perinatal depression (PPD). At-risk individuals may have a previous history of mental disorders, marital dissatisfaction, unplanned pregnancy, stressful life events, unemployment, or economic instability.",1.0,0.7206375051111721,0.6666666666666666
+HO10,location,Japan,1.0,0.7503765534994716,1.0
+HO10,duration_value,3650,0.0,0.7517690925331476,0.0
+HO10,duration_text,2012-present,0.0,0.7685951811118619,0.3333333333333333
+HO10,population_text,various studies with sample sizes ranging from 32 to 556 participants,1.0,0.7624360212051347,0.0
+HO10,medical_conditions,paternal perinatal depression (PPD),1.0,0.759337733155966,1.0
+HO10,studies_tool,yes,0.0,0.7190033714948025,0.0
+HO10,tool_name,Whooley Questions,0.0,0.7298313722975164,0.0
+HO10,outcome_summary,"The study provides a comprehensive overview of preventive interventions for paternal perinatal depression (PPD), highlighting their effectiveness and characteristics. It categorizes findings based on intervention types, delivery modes, and relevant outcomes. The structured analysis aims to inform healthcare professionals about current practices and promote mental health among new fathers. Limitations include the variability in study designs and the need for further research to solidify findings.",0.5555555555555556,0.7563182051294909,0.0
+HO10,clinical_setting,"various clinical settings including hospitals, community settings, and homes",1.0,0.8551986330652999,
+HO10,demographics_summary,"Participants include men whose wives or partners are pregnant and new fathers who are less than 1 year postpartum. This group consists of both biological and non-biological fathers. They may be at no known risk or identified as at-risk for developing paternal perinatal depression (PPD). At-risk individuals may have a previous history of mental disorders, marital dissatisfaction, unplanned pregnancy, stressful life events, unemployment, or economic instability.",1.0,0.7207652245067129,0.6666666666666666
+HO10,location,Japan,1.0,0.7504515806298816,1.0
+HO10,duration_value,3650,0.0,0.7483385852006208,0.0
+HO10,duration_text,2012-present,0.0,0.7685951811118619,0.3333333333333333
+HO10,population_text,various studies with sample sizes ranging from 32 to 556 participants,1.0,0.7611849717994311,0.0
+HO10,medical_conditions,paternal perinatal depression (PPD),1.0,0.7608926985471781,1.0

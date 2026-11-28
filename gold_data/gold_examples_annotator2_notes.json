@@ -1,0 +1,154 @@
+{
+  "Gold01": {
+    "demographics_summary": "Race percentages other than Black are given only by screen result in Table 1, not as overall totals.",
+    "location": "City inferred from Johns Hopkins affiliation and address; the article says 'urban pediatric ED in the United States'.",
+    "duration_value": "March 18, 2013 to December 31, 2018 (about 5.8 years).",
+    "population_size": "4,666 selective phase + 10,337 universal phase. 13,746 had at least 3 months of follow-up for relative risk analyses.",
+    "outcome_summary": "Sensitivity/specificity from Table 4 (3-month follow-up)."
+  },
+  "Gold02": {
+    "tool_name": "Compares nurse-interview vs self-report modes of the same 6-item screener.",
+    "clinical_setting": "Phase I: 2 oncology wards; Phase II: 8 medical/surgical wards. No psychiatry wards or mental health nurses.",
+    "demographics_summary": "Age range not reported.",
+    "duration_value": "Data collection over two short phases (17 days + 8 days), spanning about 6 months in 2020.",
+    "population_size": "400 patients were admitted and offered screening; 398 completed either mode (abstract and Results). Acceptance rates use the 400 offered (242 nurse-interview, 158 self-report). Post-screening group counts in Table 1 (265/133) do not match the acceptor counts in Table 3 (227/118); reported as in the article.",
+    "outcome_summary": "No sensitivity/specificity reported; study is about acceptance and detection by mode."
+  },
+  "Gold03": {
+    "tool_name": "CSRE is the tool studied; the C-SSRS screen is the upstream VHA screen and appears only in a supplemental analysis (CSREs within 2 days of a C-SSRS).",
+    "tool_type": "Authors note the CSRE is an evaluation tool, not a validated risk prediction instrument.",
+    "clinical_setting": "About 74% of CSREs were completed in outpatient mental health (Table 1).",
+    "demographics_summary": "Demographic percentages are reported per CSRE (unit of analysis), not per unique patient.",
+    "duration_value": "CSRE enrollment window; each CSRE was followed for up to 365 days for suicide.",
+    "population_size": "Unique patients. The unit of analysis was 269,374 valid CSREs (of 272,335 completed); Cox models used n=269,196.",
+    "outcome_summary": "No sensitivity/specificity or AUC reported; results are hazard ratios."
+  },
+  "Gold04": {
+    "tool_name": "ASQ and C-BSSRS were combined into one screening protocol and compared with the algorithm.",
+    "clinical_setting": "Site not named in the text; the second author affiliation is Connecticut Children's Medical Center (Emergency Medicine).",
+    "demographics_summary": "Mean age not reported.",
+    "location": "Article says only 'a northeastern US state'; Connecticut is inferred from affiliations.",
+    "duration_value": "Recruitment period Sept 1, 2019 - Aug 31, 2021. Follow-up ran through March 2, 2022 (minimum 6 months, maximum 2.5 years).",
+    "population_size": "17,332 (88.2%) were screened; 2,321 were not.",
+    "medical_conditions": "Diagnoses listed are the most prevalent historical ICD-10 codes among at-risk patients (Table 3).",
+    "outcome_summary": "Metrics from Table 2 (means over 10 data splits)."
+  },
+  "Gold05": {
+    "tool_name": "The voice classifiers are the tools developed and tested; SSI (and C-SSRS behavior items) were the reference labels, not the tools under evaluation.",
+    "tool_type": "Could also be read as prediction (within-person model predicts worsening over 2 months); the article frames it as screening.",
+    "demographics_summary": "Overall mean age and age range not reported; group means from Table 1 (n=98 with complete baseline SSI).",
+    "duration_value": "Recruitment January 2019 - July 2021; each participant followed for up to 12 months.",
+    "population_size": "348 voice recordings in total. 77 participants were used for within-person internal validation and 55 for external validation. 88 healthy controls appeared only in a preliminary analysis and were excluded from the main analyses."
+  },
+  "Gold06": {
+    "studies_tool": "The tool screens for any mental or substance use disorder, including suicide risk; it is not suicide-specific, and the reported accuracy is for 'any disorder'.",
+    "tool_name": "Validated against the Mini International Neuropsychiatric Interview (MINI) as the diagnostic gold standard.",
+    "clinical_setting": "Intended for community and household use, but validated in facility-based pairs.",
+    "demographics_summary": "Demographics from Table 1. Relationship counts in the text (e.g., Mozambique 48% relatives) differ from the Table 1 categories (parent/partner/child/relative/friend/other).",
+    "duration_value": "South African data collection February-May 2022. Mozambique data were collected December 5-12, 2018 (8 days) in an earlier parent study.",
+    "population_size": "229 pairs (109 Mozambique, 120 South Africa).",
+    "medical_conditions": "Prevalence of any MINI disorder 35.6%; suicide risk 5.5%.",
+    "outcome_summary": "No accuracy is reported separately for suicide risk."
+  },
+  "Gold07": {
+    "studies_tool": "The article compares clinical and suicidal-behavior characteristics of suicide attempters with vs without remitted SUD. It uses established scales (SSI, Beck Suicide Intent Scale, Beck Lethality Scale, Columbia Suicide History Form, BIS, etc.) only as measures; none is evaluated as a screening or prediction tool.",
+    "clinical_setting": "216 of 354 (~61%) were inpatients at the time of interview (Table 1).",
+    "demographics_summary": "Overall percentages calculated from the group counts in Table 1 (female 66+156; White 95+151; Hispanic 11+26).",
+    "duration_value": "Recruitment January 1990 - May 2017 across multiple study protocols (about 329 months).",
+    "medical_conditions": "Psychotic disorders, current SUD and unstable medical conditions were excluded."
+  },
+  "Gold08": {
+    "studies_tool": "Systematic review of ketamine as a treatment for suicidal ideation. Rating scales (SSI/BSS, C-SSRS, MADRS item 10, SIBAT, SPS, PANSI) appear only as outcome measures; the risk-of-bias tool (RoB 2) is not a suicide tool.",
+    "clinical_setting": "The review itself was done at Columbia University Irving Medical Center / New York State Psychiatric Institute.",
+    "duration_value": "Literature limited to publications from 2020-2024; searches run March 19, 2024 and April 15, 2024. Included trials followed participants from hours up to 6 weeks.",
+    "population_size": "Number of included studies: 10 independent RCTs, 4 secondary analyses of RCTs and 2 open-label R-ketamine trials."
+  },
+  "Gold09": {
+    "tool_name": "SIQ count is 11 in the abstract and SIQ section but 10 in the Screening Tools paragraph.",
+    "demographics_summary": "Roaten et al. in Table 1 shows '6% female', likely a typo.",
+    "duration_value": "Literature search on August 25, 2021, covering databases from inception; included studies published before 2010 through 2021.",
+    "population_size": "Number of included studies. Individual study samples ranged from 30 to 31,610 pediatric ED patients."
+  },
+  "Gold10": {
+    "studies_tool": "Systematic review of the COVID-19 pandemic's impact on adult suicidal behavior. Instruments (SBQ, SITBI, DSI-SS, SSI, CES-D, BDI-II, STAI, MPBS-COVID-19) are listed only as measures used by included studies; none is evaluated as a screening tool. MINORS is a quality-appraisal tool.",
+    "clinical_setting": "The review set no setting restriction ('any settings'); the setting of each included study is not described in detail.",
+    "demographics_summary": "The flowchart lists 19 exclusions for 'people aged < 60 years', which looks like an error given the adult focus.",
+    "location": "Text says 'four countries' with inconsistent percentages, but lists six countries.",
+    "duration_value": "Review conducted June-October 2022 (study selection June-August 2022); included studies published 2020-2022.",
+    "population_size": "Number of included studies (from 2,112 database records plus 34 from Google Scholar)."
+  },
+  "Gold11": {
+    "studies_tool": "Borderline. The tool validated is the Daily Heterosexist Experiences Questionnaire (DHEQ), a minority-stress measure, not a suicide screening tool. Suicidal behavior was measured with the Suicidal Behaviors Questionnaire-Revised (SBQ-R, Spanish form; cutoff 6 or more) and depression with the PHQ-9, both as outcomes. An adjudicator may prefer 'yes' if SBQ-R use as the suicide-risk measure is counted.",
+    "duration_value": "Online survey open March - May 2021.",
+    "population_size": "5 participants who failed attention checks were removed; it is unclear whether they are included in the 509.",
+    "medical_conditions": "Depression prevalence reported as 47.4% in text and 47.8% in Table 4.",
+    "outcome_summary": "No sensitivity/specificity for suicide screening reported."
+  },
+  "Gold12": {
+    "studies_tool": "Borderline. The tool developed (Safety Planning Intervention Fidelity Rater, SPIFR, LLM-based) scores the quality/fidelity of safety plans, a suicide prevention intervention. It does not screen, assess or predict a patient's suicide risk. An adjudicator could argue 'yes' if fidelity assessment tools for suicide prevention count.",
+    "clinical_setting": "Analysis conducted at the University of Pennsylvania using data transferred from Columbia University.",
+    "duration_value": "Preprint posted March 27, 2025; dates of safety plan collection and analysis not stated.",
+    "population_size": "266 safety plan forms (not individual participants), with 2,210 individual responses across 4 steps: 772 warning signs, 770 internal coping, 405 making environment safe, 263 reasons for living."
+  },
+  "Gold13": {
+    "tool_name": "Columbia-Suicide Severity Rating Scale (C-SSRS) screener, PHQ-9 and GAD-7 were used only as concurrent-validity measures.",
+    "clinical_setting": "About 13.2% were receiving mental health treatment.",
+    "location": "Recruitment was nationwide online; research team based at Chungbuk National University (Cheongju).",
+    "duration_value": "Online data collection August - October 2020.",
+    "population_size": "EFA used a random half (n=530) and the follow-up CFA the other half (n=531).",
+    "medical_conditions": "The article reports lifetime suicidal thoughts in 189 (17.8%) but past-month suicidal thoughts in 405 (38.2%), which is internally inconsistent; reported as given."
+  },
+  "Gold14": {
+    "tool_name": "ASQ and C-SSRS are mentioned only as background.",
+    "tool_type": "Also functions as risk prediction (probability of a suicide attempt in 3 months).",
+    "demographics_summary": "Abstract says 55.6% White, 22% Black, 22.3% Latinx; multiracial is 5.9% in Table 3 vs 5.6% in the text.",
+    "location": "Author sites include San Francisco, Ann Arbor, Pittsburgh, New York, Dallas and Salt Lake City.",
+    "population_size": "Study One derivation cohort with complete CASSY data (from 10,664 approached, 6,641 baseline, 2,897 randomized to follow-up, 2,104 completed follow-up). An additional 2,754 youths from the Study Two validation cohort were used for Table 2."
+  },
+  "Gold15": {
+    "studies_tool": "The review covers general paediatric mental health screening/assessment tools, including suicide-specific ones (ASQ, C-SSRS, CASSY).",
+    "tool_name": "The full list of 31 tools is in Supplementary File 1, which is not included in the PDF.",
+    "demographics_summary": "Study-level demographics are in Supplementary File 1 (not in the PDF).",
+    "duration_value": "Literature from January 2004 - December 2024; final search December 31, 2024.",
+    "population_size": "Number of included studies (covering 31 tools: 21 screening, 10 assessment).",
+    "outcome_summary": "No pooled sensitivity/specificity reported."
+  },
+  "Gold16": {
+    "tool_name": "The 10 retained tools also included PANSI, RSQ, SBI, SHQ and SRS (Tables 2-3).",
+    "location": "Authors based in New York (Hunter College, CUNY; The Children's Village, Dobbs Ferry).",
+    "duration_value": "Literature from 1990-2021; searches last accessed September 17, 2021 (stage 1) and February 21, 2022 (stage 2).",
+    "population_size": "Number of tools recommended (not studies). The process went from 527 articles to 34 tools compiled, 10 tools retained, and 5 meeting all criteria. The number of included studies is not reported."
+  },
+  "Gold17": {
+    "studies_tool": "Broad state-of-the-art review (epidemiology, screening/assessment, interventions); screening and assessment tools are a major section (Table 1).",
+    "duration_value": "Literature published January 1, 2000 - March 15, 2022.",
+    "population_size": "Number of reports included in review writing per Fig 1 (431 records identified, 221 assessed, 105 added from other sources). The flow-diagram numbers are garbled in the extracted text; read from the rendered page image."
+  },
+  "Gold18": {
+    "studies_tool": "The study tests a theory of suicide (Integrated Motivational-Volitional model: defeat, entrapment, camouflaging, intolerance of uncertainty) in autistic adults. Suicidality was measured with the Suicide Behaviors Questionnaire-Autism Spectrum Conditions (SBQ-ASC) as the outcome; that tool is not itself evaluated.",
+    "demographics_summary": "Demographic percentages are based on the 374 consenting participants (Table 1).",
+    "location": "Online recruitment could include participants outside the UK.",
+    "duration_value": "Online survey August 2020 - January 2021.",
+    "population_size": "374 consented (of 421 who accessed the survey); after removing 68 non-completers, 58 partial completers and one outlier, 247 datasets were analyzed.",
+    "medical_conditions": "58.3% scored at or above the SBQ-ASC cutoff (12 or more).",
+    "outcome_summary": "No screening accuracy metrics reported."
+  },
+  "Gold19": {
+    "tool_name": "Title abbreviates it as 'NGAR'; the text uses NGASR. BDI, SBQ and SEEQ were used only as comparison scales.",
+    "clinical_setting": "University and hospital likely the University of Burgos / University Hospital of Burgos (author affiliations); not named explicitly as the study site.",
+    "demographics_summary": "The gender split in Table 1 may be reversed (education/health faculties are usually majority female), but it is reported as printed; authors note a lack of gender equity.",
+    "location": "Only 'Spain' and 'the selected Spanish hospital' are stated; Burgos is inferred from affiliations.",
+    "duration_value": "Expert phase February - May 2022; student phase May 2022 - May 2023.",
+    "population_size": "30 mental health experts (content validity) plus 151 university students (psychometric validation); some student analyses used n=145-150.",
+    "medical_conditions": "21.7% of students had intermediate to very high suicide risk.",
+    "outcome_summary": "No sensitivity/specificity reported."
+  },
+  "Gold20": {
+    "studies_tool": "Broad-spectrum mental health screener that includes a suicide-risk component (Q11-13 from C-SSRS-type items).",
+    "tool_name": "mwTool-13 is the original mwTool-12 plus one substance-use item; validated against the Mini International Neuropsychiatric Interview (MINI).",
+    "demographics_summary": "Table 2 repeats identical counts for the income and employment rows (1061/656/168), likely a table error.",
+    "duration_value": "Primary care data February - April 2022; tertiary facility May 2022.",
+    "medical_conditions": "MINI prevalence: CMD 24.4% (24.3% in Table 3), AUD 9.5%, SMD 8.1%, SR 6.0%, SUD 1.6%.",
+    "outcome_summary": "Any-disorder sensitivity is 83.33% in text vs 83.36% in Table 4; table value used."
+  }
+}

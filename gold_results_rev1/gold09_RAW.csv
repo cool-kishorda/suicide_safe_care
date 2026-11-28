@@ -1,0 +1,37 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold09,studies_tool,yes,0.0,0.7189335976447351,0.0
+Gold09,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.7043643533828449,1.0
+Gold09,tool_type,screening,1.0,0.730204195225223,1.0
+Gold09,outcome_summary,"The study reviewed various suicide screening tools used in pediatric emergency departments, identifying key outcomes associated with these tools. The ASQ showed a positivity rate ranging from 28% to 51%, while the C-SSRS had mixed psychometric properties. The ASQ demonstrated acceptable sensitivity (60-93%) and specificity (43-92%) for predicting future suicide attempts. The review concluded that the choice of tool should be informed by the specific needs and resources of the department.",1.0,0.7875648360493636,1.0
+Gold09,clinical_setting,Pediatric Emergency Departments,1.0,0.7290765416366617,1.0
+Gold09,demographics_summary,"The demographics of participants in the studies indicate a diverse population with a notable representation of Black/African American youth and a predominance of female participants. Most studies reported a higher percentage of female participants, ranging from 39% to 73%. The age range of participants varied from 8 to 24 years, with many participants aged between 12 to 17 years. The mean age generally fell between 14 and 16 years.",1.0,0.8337097305887092,1.0
+Gold09,location,USA,1.0,0.7364840730233654,1.0
+Gold09,population_text,"A total of 43 papers were deemed eligible for the systematic review, with sample sizes ranging from as few as 30 participants to as many as 31,610 participants.",1.0,0.7342252661612888,1.0
+Gold09,medical_conditions,"psychiatric and non-psychiatric conditions, medical/surgical concerns, general medical issues",1.0,0.8293907599842955,1.0
+Gold09,studies_tool,yes,0.0,0.7246452103700748,0.0
+Gold09,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),0.5,0.6955683616590461,1.0
+Gold09,tool_type,screening,1.0,0.728805098809588,1.0
+Gold09,outcome_summary,"The study reviewed various suicide screening tools used in pediatric emergency departments, identifying key outcomes associated with these tools. The ASQ showed a positivity rate ranging from 28% to 51%, while the C-SSRS had mixed psychometric properties. The ASQ demonstrated acceptable sensitivity (60-93%) and specificity (43-92%) for predicting future suicide attempts. The review concluded that the choice of tool should be informed by the specific needs and resources of the department.",1.0,0.7875648360493636,1.0
+Gold09,clinical_setting,Pediatric Emergency Departments,1.0,0.7280271680269115,1.0
+Gold09,demographics_summary,"The demographics of participants in the studies indicate a diverse population with a notable representation of Black/African American youth and a predominance of female participants. Most studies reported a higher percentage of female participants, ranging from 39% to 73%. The age range of participants varied from 8 to 24 years, with many participants aged between 12 to 17 years. The mean age generally fell between 14 and 16 years.",1.0,0.8340874788376561,1.0
+Gold09,location,USA,1.0,0.7364790267237007,1.0
+Gold09,population_text,"A total of 43 papers were deemed eligible for the systematic review, with sample sizes ranging from as few as 30 participants to as many as 31,610 participants.",1.0,0.7338819780139261,1.0
+Gold09,medical_conditions,"psychiatric and non-psychiatric conditions, medical/surgical concerns, general medical issues",1.0,0.8294398685856654,1.0
+Gold09,studies_tool,yes,0.0,0.7147699063169979,0.0
+Gold09,tool_name,Suicidal Ideation Questionnaire (SIQ),0.5,0.7401186946213111,1.0
+Gold09,tool_type,screening,1.0,0.730470618950549,1.0
+Gold09,outcome_summary,"The study reviewed various suicide screening tools used in pediatric emergency departments, identifying key outcomes associated with these tools. The ASQ showed a positivity rate ranging from 28% to 51%, while the C-SSRS had mixed psychometric properties. The ASQ demonstrated acceptable sensitivity (60-93%) and specificity (43-92%) for predicting future suicide attempts. The review concluded that the choice of tool should be informed by the specific needs and resources of the department.",1.0,0.7849156992650035,1.0
+Gold09,clinical_setting,Pediatric Emergency Departments,1.0,0.7282234642114168,1.0
+Gold09,demographics_summary,"The demographics of participants in the studies indicate a diverse population with a notable representation of Black/African American youth and a predominance of female participants. Most studies reported a higher percentage of female participants, ranging from 39% to 73%. The age range of participants varied from 8 to 24 years, with many participants aged between 12 to 17 years. The mean age generally fell between 14 and 16 years.",1.0,0.8336989542497947,1.0
+Gold09,location,USA,1.0,0.7364811340112434,1.0
+Gold09,population_text,"A total of 43 papers were deemed eligible for the systematic review, with sample sizes ranging from as few as 30 participants to as many as 31,610 participants.",1.0,0.7338887775312742,1.0
+Gold09,medical_conditions,"psychiatric and non-psychiatric conditions, medical/surgical concerns, general medical issues",1.0,0.8311130902805006,1.0
+Gold09,studies_tool,yes,0.0,0.7189335976447351,0.0
+Gold09,tool_name,Risk of Suicide Questionnaire (RSQ),0.5,0.7375633072320148,1.0
+Gold09,tool_type,screening,1.0,0.7243416521617849,1.0
+Gold09,outcome_summary,"The study reviewed various suicide screening tools used in pediatric emergency departments, identifying key outcomes associated with these tools. The ASQ showed a positivity rate ranging from 28% to 51%, while the C-SSRS had mixed psychometric properties. The ASQ demonstrated acceptable sensitivity (60-93%) and specificity (43-92%) for predicting future suicide attempts. The review concluded that the choice of tool should be informed by the specific needs and resources of the department.",1.0,0.7870610702470072,1.0
+Gold09,clinical_setting,Pediatric Emergency Departments,1.0,0.7295351085570103,1.0
+Gold09,demographics_summary,"The demographics of participants in the studies indicate a diverse population with a notable representation of Black/African American youth and a predominance of female participants. Most studies reported a higher percentage of female participants, ranging from 39% to 73%. The age range of participants varied from 8 to 24 years, with many participants aged between 12 to 17 years. The mean age generally fell between 14 and 16 years.",1.0,0.8336989542497947,1.0
+Gold09,location,USA,1.0,0.7364551544477154,1.0
+Gold09,population_text,"A total of 43 papers were deemed eligible for the systematic review, with sample sizes ranging from as few as 30 participants to as many as 31,610 participants.",1.0,0.7338887775312742,1.0
+Gold09,medical_conditions,"psychiatric and non-psychiatric conditions, medical/surgical concerns, general medical issues",1.0,0.8254486950161617,1.0

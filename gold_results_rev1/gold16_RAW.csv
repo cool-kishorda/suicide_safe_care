@@ -1,0 +1,51 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold16,studies_tool,yes,0.0,0.7188297859148374,0.0
+Gold16,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.709473517665754,1.0
+Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.7734093669170935,1.0
+Gold16,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7387772028321787,1.0
+Gold16,location,USA,1.0,0.7325516034650045,1.0
+Gold16,duration_value,7665,0.0,0.7824360068876159,1.0
+Gold16,duration_text,1990-2021,1.0,0.7423266195957262,1.0
+Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,1.0,0.7149642535797248,1.0
+Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",1.0,0.7655506324310285,1.0
+Gold16,studies_tool,yes,0.0,0.7246315580651693,0.0
+Gold16,tool_name,The Suicidal Ideation Questionnaire Junior (SIQ-JR),1.0,0.7318084258795631,1.0
+Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.7732082379293105,1.0
+Gold16,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7517002617800155,1.0
+Gold16,location,USA,1.0,0.7364840730233654,1.0
+Gold16,duration_value,7665,0.0,0.7689717978227352,1.0
+Gold16,duration_text,1990-2021,1.0,0.7637895819751582,1.0
+Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,0.2727272727272727,0.7156217083884754,1.0
+Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",1.0,0.7706647437241556,1.0
+Gold16,studies_tool,yes,0.0,0.7148026442154674,0.0
+Gold16,tool_name,The Columbia Suicide Severity Rating Scale (C-SSRS),1.0,0.7010346909037138,1.0
+Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.7732082379293104,1.0
+Gold16,clinical_setting,pediatric emergency departments,1.0,0.7346276125118433,1.0
+Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7425315318455935,1.0
+Gold16,location,USA,1.0,0.7364551544477154,1.0
+Gold16,duration_value,7665,0.0,0.7824656273232381,1.0
+Gold16,duration_text,1990-2021,1.0,0.7485354815476971,1.0
+Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,1.0,0.7142391568158205,1.0
+Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",1.0,0.7757272025754207,1.0
+Gold16,studies_tool,yes,0.0,0.723435934936505,0.0
+Gold16,tool_name,The Self-Harm Behavior Questionnaire (SHBQ),1.0,0.7510187993497788,1.0
+Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.776131630904331,1.0
+Gold16,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7425095157559102,1.0
+Gold16,location,USA,1.0,0.734085092439642,1.0
+Gold16,duration_value,7665,0.0,0.7824360068876159,1.0
+Gold16,duration_text,1990-2021,1.0,0.7538259207375525,1.0
+Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,0.2727272727272727,0.7197934077372358,1.0
+Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",0.6666666666666666,0.7764869208400776,1.0
+Gold16,studies_tool,yes,0.0,0.7234592308823681,0.0
+Gold16,tool_name,The Suicide Probability Scale (SPS),1.0,0.7298516288284495,1.0
+Gold16,outcome_summary,"The study identified and evaluated a selection of empirically validated suicide assessment tools for adolescents and young adults. While these tools are effective in identifying suicide risk, limitations exist in busy child welfare settings due to time and training constraints. The importance of integrating these tools into practice was emphasized to connect youth with necessary mental health services. This aims to prevent future mental health issues and suicidal behavior among this population.",0.6666666666666666,0.7731807375641683,1.0
+Gold16,clinical_setting,pediatric emergency departments,1.0,0.7346909041825641,1.0
+Gold16,demographics_summary,"The assessment tools are primarily used for adolescents and young adults, specifically targeting individuals approximately 11 to 21 years old. They have been tested with various populations, including those involved in mental health, child welfare, juvenile justice, and education. Many of the participants are low-income and include racial and ethnic minorities. The tools aim to include individuals from diverse backgrounds to ensure comprehensive assessment.",0.7272727272727273,0.7375517656677989,1.0
+Gold16,location,USA,1.0,0.7364339020282822,1.0
+Gold16,duration_value,7665,0.0,0.7824162994797346,1.0
+Gold16,duration_text,1990-2021,1.0,0.7528238577792766,1.0
+Gold16,population_text,adolescents and young adults aged approximately 11 to 21 years old,1.0,0.7167896386796025,1.0
+Gold16,medical_conditions,"mental health issues, suicidal ideation and behavior",1.0,0.7752812100763234,1.0

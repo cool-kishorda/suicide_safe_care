@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO20,studies_tool,yes,0.0,0.7191073810723868,0.0
+HO20,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.7048671344324738,1.0
+HO20,tool_type,screening,1.0,0.730193267905563,1.0
+HO20,outcome_summary,"The study found that the Ask Suicide-Screening Questions (ASQ) tool effectively identified suicidal thoughts and behaviors among preadolescents in a pediatric emergency department. Key findings included that 42% wished they were dead and 37% had thoughts of killing themselves in the past week. Racial differences were noted, with Black preadolescents reporting lower rates of suicidal thoughts despite similar histories of past attempts. The study emphasizes the need for culturally adapted practices to address the unique needs of Black children at risk for suicide.",0.8571428571428571,0.7815685926207707,0.6
+HO20,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+HO20,demographics_summary,"The study sample consisted of 504 preadolescents aged 8–12 years, with a mean age of 10.6 years. The participants were predominantly male and Black, residing in an urban area. The racial breakdown included 31% White, 53% Black, and 6% other or multiracial. Those who screened positive included 221 respondents, with 30% White, 62% Black, and 8% other or multiracial.",0.5,0.8488465974262754,1.0
+HO20,location,Mid-Atlantic region of the United States,1.0,0.7863025204953621,1.0
+HO20,duration_value,4380,0.0,0.7422048948114854,1.0
+HO20,duration_text,2019,1.0,0.7285490279957171,1.0
+HO20,population_size,504,1.0,0.7487793679615343,1.0
+HO20,population_text,N=504 preadolescents aged 8–12 years,1.0,0.7426174330135935,1.0
+HO20,medical_conditions,"suicidal thoughts and behaviors, externalizing disorders, internalizing disorders, medical concerns",1.0,0.7839992892186709,1.0

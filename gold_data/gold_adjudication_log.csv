@@ -1,0 +1,3 @@
+doc_id,field,annotator1_original,annotator2_original,adjudicated_value,resolution,decided_by,date,note
+Gold07,studies_tool,Yes,no,no,clarification,annotator 1,2026-11-26,"Annotator 1 confirmed their Yes was an error; their own tool_type answer (N/A, not a tool study) was the intended reading."
+Gold08,studies_tool,Yes,no,no,clarification,annotator 1,2026-11-26,"Annotator 1 confirmed their Yes was an error; their own tool_type answer (N/A, not a tool study) was the intended reading."

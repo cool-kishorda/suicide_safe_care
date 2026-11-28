@@ -1,0 +1,57 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold15,studies_tool,yes,0.0,0.7062913841970365,0.0
+Gold15,tool_name,Ask Suicide-Screening Questions (ASQ),0.0,0.7046103707295718,1.0
+Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7816432787309436,0.75
+Gold15,clinical_setting,pediatric emergency departments,1.0,0.7347542674667369,1.0
+Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7465870205420074,1.0
+Gold15,duration_value,14235,0.0,0.7824360068876159,1.0
+Gold15,duration_text,January 2004 - December 2024,1.0,0.7775808841193402,1.0
+Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7695222007627861,1.0
+Gold15,studies_tool,yes,0.0,0.7250327318913966,0.0
+Gold15,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),0.0,0.6954683976643201,1.0
+Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7775860831283433,1.0
+Gold15,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7581911154020601,1.0
+Gold15,duration_value,14235,0.0,0.7824475797744913,1.0
+Gold15,duration_text,January 2004 - December 2024,1.0,0.7807698531547494,1.0
+Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7655693941559695,1.0
+Gold15,studies_tool,yes,0.0,0.7165652737450912,0.0
+Gold15,tool_name,Child and Adolescent Needs and Strengths Mental Health (CANS-MH 3.0),1.0,0.7480230692478017,1.0
+Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7778899714135971,0.75
+Gold15,clinical_setting,pediatric emergency departments,1.0,0.7351196829439569,1.0
+Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7524019099311038,1.0
+Gold15,duration_value,14235,0.0,0.7824360068876159,1.0
+Gold15,duration_text,January 2004 - December 2024,1.0,0.7808443307059493,1.0
+Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7655237269360353,1.0
+Gold15,studies_tool,yes,0.0,0.7248092141692893,0.0
+Gold15,tool_name,Computerized Adaptive Screen for Suicidal Youth (CASSY),1.0,0.7065726806942386,1.0
+Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7779163225441547,0.75
+Gold15,clinical_setting,pediatric emergency departments,1.0,0.7347542674667369,1.0
+Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7410750096189435,1.0
+Gold15,duration_value,14235,0.0,0.774487024431739,1.0
+Gold15,duration_text,January 2004 - December 2024,1.0,0.7741638131911466,1.0
+Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7598072260689195,1.0
+Gold15,studies_tool,yes,0.0,0.7147699063169979,0.0
+Gold15,tool_name,MyHEARTSMAP digital psychosocial self-assessment,1.0,0.7131239283462273,1.0
+Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7778925203212882,0.75
+Gold15,clinical_setting,pediatric emergency departments,1.0,0.7347542674667369,1.0
+Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7408671843914728,1.0
+Gold15,duration_value,14235,0.0,0.7824360068876159,1.0
+Gold15,duration_text,January 2004 - December 2024,1.0,0.7808443307059493,1.0
+Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7694794618172188,1.0
+Gold15,studies_tool,yes,0.0,0.7188355349669625,0.0
+Gold15,tool_name,HEADS-ED tool,1.0,0.7893304140129397,1.0
+Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7817380911030182,0.75
+Gold15,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.7466725642620995,1.0
+Gold15,duration_value,14235,0.0,0.774487024431739,1.0
+Gold15,duration_text,January 2004 - December 2024,1.0,0.7723058373956294,1.0
+Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7655994505899123,1.0
+Gold15,studies_tool,yes,0.0,0.7188355349669625,0.0
+Gold15,tool_name,Childhood Acuity of Psychiatric Illness scale (CAPI),1.0,0.725850145496134,1.0
+Gold15,outcome_summary,"The study identified 31 validated paediatric mental health tools across 30 studies, including 21 screening instruments and 10 assessment tools. It highlighted variability in the application of these tools, with some being misapplied, raising concerns about clinical appropriateness. The findings suggest that while tools can help identify mental health concerns, their misapplication and lack of age-appropriate options can compromise assessment validity. There is a need for developmentally appropriate tools sensitive to the complexities of paediatric mental health.",1.0,0.7778953194509596,0.75
+Gold15,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Gold15,demographics_summary,"The included studies involved children aged 0–19 in emergency care contexts. Twelve studies excluded neurodiverse populations, indicating that the tools may not have been applied to all demographic groups within the pediatric population.",0.6666666666666666,0.740770568253589,1.0
+Gold15,duration_value,14235,0.0,0.7838544748511725,1.0
+Gold15,duration_text,January 2004 - December 2024,1.0,0.780882228619283,1.0
+Gold15,population_text,paediatric populations aged 0–19 years,1.0,0.7559947224458732,1.0

@@ -1,0 +1,12 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold14,studies_tool,yes,0.0,0.7321591734902773,0.0
+Gold14,tool_name,Computerized Adaptive Screen for Suicidal Youth (CASSY),1.0,0.7065726806942386,1.0
+Gold14,tool_type,screening,1.0,0.7302204738859274,1.0
+Gold14,outcome_summary,"The CASSY tool effectively stratified youth into four levels of predicted suicide risk, demonstrating strong predictive validity with actual suicide attempts aligning with predicted thresholds. For instance, only 2.1% of those classified as low risk made a suicide attempt, indicating the tool's effectiveness. Limitations included the exclusion of non-English speaking youths and potential biases from missing data. Overall, the CASSY was validated as a valuable resource for assessing suicide risk in youth, enhancing accuracy compared to traditional methods.",1.0,0.771383559236746,1.0
+Gold14,clinical_setting,emergency department,1.0,0.7375279644475294,1.0
+Gold14,demographics_summary,"The demographics of participants indicate a diverse group of adolescents, with a notable representation of females and a majority identifying as White. The median age of participants is 15.2 years. The sample includes 40.5% males and 59.5% females, with various racial backgrounds including 55.6% White and 22.0% Black or African American. Additionally, 42.8% of participants’ families received public assistance.",1.0,0.8391474240831753,1.0
+Gold14,location,USA,0.0,0.7364840730233654,0.0
+Gold14,duration_value,90,0.0,0.742222633959002,0.0
+Gold14,population_size,10664,1.0,0.762372759641177,1.0
+Gold14,population_text,"N=10,664 youths approached",1.0,0.7629927843406848,1.0
+Gold14,medical_conditions,"mental health conditions, unintentional injuries, non-suicidal self-injury, psychiatric complaints, suicidal ideation, suicide attempts",1.0,0.7829564955196068,1.0

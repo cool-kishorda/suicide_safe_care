@@ -1,8 +1,11 @@
 """
 Builds the raw tool_name string -> final canonical tool name map, anchored against the
 domain-expert-reviewed target list in Screening Tool Analysis.xlsx (274 canonical names,
-of which 216 are retained after excluding 'No'/'Unclear' scope rows -- see
-Supplementary_Table_S1_tool_frequencies.csv).
+of which 206 are retained after excluding 'No'/'Unclear' scope rows -- see
+Supplementary_Table_S1_tool_frequencies.csv). This count reflects the SME's Final List
+review (Additional_file_1_Tool_List_REVIEWED.xlsx): 12 additional rows were marked
+'No' as not genuine screening/assessment tools, and 6 rows were folded into an existing
+canonical entry via DUPLICATE_TARGET_MERGES below rather than counted separately.
 
 Re-running normalize_tools.py's build_clusters() from scratch does NOT reproduce this
 target list exactly: that function's greedy clustering depends on Python's per-process
@@ -13,6 +16,7 @@ script matches every raw tool_name string directly against the fixed, already-ap
 274-name target list -- the source of truth stays the human-reviewed spreadsheet, not a
 new automated pass.
 """
+from paths import REV, SCREENING_XLSX, SUPP  # noqa: F401  (private folder or data/outputs)
 import difflib
 import json
 
@@ -27,11 +31,11 @@ from normalize_tools import (
     norm_abbr,
 )
 
-EXCEL_PATH = "docs/BMC_Submission/Supporting_Material/Screening Tool Analysis.xlsx"
-OUT_MAP = "docs/BMC_Submission/Supporting_Material/raw_to_canonical.json"
-OUT_UNMATCHED = "docs/BMC_Submission/Supporting_Material/raw_to_canonical_unmatched.csv"
-OUT_FREQ_CHECK = "docs/BMC_Submission/Supporting_Material/raw_to_canonical_frequency_check.csv"
-OUT_EXCLUDED = "docs/BMC_Submission/Supporting_Material/raw_to_canonical_excluded.csv"
+EXCEL_PATH = SCREENING_XLSX
+OUT_MAP = f"{SUPP}/raw_to_canonical.json"
+OUT_UNMATCHED = f"{SUPP}/raw_to_canonical_unmatched.csv"
+OUT_FREQ_CHECK = f"{SUPP}/raw_to_canonical_frequency_check.csv"
+OUT_EXCLUDED = f"{SUPP}/raw_to_canonical_excluded.csv"
 
 # Raw strings the automated abbreviation/fuzzy matcher could not confidently place against
 # the 274-name target list, resolved by manual inspection (each checked against the full
@@ -109,6 +113,8 @@ MANUAL_OVERRIDES = {
 # phantom near-duplicate rows in the final 216/274-tool list.
 DUPLICATE_TARGET_MERGES = {
     "Beck Scale for Suicidal Ideation": "Beck Scale for Suicide Ideation (BSS)",
+    # Screening Tool Analysis.xlsx stores this name mis-encoded ("â€“"); load_targets()
+    # repairs that (repair_mojibake), so the key uses the clean en-dash.
     "Suicide Behaviors Questionnaire–Autism Spectrum Conditions (SBQ-ASC)":
         "Suicidal Behaviours Questionnaire (SBQ-ASC)",
     "Revised Suicide Crisis Inventory (SCI-2)": "Suicide Crisis Inventory-2",
@@ -116,7 +122,35 @@ DUPLICATE_TARGET_MERGES = {
     "Substance Abuse and Mental Health Services Administration (SAMHSA) Suicide Assessment "
     "Five-step Evaluation and Triage (SAFE-T)":
         "Suicide Assessment 5-step Evaluation and Triage (SAFE-T)",
+    # Added per the SME's Final List review (Additional_file_1_Tool_List_REVIEWED.xlsx): five
+    # tools confirmed as redundant with an existing canonical entry, plus the base C-SSRS name
+    # being folded into its "Screen version" sibling under the Screen-version name.
+    "Columbia-Suicide Severity Rating Scale (C-SSRS)":
+        "Columbia Suicide Severity Rating Scale (C-SSRS) Screen version",
+    "Suicidal Intent Scale (Beck et al., 1974)": "Beck Suicide Intent Scale (SIS)",
+    "13-item Suicidal Ideation Sub-Scale (C-SIS)":
+        "Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS)",
+    "Suicidal Ideation Questionnaire-Junior": "SIQ-JR (Suicide Ideation Questionnaire-Junior)",
+    "Stanley Brown Safety Plan": "Safety Planning Intervention (SPI)",
 }
+
+
+MOJIBAKE_MARKERS = ("â€", "Ã", "Â")
+
+
+def repair_mojibake(text: str) -> str:
+    """Undo UTF-8 text that was decoded as cp1252 (e.g. "Plutchikâ€™s" -> "Plutchik’s").
+
+    Nine names in Screening Tool Analysis.xlsx carry this upstream encoding error; left
+    as is, they surface as garbled tool names in the supplementary files. Text without
+    the telltale markers is returned unchanged.
+    """
+    if not any(m in text for m in MOJIBAKE_MARKERS):
+        return text
+    try:
+        return text.encode("cp1252").decode("utf-8")
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return text
 
 
 def load_targets():
@@ -127,7 +161,8 @@ def load_targets():
         _id, name, freq, suicide = row[0], row[1], row[2], row[3]
         if not name:
             continue
-        targets.append({"name": str(name).strip(), "frequency_raw": freq, "scope": suicide})
+        targets.append({"name": repair_mojibake(str(name).strip()), "frequency_raw": freq,
+                        "scope": suicide})
     return targets
 
 

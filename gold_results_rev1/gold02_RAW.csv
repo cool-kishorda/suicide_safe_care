@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold02,studies_tool,yes,0.0,0.7062913841970365,0.0
+Gold02,tool_name,Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,0.6956956766639288,1.0
+Gold02,tool_type,screening,1.0,0.7200071147039481,1.0
+Gold02,outcome_summary,"The study found that the acceptance rate for the nurse-interview mode of the Columbia-Suicide Severity Rating Scale (C-SSRS) was significantly higher at 93.8%, compared to 74.7% for the self-report mode. Refusal rates were notably higher for the self-report mode, particularly among male patients and those from surgical departments. Although the self-report mode identified higher suicide risk with an odds ratio of 6.508, it was less accepted by patients, especially older individuals. The study emphasizes the need for healthcare providers to consider patient comfort and acceptance when selecting suicide risk screening tools.",0.8,0.7778765247881126,0.75
+Gold02,clinical_setting,general hospitals,1.0,0.7423898782636581,0.5
+Gold02,demographics_summary,"The study included a total of 398 patients with a mean age of approximately 58.4 years. The nurse-interview group had a mean age of 60.2 years, while the self-report group had a mean age of 54.7 years. Both male and female participants were included, with 59.9% male and 40.1% female in the nurse-interview group, and an equal distribution in the self-report group. A significant majority of participants were from medical departments (71.3%).",1.0,0.8229996555688952,1.0
+Gold02,location,"Seoul, South Korea",1.0,0.7418153393236248,1.0
+Gold02,duration_value,25,0.0,0.7421921105330905,0.0
+Gold02,duration_text,"Phase I: June 5-21, 2020; Phase II: December 6-13, 2020",1.0,0.7281707249368524,1.0
+Gold02,population_size,400,1.0,0.7488782774193102,1.0
+Gold02,population_text,N=400 patients,1.0,0.7585162557549806,1.0
+Gold02,medical_conditions,"oncology, gastroenterology, nephrology, endocrinology, dermatology, hepatobiliary and pancreatic surgery, liver transplantation surgery, acute care surgery, vascular surgery, colon and rectal surgery, breast surgery, endocrine surgery, ophthalmology, dentistry, urology, neurosurgery",0.0,0.810593776695877,1.0

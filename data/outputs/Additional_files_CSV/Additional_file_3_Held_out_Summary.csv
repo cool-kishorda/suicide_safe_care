@@ -1,0 +1,13 @@
+﻿Field,Comparison method,Articles agreeing,Articles compared,% agreement,Cohen's kappa,Kappa 95% CI (bootstrap),Gwet's AC1,AC1 95% CI (bootstrap),Mean Jaccard,Mean semantic similarity,Chance baseline (mean),Articles above chance p95
+studies_tool,exact (yes/no),29.0,30,96.7,0.927,"(0.757, 1.0)",0.939,"(0.805, 1.0)",,,,
+tool_name,abbreviation Jaccard,26.0,30,86.7,,,,,0.83,0.884,0.475,29.0
+tool_type,category,28.0,30,93.3,0.91,"(0.771, 1.0)",0.918,"(0.795, 1.0)",,0.616,0.405,7.0
+clinical_setting,semantic similarity,,0,,,,,,,0.76,0.292,29.0
+demographics_summary,semantic similarity,,0,,,,,,,0.821,0.45,28.0
+location,country-set Jaccard,27.0,30,90.0,,,,,0.961,0.845,0.28,29.0
+duration_value,months (within 10% or 1 month),29.0,30,96.7,,,,,,,,
+duration_text,semantic similarity,,0,,,,,,,0.694,0.334,23.0
+population_size,integer N (within 5%),28.0,28,100.0,,,,,,,,
+population_text,semantic similarity,,0,,,,,,,0.792,0.403,27.0
+medical_conditions,semantic similarity,,0,,,,,,,0.859,0.514,25.0
+outcome_summary,semantic similarity,,0,,,,,,,0.864,0.448,30.0

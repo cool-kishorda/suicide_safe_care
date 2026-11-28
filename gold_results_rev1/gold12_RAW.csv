@@ -1,0 +1,9 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold12,studies_tool,yes,0.0,0.7191073810723868,0.0
+Gold12,tool_name,Safety Planning Intervention (SPI),1.0,0.7251002109851618,1.0
+Gold12,tool_type,assessment,1.0,0.7268846549723573,1.0
+Gold12,outcome_summary,"The study found that the performance of large language models (LLMs) varied significantly across different scoring systems and steps of the safety plan. LLaMA 3 achieved the highest predictive performance for warning signs, while o3-mini excelled in scoring internal coping strategies. The three-point scoring systems improved predictive power compared to the original four-point system, with mean performance scores ranging from 59.53 to 91.72. Automated tools like SPIFR can provide timely feedback to clinicians, potentially improving safety planning interventions and reducing patient suicide risk.",1.0,0.777195063221172,1.0
+Gold12,clinical_setting,outpatient behavioral health settings,1.0,0.8121603377913588,1.0
+Gold12,location,"New York State, USA",1.0,0.7854155868356884,1.0
+Gold12,population_size,266,1.0,0.7487299311150716,1.0
+Gold12,population_text,266 deidentified Safety Planning Interventions (SPIs) from outpatient mental health settings in New York,1.0,0.7284104787452425,1.0

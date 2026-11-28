@@ -1,0 +1,19 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO05,studies_tool,yes,0.0,0.7188297859148374,0.0
+HO05,tool_name,SBQ-ASC,1.0,0.6934889109155179,1.0
+HO05,tool_type,screening,0.0,0.7258915188175732,1.0
+HO05,outcome_summary,"The study concluded that the Suicide Behaviours Questionnaire—Autism Spectrum Conditions (SBQ-ASC) is a valid and reliable tool for assessing suicidality in autistic and possibly autistic adults. It demonstrated strong measurement invariance, high reliability, and excellent sensitivity and specificity in identifying individuals at risk of suicidality. Key adaptations were made to enhance the tool's relevance for autistic individuals, addressing a significant gap in assessment tools for this population.",0.5,0.7864073938830537,1.0
+HO05,demographics_summary,"The study included a total of 421 individuals divided into groups based on autism status: 308 autistic individuals, 113 possibly autistic individuals, and 268 non-autistic individuals. The majority were UK residents, with a significant representation of White or Caucasian ethnicity. The mean age for the autistic group was 39.71 years, while the possibly autistic group had a mean age of 40.34 years, and the non-autistic group had a mean age of 41.57 years. Living arrangements varied, with some participants living independently and others with flatmates.",1.0,0.8197424126556182,1.0
+HO05,location,UK,1.0,0.7259736143753233,1.0
+HO05,population_size,421,1.0,0.7487299311150716,0.0
+HO05,population_text,"421 participants consisting of 308 autistic adults, 113 possibly autistic adults, and 268 non-autistic adults.",0.75,0.7524493340507888,1.0
+HO05,medical_conditions,Autism Spectrum Condition (ASC),0.5,0.7264999077425807,0.45454545454545453
+HO05,studies_tool,yes,0.0,0.7062913841970365,0.0
+HO05,tool_name,SBQ-R,0.0,0.7104759729858783,1.0
+HO05,tool_type,screening,0.0,0.730204195225223,1.0
+HO05,outcome_summary,"The study concluded that the Suicide Behaviours Questionnaire—Autism Spectrum Conditions (SBQ-ASC) is a valid and reliable tool for assessing suicidality in autistic and possibly autistic adults. It demonstrated strong measurement invariance, high reliability, and excellent sensitivity and specificity in identifying individuals at risk of suicidality. Key adaptations were made to enhance the tool's relevance for autistic individuals, addressing a significant gap in assessment tools for this population.",0.6666666666666666,0.7864073938830537,1.0
+HO05,demographics_summary,"The study included a total of 421 individuals divided into groups based on autism status: 308 autistic individuals, 113 possibly autistic individuals, and 268 non-autistic individuals. The majority were UK residents, with a significant representation of White or Caucasian ethnicity. The mean age for the autistic group was 39.71 years, while the possibly autistic group had a mean age of 40.34 years, and the non-autistic group had a mean age of 41.57 years. Living arrangements varied, with some participants living independently and others with flatmates.",1.0,0.8220458532585077,1.0
+HO05,location,UK,1.0,0.725841412467132,1.0
+HO05,population_size,421,1.0,0.7487630903130555,1.0
+HO05,population_text,"421 participants consisting of 308 autistic adults, 113 possibly autistic adults, and 268 non-autistic adults.",1.0,0.752205354995422,1.0
+HO05,medical_conditions,Autism Spectrum Condition (ASC),0.0,0.7265710013604809,0.45454545454545453

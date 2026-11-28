@@ -1,0 +1,23 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO26,studies_tool,yes,0.0,0.7061782376013233,0.0
+HO26,tool_name,single-item assessments of suicidal ideation,1.0,0.7086369471048081,1.0
+HO26,tool_type,assessment,0.0,0.7120261785611842,1.0
+HO26,outcome_summary,"The study demonstrates that the Virtual Hope Box (VHB) is perceived as a useful tool for individuals experiencing suicidal ideation (SI). Participants reported high engagement with the VHB, completing an average of 43.1 surveys during the 10-day study. The tool was rated positively for its usefulness in improving mood, with a likelihood of future use averaging 0.64. Additionally, higher SI severity was significantly associated with increased VHB use, indicating its potential effectiveness in managing distress and suicidal thoughts.",1.0,0.7777959058994736,0.8
+HO26,clinical_setting,outpatient Veterans and undergraduate college students,0.5,0.7241055033238188,1.0
+HO26,demographics_summary,"The study included 50 undergraduate students with an average age of 19.20 years. The racial/ethnic breakdown was predominantly White (66%), followed by Black/African American (20%), Asian/Asian-American (4%), Latino(a)(Latinx) (4%), and Biracial (6%). In terms of gender, 70% identified as women, 16% as men, and 10% as gender non-conforming. The sexual orientation varied, with 44% identifying as straight, 12% as gay or lesbian, and 32% as bisexual.",1.0,0.8366076920773006,1.0
+HO26,duration_value,24,0.0,0.7333878088007472,1.0
+HO26,duration_text,10 days,1.0,0.7612928730252779,0.5
+HO26,population_size,50,1.0,0.7488704233914514,1.0
+HO26,population_text,50 undergraduate students who endorsed SI either in the past year or the past 2 weeks,1.0,0.729236947638085,1.0
+HO26,medical_conditions,suicidal ideation,0.0,0.7678888451833067,1.0
+HO26,studies_tool,yes,0.0,0.7191073810723868,0.0
+HO26,tool_name,ecological momentary assessment (EMA),1.0,0.7277632490002504,1.0
+HO26,tool_type,assessment,0.0,0.7241167713601686,1.0
+HO26,outcome_summary,"The study demonstrates that the Virtual Hope Box (VHB) is perceived as a useful tool for individuals experiencing suicidal ideation (SI). Participants reported high engagement with the VHB, completing an average of 43.1 surveys during the 10-day study. The tool was rated positively for its usefulness in improving mood, with a likelihood of future use averaging 0.64. Additionally, higher SI severity was significantly associated with increased VHB use, indicating its potential effectiveness in managing distress and suicidal thoughts.",1.0,0.7782828303523891,0.8
+HO26,clinical_setting,outpatient Veterans and undergraduate college students,0.5,0.7226816277088726,1.0
+HO26,demographics_summary,"The study included 50 undergraduate students with an average age of 19.20 years. The racial/ethnic breakdown was predominantly White (66%), followed by Black/African American (20%), Asian/Asian-American (4%), Latino(a)(Latinx) (4%), and Biracial (6%). In terms of gender, 70% identified as women, 16% as men, and 10% as gender non-conforming. The sexual orientation varied, with 44% identifying as straight, 12% as gay or lesbian, and 32% as bisexual.",1.0,0.8365931643297665,1.0
+HO26,duration_value,24,0.0,0.7334208733753812,1.0
+HO26,duration_text,10 days,1.0,0.760205757323412,0.5
+HO26,population_size,50,1.0,0.7488782774193102,1.0
+HO26,population_text,50 undergraduate students who endorsed SI either in the past year or the past 2 weeks,1.0,0.729236947638085,1.0
+HO26,medical_conditions,suicidal ideation,1.0,0.7678888451833067,1.0

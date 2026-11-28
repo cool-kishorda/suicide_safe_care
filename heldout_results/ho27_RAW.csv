@@ -1,0 +1,7 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO27,studies_tool,yes,0.0,0.7191073810723868,0.0
+HO27,tool_name,unspecified_tool,0.0,0.0,1.0
+HO27,tool_type,assessment,0.0,0.7168502295032182,1.0
+HO27,outcome_summary,"The study highlights the challenges of predicting suicide risk in low prevalence populations, emphasizing the need for large sample sizes to observe sufficient outcome events for model development. For example, detecting a relative risk of 2 with 90% power requires over 5,000 participants if the outcome prevalence is 1%. Even with adequate sample sizes, the predictive performance of models may remain inadequate, particularly in achieving high positive predictive values. The authors conclude that prediction tools should complement clinical assessments rather than be used in isolation.",1.0,0.7761062398133463,1.0
+HO27,clinical_setting,"mental health services, emergency departments, primary care, inpatient psychiatric units, community health programs",0.8,0.7394952421354103,0.0
+HO27,medical_conditions,mental health issues related to suicidal behaviors and ideation,1.0,0.7569410657359678,1.0

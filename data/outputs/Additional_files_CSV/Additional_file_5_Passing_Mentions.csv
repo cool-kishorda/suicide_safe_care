@@ -1,0 +1,31 @@
+﻿scenario,removal_probability,tool,base_rank,median_rank,rank_p5,rank_p95,pct_in_top15,spearman_median,spearman_p5,top15_retained_median,top15_retained_p5,pct_sbqr_top_verified
+original run (feeds the ranking),0.273,Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,1,1.0,1.0,1.0,100.0,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Beck Scale for Suicide Ideation (BSS),2,2.0,2.0,2.0,100.0,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Ask Suicide-Screening Questions (ASQ),3,3.0,3.0,4.0,100.0,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Suicidal Behaviors Questionnaire-Revised (SBQ-R),4,4.0,3.0,5.0,100.0,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Adult Suicidal Ideation Questionnaire (ASIQ),5,5.0,4.0,14.0,96.2,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Beck Suicide Intent Scale (SIS),6,6.0,5.0,14.049999999999956,95.7,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Patient Health Questionnaire-9 (PHQ-9),7,6.0,5.0,8.0,100.0,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Self-rating Idea of Suicide Scale (SIOSS),8,11.0,6.0,41.0,69.4,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Suicide Crisis Inventory-2,9,13.0,7.0,29.0,58.7,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Computerized Adaptive Screen for Suicidal Youth (CASSY),10,10.0,7.0,22.0,82.0,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,SIQ-JR (Suicide Ideation Questionnaire-Junior),11,12.0,7.0,44.0,54.7,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Mini International Neuropsychiatric Interview (MINI),12,12.0,8.0,19.0,83.6,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,SAD PERSONS Scale (SPS),13,12.0,8.0,28.0,73.1,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Suicidal Ideation Attributes Scale (SIDAS),14,13.0,9.0,26.0,65.5,0.924,0.872,12,11,98.4
+original run (feeds the ranking),0.273,Hamilton Depression Rating Scale (HDRS),15,13.0,9.0,27.0,62.2,0.924,0.872,12,11,98.4
+rerun,0.059,Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,1,1.0,1.0,1.0,100.0,0.989,0.967,14,13,100.0
+rerun,0.059,Beck Scale for Suicide Ideation (BSS),2,2.0,2.0,2.0,100.0,0.989,0.967,14,13,100.0
+rerun,0.059,Ask Suicide-Screening Questions (ASQ),3,3.0,3.0,4.0,100.0,0.989,0.967,14,13,100.0
+rerun,0.059,Suicidal Behaviors Questionnaire-Revised (SBQ-R),4,4.0,3.0,4.0,100.0,0.989,0.967,14,13,100.0
+rerun,0.059,Adult Suicidal Ideation Questionnaire (ASIQ),5,5.0,5.0,8.0,99.8,0.989,0.967,14,13,100.0
+rerun,0.059,Beck Suicide Intent Scale (SIS),6,6.0,5.0,10.0,99.7,0.989,0.967,14,13,100.0
+rerun,0.059,Patient Health Questionnaire-9 (PHQ-9),7,7.0,6.0,7.0,100.0,0.989,0.967,14,13,100.0
+rerun,0.059,Self-rating Idea of Suicide Scale (SIOSS),8,8.0,7.0,19.049999999999955,92.6,0.989,0.967,14,13,100.0
+rerun,0.059,Suicide Crisis Inventory-2,9,9.0,8.0,21.0,90.6,0.989,0.967,14,13,100.0
+rerun,0.059,Computerized Adaptive Screen for Suicidal Youth (CASSY),10,10.0,8.0,15.0,95.9,0.989,0.967,14,13,100.0
+rerun,0.059,SIQ-JR (Suicide Ideation Questionnaire-Junior),11,11.0,9.0,25.0,89.2,0.989,0.967,14,13,100.0
+rerun,0.059,Mini International Neuropsychiatric Interview (MINI),12,12.0,10.0,15.0,96.3,0.989,0.967,14,13,100.0
+rerun,0.059,SAD PERSONS Scale (SPS),13,12.0,10.0,16.0,91.8,0.989,0.967,14,13,100.0
+rerun,0.059,Suicidal Ideation Attributes Scale (SIDAS),14,14.0,12.0,18.0,84.6,0.989,0.967,14,13,100.0
+rerun,0.059,Hamilton Depression Rating Scale (HDRS),15,14.0,12.0,21.0,88.2,0.989,0.967,14,13,100.0

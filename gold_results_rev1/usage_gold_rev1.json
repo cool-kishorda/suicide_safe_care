@@ -1,0 +1,58 @@
+{
+  "rows": [
+    {
+      "stage": "pipeline (sync)",
+      "kind": "chat",
+      "model": "gpt-4o-mini-2024-07-18",
+      "calls": 1694,
+      "prompt_tokens": 2272439,
+      "completion_tokens": 361155,
+      "cost_usd": 0.55756
+    },
+    {
+      "stage": "pipeline (sync)",
+      "kind": "embedding",
+      "model": "text-embedding-3-small",
+      "calls": 208,
+      "prompt_tokens": 633287,
+      "completion_tokens": 0,
+      "cost_usd": 0.01267
+    },
+    {
+      "stage": "pipeline (sync)",
+      "kind": "embedding",
+      "model": "text-embedding-ada-002-v2",
+      "calls": 960,
+      "prompt_tokens": 15112,
+      "completion_tokens": 0,
+      "cost_usd": 0.00151
+    },
+    {
+      "stage": "ragas (async)",
+      "kind": "chat",
+      "model": "gpt-4o-mini-2024-07-18",
+      "calls": 1920,
+      "prompt_tokens": 7368719,
+      "completion_tokens": 279280,
+      "cost_usd": 1.27288
+    }
+  ],
+  "total_cost_usd": 1.84461,
+  "prices_per_1M_tokens": {
+    "gpt-4o-mini": [
+      0.15,
+      0.6
+    ],
+    "text-embedding-3-small": [
+      0.02,
+      0.0
+    ],
+    "text-embedding-ada-002": [
+      0.1,
+      0.0
+    ]
+  },
+  "note": "Token counts as reported by the API; costs use the PRICES table above.",
+  "wall_clock_seconds": 4862.9,
+  "documents": 20
+}

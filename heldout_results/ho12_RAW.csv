@@ -1,0 +1,2 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+HO12,studies_tool,no,0.0,0.7325247049667022,0.0

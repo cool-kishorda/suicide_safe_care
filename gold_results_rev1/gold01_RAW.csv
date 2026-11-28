@@ -1,0 +1,13 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold01,studies_tool,yes,0.0,0.7189335976447351,0.0
+Gold01,tool_name,Ask Suicide-Screening Questions (ASQ),1.0,0.7080407947883249,1.0
+Gold01,tool_type,screening,1.0,0.7127908912700528,1.0
+Gold01,outcome_summary,"The study found that positive ASQ screens were significantly associated with an increased risk of subsequent suicide-related ED visits and deaths by suicide, with hazard ratios of 11.2 for universal screening and 6.1 for selective screening. The ASQ effectively identified suicide risk among youth, including those with no prior suicidal thoughts or behaviors. Universal screening was more effective than selective screening in identifying at-risk youth. Limitations included lack of data on post-screening mental health treatment and inconsistent screening among some patients.",0.8888888888888888,0.7847635017741942,1.0
+Gold01,clinical_setting,pediatric emergency departments,1.0,0.734678124622452,1.0
+Gold01,demographics_summary,"The study included 15,003 individuals with a mean age of 14.5 years (SD = 3.1). Among the participants, 7,044 (47.0%) were male and 10,209 (68.0%) were black. The demographic breakdown also included 3 transgender individuals (female to male). The universal screening group had a diverse racial/ethnic composition, while the selective screening group showed different proportions across these categories.",1.0,0.835802611021007,1.0
+Gold01,location,"Baltimore, Maryland, USA",0.25,0.8051590456020271,0.0
+Gold01,duration_value,9,0.0,0.7420433796929736,0.0
+Gold01,duration_text,Selective screening: 2013-2016; Universal screening: 2017-2018,1.0,0.7462583808400854,1.0
+Gold01,population_size,15003,1.0,0.7579322822775412,1.0
+Gold01,population_text,"N=15,003 participants",1.0,0.7695595242224401,1.0
+Gold01,medical_conditions,psychiatric and nonpsychiatric medical conditions,1.0,0.8576107409493142,1.0

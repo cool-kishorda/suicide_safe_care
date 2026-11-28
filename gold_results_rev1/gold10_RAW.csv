@@ -1,0 +1,100 @@
+doc_id,user_input,GenAI_answer,faithfulness,answer_relevancy,context_recall
+Gold10,studies_tool,yes,0.0,0.7190033714948025,0.9333333333333333
+Gold10,tool_name,Self-developed form,1.0,0.7479829102116252,1.0
+Gold10,tool_type,assessment,0.0,0.7179148394194753,1.0
+Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7647506816095094,1.0
+Gold10,clinical_setting,mental health settings,0.0,0.7981228164633651,1.0
+Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.777934447762174,0.8
+Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7281127857687607,1.0
+Gold10,duration_value,92,0.0,0.742074216509592,0.5
+Gold10,duration_text,June-August 2022,1.0,0.7433862494509329,1.0
+Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7593372153508554,1.0
+Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
+Gold10,studies_tool,yes,0.0,0.7246409619308549,0.8461538461538461
+Gold10,tool_name,Depression Scale of the Center for Epidemiological Studies (CES-D),1.0,0.7212667014558077,1.0
+Gold10,tool_type,assessment,0.0,0.7214402873825448,1.0
+Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7646638782149617,1.0
+Gold10,clinical_setting,mental health settings,0.0,0.8051338015280556,1.0
+Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7798494658767606,0.8
+Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7374675800923769,1.0
+Gold10,duration_value,92,0.0,0.7421921105330905,1.0
+Gold10,duration_text,June-August 2022,1.0,0.7431103494852362,1.0
+Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7595102965824213,1.0
+Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839797911360459,1.0
+Gold10,studies_tool,yes,0.0,0.720990841437897,0.9
+Gold10,tool_name,Suicide Behavior Questionnaire (SBQ),1.0,0.7365392679377157,1.0
+Gold10,tool_type,assessment,1.0,0.7269890836122432,1.0
+Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7655247936100334,1.0
+Gold10,clinical_setting,mental health settings,0.0,0.8036734625341131,1.0
+Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7679858127506144,0.8
+Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7280659134321538,1.0
+Gold10,duration_value,92,0.0,0.7421921105330905,0.5
+Gold10,duration_text,June-August 2022,1.0,0.723025332751237,1.0
+Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7576667204443398,1.0
+Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
+Gold10,studies_tool,yes,0.0,0.7145912631445546,0.9
+Gold10,tool_name,Self-Injurious Thoughts and Behaviors Interview (SITBI),1.0,0.725296984125016,1.0
+Gold10,tool_type,assessment,0.0,0.7216610074846023,1.0
+Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.76475011594825,1.0
+Gold10,clinical_setting,mental health settings,0.0,0.804251838631073,1.0
+Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.777934447762174,0.8
+Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7327937812157405,1.0
+Gold10,duration_value,92,0.0,0.7422355279161206,0.5
+Gold10,duration_text,June-August 2022,1.0,0.7431179184555657,1.0
+Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7576941416039223,1.0
+Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7840940165727055,1.0
+Gold10,studies_tool,yes,0.0,0.7208095455674991,0.8571428571428571
+Gold10,tool_name,Depression Symptom Index-Suicide Subscale (DSI-SS),1.0,0.7240777048346643,1.0
+Gold10,tool_type,assessment,0.0,0.7174416564783984,1.0
+Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7647306265339328,1.0
+Gold10,clinical_setting,mental health settings,0.0,0.7933751904438298,1.0
+Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.778226754091001,0.8
+Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7374975332344716,1.0
+Gold10,duration_value,92,0.0,0.7421921105330905,0.5
+Gold10,duration_text,June-August 2022,1.0,0.736259458522491,1.0
+Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7576667204443398,1.0
+Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7840940165727055,1.0
+Gold10,studies_tool,yes,0.0,0.7189335976447351,1.0
+Gold10,tool_name,Measures the perception or belief of possible situations after COVID-19 infection (MPBS – COVID-19),1.0,0.6793161033784347,1.0
+Gold10,tool_type,assessment,0.0,0.7243784028846562,1.0
+Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.7671211276981671,1.0
+Gold10,clinical_setting,mental health settings,0.0,0.805147060378264,1.0
+Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7851049015542529,0.8
+Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7374675800923769,1.0
+Gold10,duration_value,92,0.0,0.7422355279161206,0.5
+Gold10,duration_text,June-August 2022,1.0,0.723025332751237,1.0
+Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7593372153508554,1.0
+Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7840308650033491,1.0
+Gold10,studies_tool,yes,0.0,0.7190442348592526,1.0
+Gold10,tool_name,Beck Suicidal Ideas Scale (SSI),0.5,0.739781160251759,1.0
+Gold10,tool_type,assessment,0.0,0.7215043528140105,1.0
+Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.764730157199551,1.0
+Gold10,clinical_setting,mental health settings,0.0,0.8051817926807093,1.0
+Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7852139866842068,0.8
+Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7259683100288651,1.0
+Gold10,duration_value,92,0.0,0.7420433796929736,0.5
+Gold10,duration_text,June-August 2022,1.0,0.7366179763867712,1.0
+Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7576941416039226,1.0
+Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
+Gold10,studies_tool,yes,0.0,0.7205699531093086,0.8461538461538461
+Gold10,tool_name,Beck Depression Inventory (BDI-II),1.0,0.7700612627339067,1.0
+Gold10,tool_type,assessment,0.0,0.7243250455484228,1.0
+Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.764730157199551,1.0
+Gold10,clinical_setting,mental health settings,0.0,0.8041280379418461,1.0
+Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.7779582053568532,0.8
+Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7327913832866422,1.0
+Gold10,duration_value,92,0.0,0.7420433796929736,0.5
+Gold10,duration_text,June-August 2022,1.0,0.7319516234041893,1.0
+Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7559769076400412,1.0
+Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
+Gold10,studies_tool,yes,0.0,0.7327449325701968,0.9
+Gold10,tool_name,State-Trait Anxiety Inventory (STAI),1.0,0.7550646894067863,1.0
+Gold10,tool_type,assessment,0.0,0.7270797162442811,1.0
+Gold10,outcome_summary,"The systematic review indicates a significant impact of the COVID-19 pandemic on suicidal behavior among adults, highlighting increased prevalence of suicidal ideation, attempts, and mortality. Factors such as older age, pre-existing mental disorders, and social vulnerabilities were found to significantly influence the risk of suicidal behavior. The methodological quality of the studies varied, with MINORS scores ranging from 5 to 9, suggesting moderate rigor and the need for improved study designs. Overall, the findings emphasize the complex interplay between pandemic-related stressors and increased suicidal acts.",1.0,0.76475011594825,1.0
+Gold10,clinical_setting,mental health settings,0.0,0.8048476462143762,1.0
+Gold10,demographics_summary,"The studies primarily focus on adults, highlighting that females are more susceptible to depression and anxiety, which are significant risk factors for suicidal behavior. Younger individuals are identified as being more vulnerable to mental health issues. Additionally, a history of mental disorders and previous suicide attempts are significant predictors of mental health outcomes. Social vulnerability is also addressed, indicating that individuals who are single or have children, along with those from marginalized backgrounds, are at increased risk.",1.0,0.777934447762174,0.8
+Gold10,location,"USA, Peru, Colombia, Cuba, Nepal, Argentina",1.0,0.7233749030096608,1.0
+Gold10,duration_value,92,0.0,0.7420433796929736,1.0
+Gold10,duration_text,June-August 2022,1.0,0.7227502846293481,1.0
+Gold10,population_text,"eight studies with sample sizes ranging from 197 to 24,350 adults",1.0,0.7593372153508554,1.0
+Gold10,medical_conditions,"suicidal ideation, depression, anxiety, stress, emotional distress, pre-existing mental disorders, insomnia",0.5714285714285714,0.7839992892186709,1.0
