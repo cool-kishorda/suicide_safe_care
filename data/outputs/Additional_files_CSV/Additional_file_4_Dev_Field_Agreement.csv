@@ -1,25 +1,25 @@
-﻿Development set | scoring,Field,Comparison method,Articles agreeing,Articles compared,% agreement,Cohen's kappa,Kappa 95% CI (bootstrap),Gwet's AC1,AC1 95% CI (bootstrap),Mean Jaccard,Mean semantic similarity,Chance baseline (mean),Articles above chance p95
-gold | raw (original reference),studies_tool,exact (yes/no),17.0,20,85.0,0.0,"(0.0, 0.0)",0.826,"(0.597, 0.947)",,,,
-gold | raw (original reference),tool_name,abbreviation Jaccard,11.0,20,55.0,,,,,0.52,0.799,0.465,13.0
-gold | raw (original reference),tool_type,category,11.0,20,55.0,0.398,"(0.188, 0.614)",0.474,"(0.199, 0.714)",,0.45,0.328,0.0
-gold | raw (original reference),clinical_setting,semantic similarity,,0,,,,,,,0.494,0.331,5.0
-gold | raw (original reference),demographics_summary,semantic similarity,,0,,,,,,,0.584,0.397,11.0
-gold | raw (original reference),location,country-set Jaccard,15.0,20,75.0,,,,,0.81,0.628,0.347,8.0
-gold | raw (original reference),duration_value,months (within 10% or 1 month),5.0,20,25.0,,,,,,,,
-gold | raw (original reference),duration_text,semantic similarity,,0,,,,,,,0.374,0.286,4.0
-gold | raw (original reference),population_size,integer N (within 5%),10.0,14,71.4,,,,,,,,
-gold | raw (original reference),population_text,semantic similarity,,0,,,,,,,0.489,0.277,9.0
-gold | raw (original reference),medical_conditions,semantic similarity,,0,,,,,,,0.474,0.371,4.0
-gold | raw (original reference),outcome_summary,semantic similarity,,0,,,,,,,0.696,0.416,16.0
-gold | filtered (registry applied to both sides),studies_tool,exact (yes/no),17.0,20,85.0,0.5,"(0.0, 1.0)",0.789,"(0.483, 1.0)",,,,
-gold | filtered (registry applied to both sides),tool_name,abbreviation Jaccard,12.0,20,60.0,,,,,0.568,0.808,0.451,12.0
-gold | filtered (registry applied to both sides),tool_type,category,12.0,20,60.0,0.468,"(0.221, 0.712)",0.531,"(0.26, 0.762)",,0.505,0.308,1.0
-gold | filtered (registry applied to both sides),clinical_setting,semantic similarity,,0,,,,,,,0.494,0.331,5.0
-gold | filtered (registry applied to both sides),demographics_summary,semantic similarity,,0,,,,,,,0.584,0.397,11.0
-gold | filtered (registry applied to both sides),location,country-set Jaccard,15.0,20,75.0,,,,,0.81,0.628,0.347,8.0
-gold | filtered (registry applied to both sides),duration_value,months (within 10% or 1 month),5.0,20,25.0,,,,,,,,
-gold | filtered (registry applied to both sides),duration_text,semantic similarity,,0,,,,,,,0.374,0.286,4.0
-gold | filtered (registry applied to both sides),population_size,integer N (within 5%),10.0,14,71.4,,,,,,,,
-gold | filtered (registry applied to both sides),population_text,semantic similarity,,0,,,,,,,0.489,0.277,9.0
-gold | filtered (registry applied to both sides),medical_conditions,semantic similarity,,0,,,,,,,0.474,0.371,4.0
-gold | filtered (registry applied to both sides),outcome_summary,semantic similarity,,0,,,,,,,0.696,0.416,16.0
+﻿Development set | instrument filter,Field,Comparison method,Articles agreeing,Articles compared,% agreement,Cohen's kappa,Kappa 95% CI (bootstrap),Gwet's AC1,AC1 95% CI (bootstrap),Mean Jaccard,Mean semantic similarity,Chance baseline (mean),Articles above chance p95
+development | before filter,studies_tool,exact (yes/no),17.0,20,85.0,0.0,"(0.0, 0.0)",0.826,"(0.597, 0.947)",,,,
+development | before filter,tool_name,abbreviation Jaccard,11.0,20,55.0,,,,,0.52,0.799,0.465,13.0
+development | before filter,tool_type,category,11.0,20,55.0,0.398,"(0.188, 0.614)",0.474,"(0.199, 0.714)",,0.45,0.328,0.0
+development | before filter,clinical_setting,semantic similarity,,0,,,,,,,0.494,0.331,5.0
+development | before filter,demographics_summary,semantic similarity,,0,,,,,,,0.584,0.397,11.0
+development | before filter,location,country-set Jaccard,15.0,20,75.0,,,,,0.81,0.628,0.347,8.0
+development | before filter,duration_value,months (within 10% or 1 month),5.0,20,25.0,,,,,,,,
+development | before filter,duration_text,semantic similarity,,0,,,,,,,0.374,0.286,4.0
+development | before filter,population_size,integer N (within 5%),10.0,14,71.4,,,,,,,,
+development | before filter,population_text,semantic similarity,,0,,,,,,,0.489,0.277,9.0
+development | before filter,medical_conditions,semantic similarity,,0,,,,,,,0.474,0.371,4.0
+development | before filter,outcome_summary,semantic similarity,,0,,,,,,,0.696,0.416,16.0
+development | after filter (applied to pipeline and reference),studies_tool,exact (yes/no),17.0,20,85.0,0.5,"(0.0, 1.0)",0.789,"(0.483, 1.0)",,,,
+development | after filter (applied to pipeline and reference),tool_name,abbreviation Jaccard,12.0,20,60.0,,,,,0.568,0.808,0.451,12.0
+development | after filter (applied to pipeline and reference),tool_type,category,12.0,20,60.0,0.468,"(0.221, 0.712)",0.531,"(0.26, 0.762)",,0.505,0.308,1.0
+development | after filter (applied to pipeline and reference),clinical_setting,semantic similarity,,0,,,,,,,0.494,0.331,5.0
+development | after filter (applied to pipeline and reference),demographics_summary,semantic similarity,,0,,,,,,,0.584,0.397,11.0
+development | after filter (applied to pipeline and reference),location,country-set Jaccard,15.0,20,75.0,,,,,0.81,0.628,0.347,8.0
+development | after filter (applied to pipeline and reference),duration_value,months (within 10% or 1 month),5.0,20,25.0,,,,,,,,
+development | after filter (applied to pipeline and reference),duration_text,semantic similarity,,0,,,,,,,0.374,0.286,4.0
+development | after filter (applied to pipeline and reference),population_size,integer N (within 5%),10.0,14,71.4,,,,,,,,
+development | after filter (applied to pipeline and reference),population_text,semantic similarity,,0,,,,,,,0.489,0.277,9.0
+development | after filter (applied to pipeline and reference),medical_conditions,semantic similarity,,0,,,,,,,0.474,0.371,4.0
+development | after filter (applied to pipeline and reference),outcome_summary,semantic similarity,,0,,,,,,,0.696,0.416,16.0

@@ -28,6 +28,24 @@ OUT_FILE2 = f"{OUT_DIR}/Additional_file_2_LOINC_Candidate_Ranking.xlsx"
 OUT_CSV_DIR = f"{OUT_DIR}/Additional_files_CSV"
 
 
+RUN_COL = "Pipeline run | instrument filter"
+FILTER_LABELS = {
+    "gold | filtered (registry applied to both sides)": "development | after filter (applied to pipeline and reference)",
+    "gold | raw (original reference)": "development | before filter",
+}
+
+
+def relabel(df):
+    """Reader-facing labels for the 'variant' column: '<run> | filtered/raw' -> '<run> | after/before filter'."""
+    def one(v):
+        if v in FILTER_LABELS:
+            return FILTER_LABELS[v]
+        run, _, f = v.partition(" | ")
+        return f"{run} | " + {"filtered": "after filter", "raw": "before filter"}[f]
+    df["variant"] = df["variant"].map(one)
+    return df
+
+
 def write_csv(df: pd.DataFrame, name: str) -> None:
     import os
     os.makedirs(OUT_CSV_DIR, exist_ok=True)
@@ -293,23 +311,23 @@ def build_additional_file_4():
         "annotator_B": "Annotator B", "basis": "Basis", "recommendation_source": "Recommendation source",
         "resolution": "Resolution", "final_value": "Final value", "decided_by": "Decided by",
         "date": "Date", "adjudicator_note": "Adjudicator note"})
-    acc = pd.read_csv(f"{SUPP}/heldout_eval_field_accuracy.csv")
+    acc = relabel(pd.read_csv(f"{SUPP}/heldout_eval_field_accuracy.csv"))
     acc = acc[[c for c in ["variant"] + list(SUMMARY_COLS) if c in acc.columns]].rename(
-        columns={"variant": "Pipeline output | scoring", **SUMMARY_COLS})
-    cond = pd.read_csv(f"{SUPP}/heldout_eval_field_accuracy_conditional.csv").rename(columns={
-        "variant": "Pipeline output | scoring", "field": "Field",
+        columns={"variant": RUN_COL, **SUMMARY_COLS})
+    cond = relabel(pd.read_csv(f"{SUPP}/heldout_eval_field_accuracy_conditional.csv")).rename(columns={
+        "variant": RUN_COL, "field": "Field",
         "articles_both_yes": "Articles where both identify an instrument", "n_agree": "Articles agreeing",
         "n_compared": "Articles compared", "pct_agree": "% agreement", "semantic_mean": "Mean semantic similarity"})
-    dev = pd.read_csv(f"{SUPP}/heldout_eval_gold_field_accuracy.csv")
+    dev = relabel(pd.read_csv(f"{SUPP}/heldout_eval_gold_field_accuracy.csv"))
     dev = dev[[c for c in ["variant"] + list(SUMMARY_COLS) if c in dev.columns]].rename(
-        columns={"variant": "Development set | scoring", **SUMMARY_COLS})
-    conf = pd.read_csv(f"{SUPP}/heldout_eval_studies_tool_confusion.csv").rename(columns={
-        "variant": "Pipeline output | scoring", "subset": "Articles", "n": "n", "tp": "True positive",
+        columns={"variant": "Development set | instrument filter", **SUMMARY_COLS})
+    conf = relabel(pd.read_csv(f"{SUPP}/heldout_eval_studies_tool_confusion.csv")).rename(columns={
+        "variant": RUN_COL, "subset": "Articles", "n": "n", "tp": "True positive",
         "fn": "False negative", "fp": "False positive", "tn": "True negative", "accuracy": "Accuracy",
         "sensitivity": "Sensitivity", "specificity": "Specificity"})
-    stab = pd.read_csv(f"{SUPP}/heldout_eval_stability.csv")
+    stab = relabel(pd.read_csv(f"{SUPP}/heldout_eval_stability.csv"))
     stab = stab[[c for c in ["variant"] + list(SUMMARY_COLS) if c in stab.columns]].rename(
-        columns={"variant": "Comparison | scoring", **SUMMARY_COLS})
+        columns={"variant": "Comparison | instrument filter", **SUMMARY_COLS})
     tools = pd.read_csv(f"{SUPP}/heldout_eval_tool_extraction.csv").rename(columns={
         "run": "Pipeline run", "doc_id": "Article", "extracted_tool": "Extracted tool",
         "registry_instrument": "Registry instrument (if in scope)", "in_scope": "In scope",
@@ -326,10 +344,12 @@ def build_additional_file_4():
         ("Reference", "Annotated independently by Held-out Annotators A (BG) and B (CH); disagreements "
                       "adjudicated by KSa, who reviewed AI-prepared, page-quoted evidence and recommendations "
                       "and made every decision (sheet Adjudication Log)."),
-        ("Pipeline output | scoring", "'rerun' = the pipeline rerun on the 30 PDFs for this evaluation; "
-                                      "'original' = the same articles' outputs from the original corpus run. "
-                                      "'filtered' = after the instrument filter (the published method); "
-                                      "'raw' = extraction as is."),
+        (RUN_COL, "Before the '|', which pipeline run is compared with the reference: 'rerun' = the "
+                  "pipeline rerun on the 30 PDFs for this evaluation; 'original' = the same articles' "
+                  "outputs from the original corpus run. After the '|': 'after filter' = only tools in the "
+                  "instrument registry count (the published method, used for the manuscript's figures); "
+                  "'before filter' = the extraction as produced, before the instrument filter. On the "
+                  "development set, 'after filter' applies the filter to both the pipeline and the reference."),
         ("Field Agreement", "Agreement of the pipeline with the adjudicated reference, by field (same methods "
                             "as Additional file 3)."),
         ("Field Agreement Both Yes", "Restricted to articles that both the reference and the pipeline identify "

@@ -1,45 +1,45 @@
-﻿Pipeline output | scoring,Field,Articles where both identify an instrument,Articles agreeing,Articles compared,% agreement,Mean semantic similarity
-rerun | filtered,tool_name,14,10.0,14.0,71.4,0.752
-rerun | filtered,tool_type,14,11.0,14.0,78.6,0.362
-rerun | filtered,clinical_setting,14,,,,0.454
-rerun | filtered,demographics_summary,14,,,,0.733
-rerun | filtered,location,14,13.0,14.0,92.9,0.6
-rerun | filtered,duration_value,14,9.0,14.0,64.3,
-rerun | filtered,duration_text,14,,,,0.403
-rerun | filtered,population_size,14,13.0,14.0,92.9,
-rerun | filtered,population_text,14,,,,0.666
-rerun | filtered,medical_conditions,14,,,,0.705
-rerun | filtered,outcome_summary,14,,,,0.698
-rerun | raw,tool_name,17,10.0,17.0,58.8,0.659
-rerun | raw,tool_type,17,12.0,17.0,70.6,0.339
-rerun | raw,clinical_setting,17,,,,0.43
-rerun | raw,demographics_summary,17,,,,0.746
-rerun | raw,location,17,15.0,17.0,88.2,0.604
-rerun | raw,duration_value,17,12.0,17.0,70.6,
-rerun | raw,duration_text,17,,,,0.418
-rerun | raw,population_size,17,15.0,16.0,93.8,
-rerun | raw,population_text,17,,,,0.679
-rerun | raw,medical_conditions,17,,,,0.682
-rerun | raw,outcome_summary,17,,,,0.697
-original | filtered,tool_name,14,10.0,14.0,71.4,0.757
-original | filtered,tool_type,14,12.0,14.0,85.7,0.379
-original | filtered,clinical_setting,14,,,,0.463
-original | filtered,demographics_summary,14,,,,0.654
-original | filtered,location,14,11.0,14.0,78.6,0.537
-original | filtered,duration_value,14,4.0,14.0,28.6,
-original | filtered,duration_text,14,,,,0.368
-original | filtered,population_size,14,12.0,14.0,85.7,
-original | filtered,population_text,14,,,,0.617
-original | filtered,medical_conditions,14,,,,0.597
-original | filtered,outcome_summary,14,,,,0.728
-original | raw,tool_name,16,10.0,16.0,62.5,0.685
-original | raw,tool_type,16,12.0,16.0,75.0,0.348
-original | raw,clinical_setting,16,,,,0.465
-original | raw,demographics_summary,16,,,,0.662
-original | raw,location,16,12.0,16.0,75.0,0.507
-original | raw,duration_value,16,5.0,16.0,31.2,
-original | raw,duration_text,16,,,,0.364
-original | raw,population_size,16,14.0,16.0,87.5,
-original | raw,population_text,16,,,,0.613
-original | raw,medical_conditions,16,,,,0.607
-original | raw,outcome_summary,16,,,,0.7
+﻿Pipeline run | instrument filter,Field,Articles where both identify an instrument,Articles agreeing,Articles compared,% agreement,Mean semantic similarity
+rerun | after filter,tool_name,14,10.0,14.0,71.4,0.752
+rerun | after filter,tool_type,14,11.0,14.0,78.6,0.362
+rerun | after filter,clinical_setting,14,,,,0.454
+rerun | after filter,demographics_summary,14,,,,0.733
+rerun | after filter,location,14,13.0,14.0,92.9,0.6
+rerun | after filter,duration_value,14,9.0,14.0,64.3,
+rerun | after filter,duration_text,14,,,,0.403
+rerun | after filter,population_size,14,13.0,14.0,92.9,
+rerun | after filter,population_text,14,,,,0.666
+rerun | after filter,medical_conditions,14,,,,0.705
+rerun | after filter,outcome_summary,14,,,,0.698
+rerun | before filter,tool_name,17,10.0,17.0,58.8,0.659
+rerun | before filter,tool_type,17,12.0,17.0,70.6,0.339
+rerun | before filter,clinical_setting,17,,,,0.43
+rerun | before filter,demographics_summary,17,,,,0.746
+rerun | before filter,location,17,15.0,17.0,88.2,0.604
+rerun | before filter,duration_value,17,12.0,17.0,70.6,
+rerun | before filter,duration_text,17,,,,0.418
+rerun | before filter,population_size,17,15.0,16.0,93.8,
+rerun | before filter,population_text,17,,,,0.679
+rerun | before filter,medical_conditions,17,,,,0.682
+rerun | before filter,outcome_summary,17,,,,0.697
+original | after filter,tool_name,14,10.0,14.0,71.4,0.757
+original | after filter,tool_type,14,12.0,14.0,85.7,0.379
+original | after filter,clinical_setting,14,,,,0.463
+original | after filter,demographics_summary,14,,,,0.654
+original | after filter,location,14,11.0,14.0,78.6,0.537
+original | after filter,duration_value,14,4.0,14.0,28.6,
+original | after filter,duration_text,14,,,,0.368
+original | after filter,population_size,14,12.0,14.0,85.7,
+original | after filter,population_text,14,,,,0.617
+original | after filter,medical_conditions,14,,,,0.597
+original | after filter,outcome_summary,14,,,,0.728
+original | before filter,tool_name,16,10.0,16.0,62.5,0.685
+original | before filter,tool_type,16,12.0,16.0,75.0,0.348
+original | before filter,clinical_setting,16,,,,0.465
+original | before filter,demographics_summary,16,,,,0.662
+original | before filter,location,16,12.0,16.0,75.0,0.507
+original | before filter,duration_value,16,5.0,16.0,31.2,
+original | before filter,duration_text,16,,,,0.364
+original | before filter,population_size,16,14.0,16.0,87.5,
+original | before filter,population_text,16,,,,0.613
+original | before filter,medical_conditions,16,,,,0.607
+original | before filter,outcome_summary,16,,,,0.7

@@ -21,6 +21,8 @@ PUBLIC = "data/outputs"
 
 
 def copy(src, dst):
+    if os.path.exists(dst) and os.path.samefile(src, dst):  # taxonomy already read from data/inputs
+        return
     os.makedirs(os.path.dirname(dst), exist_ok=True)
     shutil.copy2(src, dst)
 
