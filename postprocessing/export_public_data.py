@@ -37,6 +37,8 @@ def main():
                          ("Additional_file_[1-5]_*.xlsx", ""),
                          ("Figure1_pipeline_diagram.png", "")]:
         for src in glob.glob(f"{PRIVATE_REV}/{pattern}"):
+            if "Tool_List" in src:  # superseded working file, not part of the submission
+                continue
             copy(src, os.path.join(PUBLIC, sub, os.path.basename(src)))
             n += 1
     print(f"Exported {n} output files to {PUBLIC}/ and the taxonomy to data/inputs/")

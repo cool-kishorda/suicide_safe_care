@@ -66,7 +66,8 @@ FOCUS_CANDIDATES = [
     "Suicidal Behaviors Questionnaire-Revised (SBQ-R)", "Beck Suicide Intent Scale (SIS)",
     "Suicidal Ideation Attributes Scale (SIDAS)", "Hamilton Depression Rating Scale (HDRS)",
     "Suicide Crisis Inventory-2", "SAD PERSONS Scale (SPS)",
-    "Depressive Symptom Inventory-Suicidality Subscale",
+    "Depressive Symptom Inventory-Suicidality Subscale (DSI-SS)",
+    "Self-rating Idea of Suicide Scale (SIOSS)", "Ask Suicide-Screening Questions (ASQ)",
 ]
 
 
@@ -91,14 +92,16 @@ def tie_ranks(scores: np.ndarray) -> np.ndarray:
 
 
 def main():
-    df = pd.read_csv(RANKING).sort_values("rank").reset_index(drop=True)
+    # The ranking file lists tied composites alphabetically under a shared rank; keep that order.
+    df = pd.read_csv(RANKING).sort_values("rank", kind="stable").reset_index(drop=True)
     P = percentiles(df)
 
     # 1. Base must reproduce the published ranking.
     base_score = P.mean(axis=1)
     assert np.allclose(base_score, df["composite_score"].to_numpy(), atol=1e-9), "composite mismatch"
     base_rank = ranks_from_scores(base_score)
-    assert (base_rank == df["rank"].to_numpy()).all(), "rank mismatch"
+    assert (base_rank == np.arange(1, len(df) + 1)).all(), "rank mismatch"
+    assert (rankdata(-np.round(base_score, 12), method="min").astype(int) == df["rank"].to_numpy()).all()
 
     base_tie = tie_ranks(base_score)
     names = df["canonical_tool_name"].tolist()
@@ -219,7 +222,7 @@ def _write_summary(scen, rand, sp, kt, ret, pct_sbqr, pct_all15, R, verified, na
         "## Method",
         "The published ranking averages six criteria (frequency, geographic breadth, setting "
         "breadth, population coverage, condition breadth, suicide-specificity), each "
-        "percentile-ranked across the 151 instruments, with equal weights. We re-ranked the "
+        "percentile-ranked across the 153 instruments, with equal weights. We re-ranked the "
         "instruments (a) dropping each criterion in turn, (b) under four alternative weightings "
         "with stated rationales, and (c) under 10,000 random weightings drawn uniformly over all "
         "possible splits of importance (Dirichlet(1,...,1), seed 20261127), and compared each "

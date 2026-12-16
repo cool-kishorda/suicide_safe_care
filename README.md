@@ -6,7 +6,7 @@ Making, under review).
 
 A retrieval-augmented generation (RAG) pipeline extracts 12 structured fields from each of
 769 open-access PubMed Central articles. Extracted tool names are resolved to canonical
-instruments and filtered through an expert-classified registry of 151 suicide screening and
+instruments and filtered through an expert-classified registry of 153 suicide screening and
 assessment instruments. The instruments are then ranked as candidates for LOINC
 standardization.
 
@@ -121,7 +121,7 @@ python main.py --evaluate --reference gold_data/gold_examples_annotator1_revised
 | `test_results/Done/` | Pipeline outputs for the 769-article corpus (one CSV per article-tool pair, or per article without a tool) |
 | `gold_data/` | Development set: Annotator 1 (`gold_examples_annotator1.json`, the consensus of two experts; `_revised.json` with two confirmed corrections; `gold_examples.json` is an alias of the original kept for existing links), Annotator 2 (`gold_examples_annotator2*.json`), workbooks, `gold_adjudication_log.csv`, and the annotation guide given to Annotator 2 (`Annotation_Guide_development_set.docx`) |
 | `gold_data/heldout/` | Held-out set: sample and sampling frame, Annotators A and B (JSON and workbooks), adjudicated reference, adjudication log, the recommendations prepared for the adjudicator, and the annotation guide given to Annotators A and B (`Annotation_Guide_heldout_set.docx`; it adds a definition of what counts as an instrument) |
-| `data/registry/` | The frozen instrument registry (151 instruments), the change record for all 194 extracted tools, and metadata |
+| `data/registry/` | The frozen instrument registry (153 instruments), the change record for all 196 extracted tools, and metadata |
 | `data/inputs/` | The expert-reviewed tool taxonomy that tool-name resolution starts from |
 | `data/corpus/` | Corpus article list: PMCID, DOI or title for every PDF, and how it was resolved (`resolve_pmcids.py`) |
 | `data/outputs/` | All analysis outputs and the Additional files |

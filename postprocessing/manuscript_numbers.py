@@ -32,7 +32,7 @@ STALE = ["194", "610", "414", "119 suicide-specific", "75 comprehensive", "39%",
          "166", "574", "393", "152", "559", "386", "rank 7)"]
 
 TOOLS = {  # short keys for tools the text names by rank
-    "CSSRS": "Columbia Suicide Severity Rating Scale (C-SSRS) Screen version",
+    "CSSRS": "Columbia-Suicide Severity Rating Scale (C-SSRS)",
     "BSS": "Beck Scale for Suicide Ideation (BSS)",
     "ASQ": "Ask Suicide-Screening Questions (ASQ)",
     "SBQR": "Suicidal Behaviors Questionnaire-Revised (SBQ-R)",
@@ -48,7 +48,7 @@ TOOLS = {  # short keys for tools the text names by rank
     "SIDAS": "Suicidal Ideation Attributes Scale (SIDAS)",
     "HDRS": "Hamilton Depression Rating Scale (HDRS)",
     "SIBAT": "Suicide Ideation and Behavior Assessment Tool (SIBAT)",
-    "DSISS": "Depressive Symptom Inventory-Suicidality Subscale",
+    "DSISS": "Depressive Symptom Inventory-Suicidality Subscale (DSI-SS)",
 }
 
 DISPLAY = {  # how the text names a tool at first mention in a list
@@ -58,7 +58,7 @@ DISPLAY = {  # how the text names a tool at first mention in a list
     "HDRS": "the Hamilton Depression Rating Scale",
     "SCI2": "the Suicide Crisis Inventory-2",
     "SPS": "the SAD PERSONS Scale",
-    "DSISS": "the Depressive Symptom Inventory-Suicidality Subscale",
+    "DSISS": "the Depressive Symptom Inventory-Suicidality Subscale (DSI-SS)",
 }
 ABBR = {"SBQR": "SBQ-R", "SIS": "Beck Suicide Intent Scale", "SIDAS": "SIDAS", "HDRS": "HDRS"}
 
@@ -244,7 +244,66 @@ def load() -> dict:
     N["queries_total"] = fmt(A * QUERY_VARIANTS_PER_ARTICLE)
 
     N.update(evaluation_numbers(int(A), g))
+    N.update(revision_v2_numbers(g))
     return N
+
+
+def revision_v2_numbers(g) -> dict:
+    """Numbers added for the second pass of Revision 1 (2026-12-07)."""
+    import json
+    V = {}
+    # Where the articles with a named tool go: named tool -> suicide-related tool -> instrument.
+    allj = pd.read_csv(f"{SUPP}/tool_kpi_joined_all_tools.csv")
+    filt = pd.read_csv(f"{SUPP}/tool_kpi_joined.csv")
+    d = pd.read_csv(DESCRIPTIVES)
+    v = {r.metric: float(r.value) for r in d.itertuples() if _isnum(r.value)}
+    named = int(v["articles_one_tool"] + v["articles_two_plus_tools"])
+    before = allj.doc_id.nunique()
+    V["articles_named_tool"] = fmt(named)
+    V["articles_suicide_related"] = fmt(before)
+    V["articles_no_suicide_related"] = fmt(named - before)
+    assert before - filt.doc_id.nunique() == v["articles_lost_all_tools_to_scope_filter"]
+
+    # C-SSRS: how the main entry's records split between unqualified and screener mentions.
+    raw_map = json.load(open(f"{SUPP}/raw_to_canonical.json", encoding="utf-8"))
+    main_cssrs = "Columbia-Suicide Severity Rating Scale (C-SSRS)"  # base entry (split restored)
+    n_main = n_screen = 0
+    for f in glob.glob("test_results/Done/Batch-*/*.csv"):
+        if "no_tool_results" in f:
+            continue
+        dd = pd.read_csv(f)
+        name = str(dict(zip(dd["question"], dd["answer"])).get("tool_name", "")).strip()
+        if raw_map.get(name) == main_cssrs:
+            n_main += 1
+            n_screen += "screen" in name.lower()
+    V["cssrs_main_records"] = fmt(n_main)
+    V["cssrs_unqualified"] = fmt(n_main - n_screen)
+    V["cssrs_screener"] = word(n_screen)
+
+    # Ranking: ties, review articles, licensing.
+    r = pd.read_csv(RANKING)
+    V["tied_composite_instruments"] = fmt(r["rank"].duplicated(keep=False).sum())
+    V["first_tied_rank"] = int(r[r["rank"].duplicated(keep=False)]["rank"].min())
+    rv = pd.read_csv(f"{SUPP}/ranking_review_sensitivity.csv").set_index("canonical_tool_name")
+    rs = pd.read_csv(f"{SUPP}/ranking_review_sensitivity_summary.csv").set_index("scenario")
+    V["review_records"] = fmt(rs.loc["primary_study_countries", "review_records"])
+    V["review_articles"] = fmt(rs.loc["primary_study_countries", "review_articles"])
+    V["rev_geo_spearman"] = f"{rs.loc['primary_study_countries', 'spearman_vs_published']:.2f}"
+    V["rev_geo_top15"] = int(rs.loc["primary_study_countries", "published_top15_retained"])
+    V["rev_excl_spearman"] = f"{rs.loc['exclude_review_records', 'spearman_vs_published']:.2f}"
+    V["rev_excl_top15"] = int(rs.loc["exclude_review_records", "published_top15_retained"])
+    V["rev_geo_rank"] = {k: int(rv.loc[n, "rank_primary_study_countries"]) for k, n in TOOLS.items() if n in rv.index}
+    V["rev_excl_rank"] = {k: int(rv.loc[n, "rank_excluding_review_records"]) for k, n in TOOLS.items() if n in rv.index}
+    V["countries_all"] = {k: int(rv.loc[n, "countries_all_records"]) for k, n in TOOLS.items() if n in rv.index}
+    V["countries_primary"] = {k: int(rv.loc[n, "countries_primary_studies_only"]) for k, n in TOOLS.items() if n in rv.index}
+    V["records_by_tool"] = {k: int(rv.loc[n, "records"]) for k, n in TOOLS.items() if n in rv.index}
+
+    # Development-set RAGAS composition: answer rows per output record.
+    V["gold_output_records"] = fmt((g.user_input == "studies_tool").sum())
+    V["gold_desc_rows"] = fmt((~g.user_input.isin(ATOMIC)).sum())
+    V["gold_studies_cr_zero"] = f"{100 * (g[g.user_input == 'studies_tool'].context_recall == 0).mean():.0f}%"
+    V["gold_duration_cr_zero"] = f"{100 * (g[g.user_input == 'duration_value'].context_recall == 0).mean():.0f}%"
+    return V
 
 
 FIELDS = ["studies_tool", "tool_name", "tool_type", "clinical_setting", "demographics_summary",
@@ -472,7 +531,10 @@ def check_stale(docx_path: str, N: dict) -> list:
 
     def found(s):  # whole numbers only: '194' must not match '194,604'
         if _re.fullmatch(r"[\d,]+", s):
-            return _re.search(rf"(?<![\d,.]){_re.escape(s)}(?![\d]|,\d)", checked) is not None
+            # numbers reused with a new meaning are allowed in that one phrase only
+            ok = {"152": " unqualified"}.get(s)
+            tail = rf"(?!{_re.escape(ok)})" if ok else ""
+            return _re.search(rf"(?<![\d,.]){_re.escape(s)}(?![\d]|,\d){tail}", checked) is not None
         return s in checked
     problems = [f"stale number: {s!r}" for s in STALE if found(s)]
     # tools already in LOINC must not be described as candidates / absent from LOINC

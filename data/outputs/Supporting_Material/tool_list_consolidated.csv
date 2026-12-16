@@ -1,5 +1,5 @@
 canonical_tool_name,scope,frequency
-Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,suicide-specific,158
+Columbia-Suicide Severity Rating Scale (C-SSRS),suicide-specific,153
 Ask Suicide-Screening Questions (ASQ),suicide-specific,46
 Patient Health Questionnaire-9 (PHQ-9),comprehensive mental health tool (suicide-related item/subscale),36
 Beck Scale for Suicide Ideation (BSS),suicide-specific,34
@@ -12,8 +12,9 @@ Beck Depression Inventory (BDI),comprehensive mental health tool (suicide-relate
 Computerized Adaptive Screen for Suicidal Youth (CASSY),suicide-specific,6
 Suicidal Ideation Attributes Scale (SIDAS),suicide-specific,6
 Suicide Crisis Inventory-2,suicide-specific,6
+Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,suicide-specific,5
 Concise Health Risk Tracking Self-Report (CHRT-SR),suicide-specific,5
-Depressive Symptom Inventory-Suicidality Subscale,comprehensive mental health tool (suicide-related item/subscale),5
+Depressive Symptom Inventory-Suicidality Subscale (DSI-SS),comprehensive mental health tool (suicide-related item/subscale),5
 SAD PERSONS Scale (SPS),suicide-specific,5
 Beck Depression Inventory (BDI-II),comprehensive mental health tool (suicide-related item/subscale),4
 Edinburgh Postnatal Depression Scale (EPDS),comprehensive mental health tool (suicide-related item/subscale),4
@@ -29,6 +30,7 @@ Behavioral Health Screen (BHS),comprehensive mental health tool (suicide-related
 HAMD-3 (Hamilton Depression rating scale),comprehensive mental health tool (suicide-related item/subscale),3
 "Home, Education, Activities/peers, Drugs/alcohol, Suicidality, Emotions/behaviour, Discharge resources tool (HEADS-ED)",comprehensive mental health tool (suicide-related item/subscale),3
 Massachusetts Youth Screening Instrument – 2nd Version (MAYSI-2),comprehensive mental health tool (suicide-related item/subscale),3
+Minnesota Multiphasic Personality Inventory (MMPI-3),comprehensive mental health tool (suicide-related item/subscale),3
 Nurses Global Assessment of Suicide Risk (NGASR),suicide-specific,3
 Patient Health Questionnaire for adolescents (PHQ-A),comprehensive mental health tool (suicide-related item/subscale),3
 Positive and Negative Suicide Ideation Inventory (PANSI),suicide-specific,3
@@ -40,12 +42,12 @@ Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS),
 Depression Scale of the Center for Epidemiological Studies (CES-D),comprehensive mental health tool (suicide-related item/subscale),2
 Electronic Mental Wellness Tool (E-mwTool),comprehensive mental health tool (suicide-related item/subscale),2
 Mental Health Screening Tool for Suicide Risk (MHS: S),suicide-specific,2
-Minnesota Multiphasic Personality Inventory (MMPI-3),comprehensive mental health tool (suicide-related item/subscale),2
 Multi-Attitude Suicide Tendency Scale (MAST),suicide-specific,2
 Okasha Suicidality Scale,suicide-specific,2
 Oxford Suicide Assessment Tool after Self-harm (OxSATS),suicide-specific,2
 "P4 ( 4‑item suicide‑risk screener assessing past attempts, plan, probability, and protective factors.)",suicide-specific,2
 QIDS-SR16 (QIDS‑SR16 = a 16‑item self‑report depression severity scale covering the 9 DSM symptom domains.),comprehensive mental health tool (suicide-related item/subscale),2
+Reasons for Living - Older Adults,suicide-specific,2
 Reasons for Living inventories,suicide-specific,2
 Risk-Rescue Rating Scale (RRRS),suicide-specific,2
 Self-rated Columbia-Suicide Severity Rating Scale (CSSR),suicide-specific,2
@@ -105,7 +107,6 @@ Plutchik’s Suicide Risk Scale,suicide-specific,1
 Psychiatric Diagnostic Screening Questionnaire (PDSQ),comprehensive mental health tool (suicide-related item/subscale),1
 Quick Inventory of Depressive Symptomatology (QIDS),comprehensive mental health tool (suicide-related item/subscale),1
 "RAPSS (Risk Assessment of People with Suicidal Symptoms, a structured suicide‑risk assessment tool )",suicide-specific,1
-Reasons for Living - Older Adults,suicide-specific,1
 Recurrence of Overdose Suicide Attempt (ROSA) index,suicide-specific,1
 Redeemer's University Suicidality Scale (RUSS),suicide-specific,1
 SS-S (Suicide Screening Tool),suicide-specific,1
@@ -120,6 +121,7 @@ Structured Clinical Interview for DSM-IV (SCID),comprehensive mental health tool
 "Structured Clinical Interview for DSM-IV Axis I Disorders (First et al., 1997)",comprehensive mental health tool (suicide-related item/subscale),1
 Suicidal Dangerousness Scale for Military Soldiers,suicide-specific,1
 Suicidal Ideation Index of the General Health Questionnaire (GHQ-28),comprehensive mental health tool (suicide-related item/subscale),1
+Suicidal Ideation Scale (SIS),suicide-specific,1
 Suicidal Imagery Questionnaire (SIQ),suicide-specific,1
 Suicidal Intrusions Attributes Scale (SINAS),suicide-specific,1
 Suicidal Possibility Scale,suicide-specific,1

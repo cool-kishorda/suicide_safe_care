@@ -61,7 +61,7 @@ def main():
                 reasons.append(f"tier {r.tier_old if isinstance(r.tier_old, str) else 'none'} -> "
                                f"{r.tier_new if isinstance(r.tier_new, str) else 'none'}")
             if not reasons and r.rank_old != r.rank_new:
-                reasons.append("percentiles recomputed over 151 instruments")
+                reasons.append("percentiles recomputed over 153 instruments")
         return "; ".join(reasons)
 
     m["change"] = m.apply(why, axis=1)
@@ -96,8 +96,8 @@ def main():
         f"{int(m.rank_new.notna().sum())} suicide screening/assessment instruments "
         "(domain expert's final registry).",
         "- ASQ is now recorded as in LOINC (115564-7, LOINC 2.83, authors' submission).",
-        "- Three top-15 tools checked for the first time: SIQ-JR (proprietary), "
-        "SAD PERSONS (no open licence found), HDRS (public domain).",
+        "- Three tools checked for the first time (new to the top 15, or just below it): "
+        "SIQ-JR (proprietary), SAD PERSONS (no open licence found), HDRS (public domain).",
         "",
         "## What changed in the results",
         f"- Top 15: {'same membership' if top_old == top_new else 'membership changed'}; "

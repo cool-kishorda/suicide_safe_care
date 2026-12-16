@@ -4,17 +4,17 @@
   "source_file": "Additional_file_3_LOINC_151_Suicide_Tools.xlsx",
   "source_sha256": "3808f28ba748404e92b42e4b9cf26d3e8ad361e16b820a380da267ada4db391b",
   "definition": "Suicide screening and/or assessment instruments (domain expert's final verdict)",
-  "instruments": 151,
-  "records": 558,
+  "instruments": 153,
+  "records": 561,
   "scope_counts": {
-    "suicide-specific": 95,
+    "suicide-specific": 97,
     "comprehensive mental health tool (suicide-related item/subscale)": 56
   },
-  "pipeline_tools": 194,
+  "pipeline_tools": 196,
   "outcomes": {
-    "retained": 146,
+    "retained": 147,
     "removed": 42,
-    "renamed": 5,
+    "renamed": 6,
     "merged": 1
   },
   "removed_records": 52,
@@ -25,5 +25,40 @@
     "removal_reasons_agreed": 11,
     "removal_reasons_changed": 4,
     "names_corrected": 2
-  }
+  },
+  "amendments": [
+    {
+      "date": "2026-12-14",
+      "type": "C-SSRS split restored as in the original submission (151 -> 152 instruments; records unchanged); DSI-SS keeps its originally submitted name",
+      "changes": [
+        {
+          "from": "Columbia Suicide Severity Rating Scale (C-SSRS) Screen version (158)",
+          "to": "Columbia-Suicide Severity Rating Scale (C-SSRS) (153) + Columbia Suicide Severity Rating Scale (C-SSRS) Screen version (5)"
+        },
+        {
+          "from": "Depressive Symptom Inventory-Suicidality Subscale",
+          "to": "Depressive Symptom Inventory-Suicidality Subscale (DSI-SS)"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "type": "Domain expert's review of the 12 tools removed before instrument classification (152 -> 153 instruments; 558 -> 561 records)",
+      "workbook": "Registry_Amendment_Review_VL.xlsx",
+      "added": [
+        "Suicidal Ideation Scale (SIS)"
+      ],
+      "records_reassigned": [
+        {
+          "from": "Suicidal/Death Ideation scale (SUI) (was under Suicidal Ideation Scale)",
+          "to": "Minnesota Multiphasic Personality Inventory (MMPI-3)"
+        },
+        {
+          "from": "SRFL-OA",
+          "to": "Reasons for Living - Older Adults"
+        }
+      ],
+      "removals_confirmed": 10
+    }
+  ]
 }

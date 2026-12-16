@@ -27,6 +27,7 @@ STEPS = [
     ("rank_loinc_candidates", "Composite LOINC-candidate ranking"),
     ("compute_descriptives", "Descriptive results (corpus and analysis set)"),
     ("ranking_sensitivity", "Ranking sensitivity to criteria and weights"),
+    ("ranking_review_sensitivity", "Ranking sensitivity to review articles"),
     ("gold_agreement", "Inter-rater reliability, development set"),
     ("heldout_agreement", "Inter-rater reliability, held-out set"),
     ("heldout_evaluation", "Pipeline vs reference: field accuracy, stability, instrument extraction"),

@@ -1,0 +1,20 @@
+original_submission_tool_name,records,outcome,reason
+Clinician Administered Nonsuicidal Self-Injury Disorder Index (CANDI),1,removed before instrument classification,"Non-suicidal self-injury measure (removal confirmed by the domain expert, 2026-12-14)"
+Commanders Service Member Safety Risk Assessment scale,1,removed before instrument classification,"Broad psychosocial screen; suicide risk not a defined item/subscale (removal confirmed by the domain expert, 2026-12-14)"
+Larysuicide,1,removed before instrument classification,"Data query/decision-support/detection system (risk-prediction model) (removal confirmed by the domain expert, 2026-12-14)"
+Lifeline's Pre-Chat Survey (PCS),1,removed before instrument classification,"Crisis-line intake survey, not a named validated instrument (removal confirmed by the domain expert, 2026-12-14)"
+Piotrowski suicidal protocol,1,removed before instrument classification,"Not a stand-alone instrument (signs scored from Rorschach responses) (removal confirmed by the domain expert, 2026-12-14)"
+Schedule of Attitudes toward Hastened Death (SAHD),1,removed before instrument classification,"Desire-to-die measure in serious illness, not a suicide-risk measure (removal confirmed by the domain expert, 2026-12-14)"
+School Suicide Policy Evaluation Tool (SSPET),1,removed before instrument classification,"Framework/Program/Protocol/Toolkit (evaluates school policies) (removal confirmed by the domain expert, 2026-12-14)"
+Skills based Training on Risk Management (STORM),1,removed before instrument classification,"Clinician/gatekeeper competency or training-outcome measure (removal confirmed by the domain expert, 2026-12-14)"
+Suicide Prevention Pathway (SPP) audit tool,1,removed before instrument classification,"Framework/Program/Protocol/Toolkit (care-pathway audit) (removal confirmed by the domain expert, 2026-12-14)"
+The Tool for Evaluating Media Portrayals of Suicide (TEMPOS),1,removed before instrument classification,"Not an individual-level measure (evaluates media articles) (removal confirmed by the domain expert, 2026-12-14)"
+Suicidal Ideation Scale (SIS),1,one record reassigned to Minnesota Multiphasic Personality Inventory (MMPI-3),"Removed in the authors' review as the same instrument as the Beck Suicide Intent Scale; the domain expert (2026-12-14) found it is a different, suicide-specific instrument and kept it. Of its two records, one was the MMPI-3 Suicidal/Death Ideation (SUI) scale and is counted under MMPI-3."
+"Suicidal Intent Scale (Beck et al., 1974)",1,merged into Beck Suicide Intent Scale (SIS),Same instrument under a citation-style name
+13-item Suicidal Ideation Sub-Scale (C-SIS),1,merged into Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS),Same subscale of the C-SSRS
+Suicidal Ideation Questionnaire-Junior,1,merged into SIQ-JR (Suicide Ideation Questionnaire-Junior),Same instrument
+Stanley Brown Safety Plan,1,merged into Safety Planning Intervention (SPI),Same intervention
+Suicide Behaviors Questionnaire-Autism Spectrum Conditions (SBQ-ASC),1,merged into Suicidal Behaviours Questionnaire (SBQ-ASC),Same instrument (name was stored with a character-encoding error)
+SRFL-OA,1,merged into Reasons for Living - Older Adults,"Shortened Chinese version of the Reasons for Living - Older Adults scale (domain expert, 2026-12-14)"
+Brief Adolescent Depression Screen (BADS),1,added,Coded 'Unclear' and excluded in the original submission; included for instrument classification
+Chem-Sex Inventory (CSI),1,added,Coded 'Unclear' and excluded in the original submission; included for instrument classification

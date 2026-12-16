@@ -36,8 +36,9 @@ Chinese language Suicide Screening Questionnaire-Observer Rating (CL-SSQ-OR),1,1
 Clinician Administered Nonsuicidal Self-Injury Disorder Index (CANDI),1,1,True
 Collaborative Assessment of Suicide Events (CASE)—Shawn Shea Model,1,1,True
 Columbia Suicide Severity Rating Scale  Clinical Practice Screener (C-SSRS screener),1,1,True
-Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,160,158,False
+Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,4,5,False
 Columbia Suicide Severity Rating Scale-Lifetime version (C-SSRS),1,1,True
+Columbia-Suicide Severity Rating Scale (C-SSRS),156,153,False
 Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS),2,2,True
 Columbia-Suicide Severity Rating Scale-Children Baseline Screening (C-SSRS),1,1,True
 Commanders Service Member Safety Risk Assessment scale,1,1,True
@@ -109,7 +110,7 @@ Mental Pain Questionnaire (OMMP),1,1,True
 Mental Wellness Tool-13 (mwTool-13),1,1,True
 Mini International Neuropsychiatric Interview (MINI),7,8,False
 Mini-International Neuropsychiatric Interview (MINI) suicidality module,1,1,True
-Minnesota Multiphasic Personality Inventory (MMPI-3),1,2,False
+Minnesota Multiphasic Personality Inventory (MMPI-3),1,3,False
 Minnesota Multiphasic Personality Inventory Scale (4 questions),1,0,False
 Minnesota Multiphasic Personality Inventory-2 (MMPI-2),1,1,True
 Minnesota Multiphasic Personality Inventory—Adolescent (MMPI-A),1,1,True
@@ -159,7 +160,7 @@ Quality of Life Scale (QOLS-6),1,1,True
 Quick Inventory of Depressive Symptomatology (QIDS),2,1,False
 Quick Screening Tool (QST),1,1,True
 "RAPSS (Risk Assessment of People with Suicidal Symptoms, a structured suicide‑risk assessment tool )",1,1,True
-Reasons for Living - Older Adults,1,1,True
+Reasons for Living - Older Adults,2,2,True
 Reasons for Living inventories,2,2,True
 Recurrence of Overdose Suicide Attempt (ROSA) index,1,1,True
 Redeemer's University Suicidality Scale (RUSS),1,1,True
@@ -171,7 +172,6 @@ SAD PERSONS Scale (SPS),4,4,True
 SCID,1,1,True
 SENTIA-Brief,1,1,True
 SIQ-JR (Suicide Ideation Questionnaire-Junior),4,4,True
-SRFL-OA,1,1,True
 SS-S (Suicide Screening Tool),1,1,True
 STOP Suicidality Assessment Scale (STOP-SAS),1,1,True
 Safety Planning Intervention (SPI),4,4,True
@@ -203,7 +203,7 @@ Suicidal Dangerousness Scale for Military Soldiers,1,1,True
 Suicidal Ideation Attributes Scale (SIDAS),6,6,True
 Suicidal Ideation Index of the General Health Questionnaire (GHQ-28),1,1,True
 Suicidal Ideation Questionnaire (SIQ),4,4,True
-Suicidal Ideation Scale (SIS),3,2,False
+Suicidal Ideation Scale (SIS),3,1,False
 Suicidal Imagery Questionnaire (SIQ),1,1,True
 Suicidal Intrusions Attributes Scale (SINAS),1,1,True
 Suicidal Possibility Scale,1,1,True

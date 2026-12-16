@@ -1,7 +1,9 @@
 """Freeze the domain expert's final instrument registry (roadmap items A2 + A3).
 
 Inputs
-  - The expert's final list: 151 suicide screening/assessment instruments
+  - The expert's final list: 151 suicide screening/assessment instruments (153 after the
+    2026-12-14 amendment: C-SSRS split restored, plus the expert's review of the tools
+    removed before classification)
     (Additional_file_3_LOINC_151_Suicide_Tools.xlsx, received 2026-11-27).
   - The expert's earlier v1 classification of all 194 pipeline tools; this
     supplies the removal category and reason for the non-instruments.
@@ -126,8 +128,51 @@ def expert_category(tool):
     return None
 
 
+# Amendment after sign-off (Revision 1, 2026-12-14).
+#  - C-SSRS split restored, as in the original submission. The expert's final list holds one
+#    C-SSRS entry of 158 records, because the pipeline had folded the base C-SSRS (153 records)
+#    into its "Screen version" sibling (5 records). The merge is undone: both are kept, as the
+#    original submission reported them. This adds one instrument (152); records are unchanged.
+#  - DSI-SS keeps its originally submitted name ("Inventory"), with its abbreviation added.
+#  - The expert reviewed the 12 tools that an authors' review had removed before instrument
+#    classification (Registry_Amendment_Review_VL.xlsx). One is an instrument and is added
+#    (Suicidal Ideation Scale); two records belong to instruments already in the registry
+#    (MMPI-3 SUI scale -> MMPI-3; SRFL-OA -> Reasons for Living - Older Adults; both resolved
+#    upstream in build_raw_to_canonical_map.py). The other 10 stay removed. 153 instruments.
+AMENDMENT_DATE = "2026-12-14"
+CSSRS_BASE = "Columbia-Suicide Severity Rating Scale (C-SSRS)"
+CSSRS_SCREEN = "Columbia Suicide Severity Rating Scale (C-SSRS) Screen version"
+REVIEW_XLSX = "Registry_Amendment_Review_VL.xlsx"
+ADDED_INSTRUMENTS = {  # name -> (scope, reference)
+    "Suicidal Ideation Scale (SIS)": (
+        "suicide-specific",
+        "Rudd MD. The prevalence of suicidal ideation among college students. Suicide Life "
+        "Threat Behav. 1989;19(2):173-83. (Ten-item suicidal-ideation scale; added on the "
+        "domain expert's review of 2026-12-14.)"),
+}
+# Instruments that gain a record from that review: name -> records before -> after.
+REASSIGNED = {
+    "Minnesota Multiphasic Personality Inventory (MMPI-3)": (2, 3),
+    "Reasons for Living - Older Adults": (1, 2),
+}
+LABEL_CORRECTIONS = {
+    "Depressive Symptom Inventory-Suicidality Subscale":
+        "Depressive Symptom Inventory-Suicidality Subscale (DSI-SS)",
+}
+REFERENCE_CORRECTIONS = {
+    "Depressive Symptom Inventory-Suicidality Subscale (DSI-SS)":
+        "Metalsky GI, Joiner TE Jr. The Hopelessness Depression Symptom Questionnaire. Cognit Ther "
+        "Res. 1997;21(3):359-84; Joiner TE Jr, Pfaff JJ, Acres JG. A brief screening tool for "
+        "suicidal symptoms in adolescents and young adults in general health settings. Behav Res "
+        "Ther. 2002;40(4):471-81. A four-item suicidality subscale of a depression symptom inventory.",
+}
+
+
 def main():
     name_fixes, signoff = load_signoff()
+    name_fixes = {k: LABEL_CORRECTIONS.get(v, v) for k, v in name_fixes.items()}
+    for old, new in LABEL_CORRECTIONS.items():
+        name_fixes.setdefault(old, new)
     final = read_sheet(FINAL_XLSX)
     final = final.rename(columns={
         "Rank (by Frequency)": "rank", "Canonical Tool Name": "canonical_tool_name",
@@ -136,8 +181,34 @@ def main():
     for c in ["canonical_tool_name", "scope", "justification_reference"]:
         final[c] = final[c].astype(str).str.strip()
     final["canonical_tool_name"] = final["canonical_tool_name"].map(lambda n: name_fixes.get(n, n))
+    for name, ref in REFERENCE_CORRECTIONS.items():
+        final.loc[final.canonical_tool_name == name, "justification_reference"] = ref
     final["rank"] = final["rank"].astype(int)
     final["frequency"] = final["frequency"].astype(int)
+    # Undo the C-SSRS merge (see AMENDMENT_DATE above): 158 = 153 base + 5 Screen version.
+    pipe_all = pd.read_csv(PIPELINE_JOIN_ALL).canonical_tool_name.value_counts()
+    n_screen = int(pipe_all.get(CSSRS_SCREEN, 0))
+    i = final.index[final.canonical_tool_name.isin([CSSRS_SCREEN, CSSRS_BASE])]
+    assert len(i) == 1 and final.loc[i[0], "frequency"] == 158 and n_screen == 5, (i, n_screen)
+    screen = final.loc[i[0]].copy()
+    final.loc[i[0], ["canonical_tool_name", "frequency"]] = [CSSRS_BASE, 158 - n_screen]
+    screen["canonical_tool_name"], screen["frequency"] = CSSRS_SCREEN, n_screen
+    final = pd.concat([final, screen.to_frame().T], ignore_index=True)
+    # The expert's review of the pre-classification removals (see AMENDMENT_DATE above).
+    for name, (before, after) in REASSIGNED.items():
+        j = final.index[final.canonical_tool_name == name]
+        assert len(j) == 1 and final.loc[j[0], "frequency"] == before, name
+        assert int(pipe_all.get(name, 0)) == after, (name, pipe_all.get(name))
+        final.loc[j[0], "frequency"] = after
+    for name, (scope, ref) in ADDED_INSTRUMENTS.items():
+        assert name not in set(final.canonical_tool_name)
+        final = pd.concat([final, pd.DataFrame([{
+            "rank": len(final) + 1, "canonical_tool_name": name, "scope": scope,
+            "frequency": int(pipe_all[name]), "justification_reference": ref}])],
+            ignore_index=True)
+    final["frequency"] = final["frequency"].astype(int)
+    final = final.sort_values(["frequency", "rank"], ascending=[False, True]).reset_index(drop=True)
+    final["rank"] = range(1, len(final) + 1)
 
     v1 = read_sheet(V1_XLSX, "Tool List")
     v1_by_key = {key(n): r for n, r in zip(v1["Canonical Tool Name"], v1.to_dict("records"))}
@@ -146,6 +217,7 @@ def main():
             .groupby(["canonical_tool_name", "scope"]).size().reset_index(name="frequency")
             .sort_values(["frequency", "canonical_tool_name"], ascending=[False, True]))
     final_by_key = {key(n): n for n in final["canonical_tool_name"]}
+    final_by_key.update({key(old): new for old, new in LABEL_CORRECTIONS.items()})
     final_scope = dict(zip(final["canonical_tool_name"], final["scope"]))
 
     rows = []
@@ -207,7 +279,7 @@ def main():
     expected = final.set_index("canonical_tool_name").frequency
     bad = rebuilt[rebuilt != expected.reindex(rebuilt.index)]
     assert bad.empty, bad
-    assert len(final) == 151 and final.frequency.sum() == 558
+    assert len(final) == 153 and final.frequency.sum() == 561
     assert sorted(final["rank"]) == list(range(1, len(final) + 1))
     assert (changes.removal_category == "UNSPECIFIED").sum() == 0, \
         changes[changes.removal_category == "UNSPECIFIED"].pipeline_tool_name.tolist()
@@ -239,8 +311,27 @@ def main():
             "workbook": SIGNOFF_XLSX.name,
             "removal_reasons_agreed": sum(d[0] == "Agree" for d in signoff.values()),
             "removal_reasons_changed": sum(d[0] != "Agree" for d in signoff.values()),
-            "names_corrected": len(name_fixes),
+            "names_corrected": len(name_fixes) - len(LABEL_CORRECTIONS),
         },
+        "amendments": [{
+            "date": AMENDMENT_DATE,
+            "type": "C-SSRS split restored as in the original submission (151 -> 152 instruments; "
+                    "records unchanged); DSI-SS keeps its originally submitted name",
+            "changes": [{"from": CSSRS_SCREEN + " (158)",
+                         "to": f"{CSSRS_BASE} (153) + {CSSRS_SCREEN} (5)"}]
+                       + [{"from": a, "to": b} for a, b in LABEL_CORRECTIONS.items()],
+        }, {
+            "date": AMENDMENT_DATE,
+            "type": "Domain expert's review of the 12 tools removed before instrument "
+                    "classification (152 -> 153 instruments; 558 -> 561 records)",
+            "workbook": REVIEW_XLSX,
+            "added": list(ADDED_INSTRUMENTS),
+            "records_reassigned": [
+                {"from": "Suicidal/Death Ideation scale (SUI) (was under Suicidal Ideation Scale)",
+                 "to": "Minnesota Multiphasic Personality Inventory (MMPI-3)"},
+                {"from": "SRFL-OA", "to": "Reasons for Living - Older Adults"}],
+            "removals_confirmed": 10,
+        }],
     }
     (OUT_DIR / f"instrument_registry_{VERSION}.meta.json").write_text(
         json.dumps(meta, indent=2, ensure_ascii=False), encoding="utf-8")

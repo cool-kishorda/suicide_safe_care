@@ -99,8 +99,9 @@ ragas_x = 11.2
 ax.add_patch(FancyBboxPatch((ragas_x - 0.8, 2.0), 1.6, 3.6, boxstyle="round,pad=0.04,rounding_size=0.08",
                              fc="#8a8a8a", ec="#5c5c5c", lw=1.2, zorder=1))
 for i, label in enumerate(["Context\nRecall", "Answer\nRelevancy", "Faithfulness"]):
-    rbox(ragas_x, 4.9 - i * 1.05, 1.3, 0.85, label, fc="#e3e3e3", fontsize=7.5)
-ax.text(ragas_x, 2.25, "RAGAS", fontsize=8, ha="center", color="white", weight="bold")
+    rbox(ragas_x, 5.1 - i * 0.98, 1.3, 0.8, label, fc="#e3e3e3", fontsize=7.5)
+# Label sits in the gray strip below the three metric boxes (it overlapped Faithfulness before)
+ax.text(ragas_x, 2.37, "RAGAS", fontsize=8, ha="center", va="center", color="white", weight="bold")
 arrow((10.2, 3.6), (ragas_x - 0.8, 3.6))
 
 # Output CSVs

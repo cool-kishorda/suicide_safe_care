@@ -1,195 +1,215 @@
 name_old,name_new,rank_old,rank_new,rank_shift,score_old,score_new,tier_old,tier_new,frequency_old,frequency_new,change
-Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,1,1.0,0.0,0.948024054982818,0.946467991169978,,,158,158.0,
-Beck Scale for Suicide Ideation (BSS),Beck Scale for Suicide Ideation (BSS),2,2.0,0.0,0.941151202749141,0.9376379690949226,,,34,34.0,
-Ask Suicide-Screening Questions (ASQ),Ask Suicide-Screening Questions (ASQ),3,3.0,0.0,0.9261168384879728,0.9194260485651214,verified,,46,46.0,tier verified -> none
-Suicidal Behaviors Questionnaire-Revised (SBQ-R),Suicidal Behaviors Questionnaire-Revised (SBQ-R),4,4.0,0.0,0.922680412371134,0.9139072847682118,verified,verified,17,17.0,
-Adult Suicidal Ideation Questionnaire (ASIQ),Adult Suicidal Ideation Questionnaire (ASIQ),5,5.0,0.0,0.8900343642611684,0.8730684326710817,,,7,7.0,
-Beck Suicide Intent Scale (SIS),Beck Suicide Intent Scale (SIS),6,6.0,0.0,0.8655498281786942,0.8537527593818984,verified,verified,8,8.0,
-Patient Health Questionnaire-9 (PHQ-9),Patient Health Questionnaire-9 (PHQ-9),8,7.0,1.0,0.8535223367697595,0.8487858719646799,,,36,36.0,percentiles recomputed over 151 instruments
-Self-rating Idea of Suicide Scale (SIOSS),Self-rating Idea of Suicide Scale (SIOSS),7,8.0,-1.0,0.856958762886598,0.8388520971302428,,,4,4.0,percentiles recomputed over 151 instruments
-Suicide Crisis Inventory-2,Suicide Crisis Inventory-2,9,9.0,0.0,0.847938144329897,0.827262693156733,unresolved,unresolved,6,6.0,
-Computerized Adaptive Screen for Suicidal Youth (CASSY),Computerized Adaptive Screen for Suicidal Youth (CASSY),10,10.0,0.0,0.8440721649484537,0.8261589403973509,,,6,6.0,
-SIQ-JR (Suicide Ideation Questionnaire-Junior),SIQ-JR (Suicide Ideation Questionnaire-Junior),11,11.0,0.0,0.84106529209622,0.8184326710816777,,,4,4.0,
-Mini International Neuropsychiatric Interview (MINI),Mini International Neuropsychiatric Interview (MINI),12,12.0,0.0,0.825171821305842,0.8151214128035319,,,8,8.0,
-SAD PERSONS Scale (SPS),SAD PERSONS Scale (SPS),14,13.0,1.0,0.8131443298969073,0.8134657836644591,,unresolved,4,5.0,frequency 4 -> 5 (merge); tier none -> unresolved
-Suicidal Ideation Attributes Scale (SIDAS),Suicidal Ideation Attributes Scale (SIDAS),13,14.0,-1.0,0.8247422680412372,0.8029801324503311,verified,verified,6,6.0,percentiles recomputed over 151 instruments
-Hamilton Depression Rating Scale (HDRS),Hamilton Depression Rating Scale (HDRS),15,15.0,0.0,0.8088487972508592,0.7991169977924945,,verified,7,7.0,tier none -> verified
-Suicide Ideation and Behavior Assessment Tool (SIBAT),Suicide Ideation and Behavior Assessment Tool (SIBAT),16,16.0,0.0,0.8075601374570446,0.783112582781457,,,4,4.0,
-Beck Depression Inventory (BDI),Beck Depression Inventory (BDI),18,17.0,1.0,0.7860824742268041,0.7709713024282561,,,6,6.0,percentiles recomputed over 151 instruments
-Suicidal Ideation Questionnaire (SIQ),Suicidal Ideation Questionnaire (SIQ),17,18.0,-1.0,0.7899484536082474,0.7676600441501105,,,4,4.0,percentiles recomputed over 151 instruments
-Paykel Suicide Scale (PSS),Paykel Suicide Scale (PSS),19,19.0,0.0,0.7860824742268041,0.7643487858719645,,,4,4.0,
-Self-Harm Behavior Questionnaire (SHBQ),Self-Harm Behavior Questionnaire (SHBQ),20,20.0,0.0,0.7843642611683849,0.7610375275938189,,,3,3.0,
-Suicide Probability Scale (SPS),Suicide Probability Scale (SPS),21,21.0,0.0,0.777061855670103,0.7555187637969093,,,4,4.0,
-Depressive Symptom Inventory-Suicidality Subscale,Depressive Symptom Inventory-Suicidality Subscale,22,22.0,0.0,0.763745704467354,0.7400662251655629,unresolved,unresolved,5,5.0,
-Montgomery Asberg Depression Rating Scale (MADRS),Montgomery Asberg Depression Rating Scale (MADRS),24,23.0,1.0,0.7289518900343643,0.707505518763797,,,4,4.0,percentiles recomputed over 151 instruments
-Edinburgh Postnatal Depression Scale (EPDS),Edinburgh Postnatal Depression Scale (EPDS),26,24.0,2.0,0.7246563573883162,0.7019867549668874,,,4,4.0,percentiles recomputed over 151 instruments
-Positive and Negative Suicide Ideation Inventory (PANSI),Positive and Negative Suicide Ideation Inventory (PANSI),25,25.0,0.0,0.7263745704467354,0.6997792494481235,,,3,3.0,
-Suicidal Behaviours Questionnaire (SBQ-ASC),Suicidal Behaviours Questionnaire (SBQ-ASC),28,26.0,2.0,0.7160652920962199,0.6926048565121411,,,4,4.0,percentiles recomputed over 151 instruments
-HAMD-3 (Hamilton Depression rating scale),HAMD-3 (Hamilton Depression rating scale),29,27.0,2.0,0.7057560137457045,0.6766004415011038,,,3,3.0,percentiles recomputed over 151 instruments
-Beck Depression Inventory (BDI-II),Beck Depression Inventory (BDI-II),31,28.0,3.0,0.6941580756013747,0.673289183222958,,,4,4.0,percentiles recomputed over 151 instruments
-Depression Scale of the Center for Epidemiological Studies (CES-D),Depression Scale of the Center for Epidemiological Studies (CES-D),30,29.0,1.0,0.6980240549828179,0.6721854304635762,,,2,2.0,percentiles recomputed over 151 instruments
-Risk of Suicide Questionnaire (RSQ),Risk of Suicide Questionnaire (RSQ),32,30.0,2.0,0.6877147766323025,0.6644591611479028,,,3,3.0,percentiles recomputed over 151 instruments
-Behavioral Health Screen (BHS),Behavioral Health Screen (BHS),34,31.0,3.0,0.672680412371134,0.6512141280353201,,,3,3.0,percentiles recomputed over 151 instruments
-Oxford Suicide Assessment Tool after Self-harm (OxSATS),Oxford Suicide Assessment Tool after Self-harm (OxSATS),35,32.0,3.0,0.6709621993127147,0.6501103752759382,,,2,2.0,percentiles recomputed over 151 instruments
-Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS),Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS),33,33.0,0.0,0.6743986254295532,0.6473509933774834,,,2,2.0,
-Reasons for Living inventories,Reasons for Living inventories,37,34.0,3.0,0.6520618556701031,0.6263796909492274,,,2,2.0,percentiles recomputed over 151 instruments
-Nursesâ€™ Global Assessment of Suicide Risk (NGASR),Nurses Global Assessment of Suicide Risk (NGASR),41,35.0,6.0,0.6404639175257731,0.619757174392936,,,3,3.0,renamed to 'Nurses Global Assessment of Suicide Risk (NGASR)'
-Electronic Mental Wellness Tool (E-mwTool),Electronic Mental Wellness Tool (E-mwTool),40,36.0,4.0,0.6421821305841925,0.6131346578366447,,,2,2.0,percentiles recomputed over 151 instruments
-Beck Scale for Suicidal Ideation â€“ Chinese Version (BSI-CV),Beck Scale for Suicidal Ideation - Chinese Version (BSI-CV),43,37.0,6.0,0.6245704467353952,0.6065121412803532,,,2,2.0,renamed to 'Beck Scale for Suicidal Ideation - Chinese Version (BSI-CV)'
-Concise Health Risk Tracking Self-Report (CHRT-SR),Concise Health Risk Tracking Self-Report (CHRT-SR),42,38.0,4.0,0.6323024054982818,0.6065121412803531,,,5,5.0,percentiles recomputed over 151 instruments
-STOP Suicidality Assessment Scale (STOP-SAS),STOP Suicidality Assessment Scale (STOP-SAS),44,39.0,5.0,0.6219931271477663,0.6015452538631346,,,1,1.0,percentiles recomputed over 151 instruments
-Self-Injurious Thoughts and Behaviors Interview (SITBI),Self-Injurious Thoughts and Behaviors Interview (SITBI),47,40.0,7.0,0.6065292096219932,0.5838852097130243,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Behavior Questionnaire (SBQ),Suicide Behavior Questionnaire (SBQ),46,41.0,5.0,0.6065292096219932,0.5838852097130243,,,1,1.0,percentiles recomputed over 151 instruments
-Massachusetts Youth Screening Instrument â€“ 2nd Version (MAYSI-2),Massachusetts Youth Screening Instrument – 2nd Version (MAYSI-2),48,42.0,6.0,0.5975085910652921,0.5745033112582781,,,3,3.0,percentiles recomputed over 151 instruments
-Schedule for Affective Disorders and Schizophrenia for School-Age Children,Schedule for Affective Disorders and Schizophrenia for School-Age Children,49,43.0,6.0,0.5936426116838488,0.5700883002207505,,,1,1.0,percentiles recomputed over 151 instruments
-5-item brief symptom rating scale (BSRS-5),5-item brief symptom rating scale (BSRS-5),51,44.0,7.0,0.5893470790378007,0.565673289183223,,,2,2.0,percentiles recomputed over 151 instruments
-Mental Health Screening Tool for Suicide Risk (MHS: S),Mental Health Screening Tool for Suicide Risk (MHS: S),50,45.0,5.0,0.5910652920962199,0.5651214128035321,,,2,2.0,percentiles recomputed over 151 instruments
-"P4 ( 4‑item suicide‑risk screener assessing past attempts, plan, probability, and protective factors.)","P4 ( 4‑item suicide‑risk screener assessing past attempts, plan, probability, and protective factors.)",52,46.0,6.0,0.5794673539518901,0.554635761589404,,,2,2.0,percentiles recomputed over 151 instruments
-Survival and Coping Beliefs subscale,Survival and Coping Beliefs subscale,53,47.0,6.0,0.5738831615120276,0.5507726269315674,,,1,1.0,percentiles recomputed over 151 instruments
-"Home, Education, Activities/peers, Drugs/alcohol, Suicidality, Emotions/behaviour, Discharge resources tool (HEADS-ED)","Home, Education, Activities/peers, Drugs/alcohol, Suicidality, Emotions/behaviour, Discharge resources tool (HEADS-ED)",54,48.0,6.0,0.5717353951890035,0.5447019867549668,,,3,3.0,percentiles recomputed over 151 instruments
-Multi-Attitude Suicide Tendency Scale (MAST),Multi-Attitude Suicide Tendency Scale (MAST),55,49.0,6.0,0.5622852233676977,0.542494481236203,,,2,2.0,percentiles recomputed over 151 instruments
-Suicidal Ideation Index of the General Health Questionnaire (GHQ-28),Suicidal Ideation Index of the General Health Questionnaire (GHQ-28),56,50.0,6.0,0.559278350515464,0.5369757174392936,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide History Interview (SHI),Suicide History Interview (SHI),61,51.0,10.0,0.5493986254295532,0.533112582781457,,,1,1.0,percentiles recomputed over 151 instruments
-Modified Columbia-Suicide Severity Rating Scale (C-SSRS),Modified Columbia-Suicide Severity Rating Scale (C-SSRS),60,52.0,8.0,0.5493986254295532,0.533112582781457,,,1,1.0,percentiles recomputed over 151 instruments
-Patient Health Questionnaire for adolescents (PHQ-A),Patient Health Questionnaire for adolescents (PHQ-A),57,53.0,4.0,0.5579896907216496,0.532008830022075,,,3,3.0,percentiles recomputed over 151 instruments
-Okasha Suicidality Scale,Okasha Suicidality Scale,59,54.0,5.0,0.5545532646048109,0.5298013245033113,,,2,2.0,percentiles recomputed over 151 instruments
-Symptom Checklist-90 (SCL-90),Symptom Checklist-90 (SCL-90),62,55.0,7.0,0.54553264604811,0.521523178807947,,,1,1.0,percentiles recomputed over 151 instruments
-"Structured Clinical Interview for DSM-IV Axis I Disorders (First et al., 1997)","Structured Clinical Interview for DSM-IV Axis I Disorders (First et al., 1997)",63,56.0,7.0,0.5365120274914089,0.5198675496688742,,,1,1.0,percentiles recomputed over 151 instruments
-revised Pierce Suicidal Intent Scale (PSIS),revised Pierce Suicidal Intent Scale (PSIS),64,57.0,7.0,0.5262027491408935,0.5082781456953642,,,1,1.0,percentiles recomputed over 151 instruments
-Risk-Rescue Rating Scale (RRRS),Risk-Rescue Rating Scale (RRRS),65,58.0,7.0,0.5236254295532646,0.5016556291390729,,,2,2.0,percentiles recomputed over 151 instruments
-Suicidal Intrusions Attributes Scale (SINAS),Suicidal Intrusions Attributes Scale (SINAS),67,59.0,8.0,0.5154639175257733,0.4972406181015452,,,1,1.0,percentiles recomputed over 151 instruments
-SCID,Structured Clinical Interview for DSM-IV (SCID),66,60.0,6.0,0.5197594501718213,0.4966887417218543,,,1,1.0,renamed to 'Structured Clinical Interview for DSM-IV (SCID)'
-suicidal ideation subscale of the suicidal risk scale,suicidal ideation subscale of the suicidal risk scale,76,61.0,15.0,0.4991408934707904,0.4895143487858719,,,1,1.0,percentiles recomputed over 151 instruments
-Minnesota Multiphasic Personality Inventory (MMPI-3),Minnesota Multiphasic Personality Inventory (MMPI-3),69,62.0,7.0,0.5094501718213058,0.4873068432671082,,,2,2.0,percentiles recomputed over 151 instruments
-Suicide Potential Scale (SPS),Suicide Potential Scale (SPS),75,63.0,12.0,0.4991408934707904,0.4862030905077263,,,1,1.0,percentiles recomputed over 151 instruments
-Columbia Suicide Severity Rating Scale  Clinical Practice Screener (C-SSRS screener),Columbia Suicide Severity Rating Scale  Clinical Practice Screener (C-SSRS screener),77,64.0,13.0,0.4991408934707904,0.4862030905077263,,,1,1.0,percentiles recomputed over 151 instruments
-Modified Screening for Suicide Risk of Prisoners (Modified SSRP),Modified Screening for Suicide Risk of Prisoners (Modified SSRP),78,65.0,13.0,0.4991408934707904,0.4862030905077263,,,1,1.0,percentiles recomputed over 151 instruments
-Computerized Adaptive Test Suicide Scale (CAT-SS),Computerized Adaptive Test Suicide Scale (CAT-SS),74,66.0,8.0,0.5008591065292096,0.4801324503311258,,,1,1.0,percentiles recomputed over 151 instruments
-Orbach & Mikulincer Mental Pain Scale,Orbach & Mikulincer Mental Pain Scale,70,67.0,3.0,0.5064432989690723,0.4801324503311258,,,1,1.0,percentiles recomputed over 151 instruments
-Modular Assessment of Risk for Imminent Suicide (MARIS),Modular Assessment of Risk for Imminent Suicide (MARIS),82,68.0,14.0,0.4944158075601375,0.4751655629139072,,,1,1.0,percentiles recomputed over 151 instruments
-Psychiatric Diagnostic Screening Questionnaire (PDSQ),Psychiatric Diagnostic Screening Questionnaire (PDSQ),72,69.0,3.0,0.5012886597938145,0.4751655629139072,,,1,1.0,percentiles recomputed over 151 instruments
-Redeemer's University Suicidality Scale (RUSS),Redeemer's University Suicidality Scale (RUSS),87,70.0,17.0,0.4896907216494846,0.4751655629139072,,,1,1.0,percentiles recomputed over 151 instruments
-Korean Version of the Self-Injurious Thoughts and Behaviors Interview for Kids (SITBI-K),Korean Version of the Self-Injurious Thoughts and Behaviors Interview for Kids (SITBI-K),88,71.0,17.0,0.4888316151202749,0.4746136865342163,,,1,1.0,percentiles recomputed over 151 instruments
-Columbia Suicide Severity Rating Scale-Lifetime version (C-SSRS),Columbia Suicide Severity Rating Scale-Lifetime version (C-SSRS),83,72.0,11.0,0.4935567010309278,0.4740618101545253,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Assessment Scale Self-report version (SUAS-S),Suicide Assessment Scale Self-report version (SUAS-S),81,73.0,8.0,0.4952749140893471,0.4740618101545253,,,1,1.0,percentiles recomputed over 151 instruments
-Inventory of Statements About Self-Injury (ISAS),Inventory of Statements About Self-Injury (ISAS),80,74.0,6.0,0.4969931271477663,0.4740618101545253,,,1,1.0,percentiles recomputed over 151 instruments
-Minnesota Multiphasic Personality Inventoryâ€”Adolescent (MMPI-A),Minnesota Multiphasic Personality Inventory-Adolescent (MMPI-A),89,75.0,14.0,0.4849656357388316,0.4690949227373068,,,1,1.0,renamed to 'Minnesota Multiphasic Personality Inventory-Adolescent (MMPI-A)'
-self-administered computerized version of the Kiddie Schedule for Affective Disorders and Schizophrenia for DSM-5 (Lifetime Version),self-administered computerized version of the Kiddie Schedule for Affective Disorders and Schizophrenia for DSM-5 (Lifetime Version),85,76.0,9.0,0.4905498281786942,0.4690949227373068,,,1,1.0,percentiles recomputed over 151 instruments
-"Historical, Clinical and Risk (HCR-20) Management scale","Historical, Clinical and Risk (HCR-20) Management scale",86,77.0,9.0,0.4901202749140894,0.4685430463576159,,,1,1.0,percentiles recomputed over 151 instruments
-"RAPSS (Risk Assessment of People with Suicidal Symptoms, a structured suicide‑risk assessment tool )","RAPSS (Risk Assessment of People with Suicidal Symptoms, a structured suicide‑risk assessment tool )",90,78.0,12.0,0.4849656357388316,0.4646799116997792,,,1,1.0,percentiles recomputed over 151 instruments
-Barwon Health suicide risk assessment instrument,Barwon Health suicide risk assessment instrument,91,79.0,12.0,0.4845360824742268,0.4641280353200883,,,1,1.0,percentiles recomputed over 151 instruments
-Self-rated Columbia-Suicide Severity Rating Scale (CSSR),Self-rated Columbia-Suicide Severity Rating Scale (CSSR),93,80.0,13.0,0.4802405498281786,0.4635761589403973,,,2,2.0,percentiles recomputed over 151 instruments
-Tool for Assessment of Suicide Risk,Tool for Assessment of Suicide Risk,94,81.0,13.0,0.4780927835051547,0.4591611479028697,,,1,1.0,percentiles recomputed over 151 instruments
-Recurrence of Overdose Suicide Attempt (ROSA) index,Recurrence of Overdose Suicide Attempt (ROSA) index,95,82.0,13.0,0.4746563573883162,0.4569536423841059,,,1,1.0,percentiles recomputed over 151 instruments
-three-item scale adapted in French by Chabrol and Choquet,three-item scale adapted in French by Chabrol and Choquet,96,83.0,13.0,0.4737972508591066,0.4547461368653421,,,1,1.0,percentiles recomputed over 151 instruments
-mwTool,mwTool,97,84.0,13.0,0.472938144329897,0.4530905077262693,,,1,1.0,percentiles recomputed over 151 instruments
-Arabic-validated Columbia-Suicide Severity Rating Scale (C-SSRS),Arabic-validated Columbia-Suicide Severity Rating Scale (C-SSRS),98,85.0,13.0,0.4720790378006872,0.4519867549668874,,,1,1.0,percentiles recomputed over 151 instruments
-Ultra Brief Checklist for Suicidality (UBCS),Ultra Brief Checklist for Suicidality (UBCS),99,86.0,13.0,0.4652061855670102,0.445916114790287,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Attempt Self-Injury Interview (SASII),Suicide Attempt Self-Injury Interview (SASII),101,87.0,14.0,0.4536082474226804,0.434326710816777,,,1,1.0,percentiles recomputed over 151 instruments
-Geriatric Suicide Ideation Scale (GSIS),Geriatric Suicide Ideation Scale (GSIS),109,88.0,21.0,0.4420103092783505,0.4304635761589404,,,1,1.0,percentiles recomputed over 151 instruments
-eight-item Spanish Suicidality Scale (S-SS),eight-item Spanish Suicidality Scale (S-SS),106,89.0,17.0,0.4467353951890034,0.4304635761589404,,,1,1.0,percentiles recomputed over 151 instruments
-SS-S (Suicide Screening Tool),SS-S (Suicide Screening Tool),105,90.0,15.0,0.4467353951890034,0.4304635761589404,,,1,1.0,percentiles recomputed over 151 instruments
-Item 15 of the Symptom Checklist-90-R,Item 15 of the Symptom Checklist-90-R,107,91.0,16.0,0.4428694158075602,0.4249448123620309,,,1,1.0,percentiles recomputed over 151 instruments
-Modified Suicide Stroop Task (M-SST),Modified Suicide Stroop Task (M-SST),108,92.0,16.0,0.4420103092783505,0.423841059602649,,,1,1.0,percentiles recomputed over 151 instruments
-VA Comprehensive Suicide Risk Evaluation (CSRE),VA Comprehensive Suicide Risk Evaluation (CSRE),115,93.0,22.0,0.4355670103092784,0.4205298013245033,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Exposure Experience Screener (SEES),Suicide Exposure Experience Screener (SEES),117,94.0,23.0,0.4329896907216494,0.4183222958057395,,,1,1.0,percentiles recomputed over 151 instruments
-DetectaWeb-Distress Scale,DetectaWeb-Distress Scale,118,95.0,23.0,0.4312714776632302,0.4150110375275939,,,1,1.0,percentiles recomputed over 151 instruments
-Mental Wellness Tool-13 (mwTool-13),Mental Wellness Tool-13 (mwTool-13),111,96.0,15.0,0.4377147766323024,0.4144591611479029,,,1,1.0,percentiles recomputed over 151 instruments
-Chem-Sex Inventory (CSI),Chem-Sex Inventory (CSI),112,97.0,15.0,0.4368556701030928,0.4144591611479029,,,1,1.0,percentiles recomputed over 151 instruments
-Beck Lethality Scale (BLS),Beck Lethality Scale (BLS),121,98.0,23.0,0.4261168384879725,0.4111479028697571,,,1,1.0,percentiles recomputed over 151 instruments
-Plutchikâ€™s Suicide Risk Scale,Plutchik’s Suicide Risk Scale,124,99.0,25.0,0.4243986254295532,0.4094922737306843,,,1,1.0,percentiles recomputed over 151 instruments
-ERS Suicide Risk Scale (Emergency Room Suicide Risk Scale),ERS Suicide Risk Scale (Emergency Room Suicide Risk Scale),123,100.0,23.0,0.4243986254295532,0.4094922737306843,,,1,1.0,percentiles recomputed over 151 instruments
-Patient Health Questionnaire Modified for Teenagers (PHQ-9M),Patient Health Questionnaire Modified for Teenagers (PHQ-9M),122,101.0,21.0,0.4256872852233677,0.4072847682119205,,,1,1.0,percentiles recomputed over 151 instruments
-McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD),McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD),120,102.0,18.0,0.4299828178694158,0.4072847682119205,,,1,1.0,percentiles recomputed over 151 instruments
-Scale of Resilience to Suicide Attempts (SRSA),Scale of Resilience to Suicide Attempts (SRSA),131,103.0,28.0,0.4153780068728522,0.4012141280353201,,,1,1.0,percentiles recomputed over 151 instruments
-Multidimensional Capability for Suicide Scale (MCSS),Multidimensional Capability for Suicide Scale (MCSS),129,104.0,25.0,0.4162371134020619,0.3995584988962473,,,1,1.0,percentiles recomputed over 151 instruments
-Minnesota Multiphasic Personality Inventory-2 (MMPI-2),Minnesota Multiphasic Personality Inventory-2 (MMPI-2),127,105.0,22.0,0.4209621993127148,0.3995584988962472,,,1,1.0,percentiles recomputed over 151 instruments
-Brief Adolescent Depression Screen (BADS),Brief Adolescent Depression Screen (BADS),128,106.0,22.0,0.4196735395189004,0.3995584988962472,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Assessment Kit-Modified Interview (SAK-MI),Suicide Assessment Kit-Modified Interview (SAK-MI),130,107.0,23.0,0.415807560137457,0.3990066225165563,,,1,1.0,percentiles recomputed over 151 instruments
-Chinese language Suicide Screening Questionnaire-Observer Rating (CL-SSQ-OR),Chinese language Suicide Screening Questionnaire-Observer Rating (CL-SSQ-OR),135,108.0,27.0,0.4102233676975945,0.3962472406181015,,,1,1.0,percentiles recomputed over 151 instruments
-DSM-5-TR Self-Rated Level 1 Cross-Cutting Measure (CCSM-Item-12),DSM-5-TR Self-Rated Level 1 Cross-Cutting Measure (CCSM-Item-12),132,109.0,23.0,0.4110824742268041,0.3951434878587196,,,1,1.0,percentiles recomputed over 151 instruments
-Brief Suicide Cognitions Scale (B-SCS),Brief Suicide Cognitions Scale (B-SCS),139,110.0,29.0,0.4059278350515464,0.3901766004415011,,,1,1.0,percentiles recomputed over 151 instruments
-Columbia-Suicide Severity Rating Scale-Children Baseline Screening (C-SSRS),Columbia-Suicide Severity Rating Scale-Children Baseline Screening (C-SSRS),138,111.0,27.0,0.406786941580756,0.3896247240618101,,,1,1.0,percentiles recomputed over 151 instruments
-Schedule for Affective Disorders and Schizophrenia Lifetime and Anxiety disorder version,Schedule for Affective Disorders and Schizophrenia Lifetime and Anxiety disorder version,133,112.0,21.0,0.4102233676975945,0.3890728476821192,,,1,1.0,percentiles recomputed over 151 instruments
-Diagnostic Interview for Genetic Studies (DIGS),Diagnostic Interview for Genetic Studies (DIGS),134,113.0,21.0,0.4102233676975945,0.3890728476821192,,,1,1.0,percentiles recomputed over 151 instruments
-Kiddie-Computerized Adaptive Test-Suicide Scale (K-CAT-SS),Kiddie-Computerized Adaptive Test-Suicide Scale (K-CAT-SS),140,114.0,26.0,0.3986254295532646,0.3830022075055188,,,1,1.0,percentiles recomputed over 151 instruments
-Mini-International Neuropsychiatric Interview (MINI) suicidality module,Mini-International Neuropsychiatric Interview (MINI) suicidality module,144,115.0,29.0,0.3913230240549828,0.3824503311258277,,,1,1.0,percentiles recomputed over 151 instruments
-Death/Suicide Implicit Association Test (DS-IAT),Death/Suicide Implicit Association Test (DS-IAT),145,116.0,29.0,0.3874570446735395,0.3736203090507726,,,1,1.0,percentiles recomputed over 151 instruments
-MDRS-7 (Montgomery Asberg Depression Rating Scale),MDRS-7 (Montgomery Asberg Depression Rating Scale),146,117.0,29.0,0.3861683848797252,0.3675496688741722,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Crisis Scale (SCI),Suicide Crisis Scale (SCI),149,118.0,31.0,0.3801546391752577,0.3675496688741722,,,1,1.0,percentiles recomputed over 151 instruments
-Quick Inventory of Depressive Symptomatology (QIDS),Quick Inventory of Depressive Symptomatology (QIDS),148,119.0,29.0,0.3844501718213058,0.3669977924944812,,,1,1.0,percentiles recomputed over 151 instruments
-Case-finding and Help Assessment Tool (YouthCHAT),Case-finding and Help Assessment Tool (YouthCHAT),153,120.0,33.0,0.3762886597938144,0.3647902869757174,,,1,1.0,percentiles recomputed over 151 instruments
-Reasons for Living - Older Adults,Reasons for Living - Older Adults,155,121.0,34.0,0.3745704467353952,0.3625827814569536,,,1,1.0,percentiles recomputed over 151 instruments
-Child and Adolescent Needs and Strengths Mental Health (CANS-MH 3.0),Child and Adolescent Needs and Strengths Mental Health (CANS-MH 3.0),154,122.0,32.0,0.3762886597938144,0.359271523178808,,,1,1.0,percentiles recomputed over 151 instruments
-Childhood Acuity of Psychiatric Illness scale (CAPI),Childhood Acuity of Psychiatric Illness scale (CAPI),152,123.0,29.0,0.3762886597938144,0.359271523178808,,,1,1.0,percentiles recomputed over 151 instruments
-Personality Inventory for DSM-5 (PID-5),Personality Inventory for DSM-5 (PID-5),150,124.0,26.0,0.3767182130584193,0.3570640176600441,,,1,1.0,percentiles recomputed over 151 instruments
-Inventory of Depression and Anxiety Symptoms-II (IDAS-II),Inventory of Depression and Anxiety Symptoms-II (IDAS-II),158,125.0,33.0,0.3719931271477663,0.3559602649006622,,,1,1.0,percentiles recomputed over 151 instruments
-QIDS-SR16 (QIDS‑SR16 = a 16‑item self‑report depression severity scale covering the 9 DSM symptom domains.),QIDS-SR16 (QIDS‑SR16 = a 16‑item self‑report depression severity scale covering the 9 DSM symptom domains.),157,126.0,31.0,0.3728522336769759,0.3554083885209713,,,2,2.0,percentiles recomputed over 151 instruments
-A-LIFE Self-Injurious/Suicidal Behavior Scale,A-LIFE Self-Injurious/Suicidal Behavior Scale,160,127.0,33.0,0.3638316151202749,0.3515452538631345,,,1,1.0,percentiles recomputed over 151 instruments
-Patient Safety Screener-3,Patient Safety Screener-3,164,128.0,36.0,0.354381443298969,0.3427152317880795,,,1,1.0,percentiles recomputed over 151 instruments
-electronic Columbia-Suicide Severity Rating Scale (eC-SSRS),electronic Columbia-Suicide Severity Rating Scale (eC-SSRS),162,129.0,33.0,0.3565292096219932,0.3416114790286975,,,1,1.0,percentiles recomputed over 151 instruments
-caregiver-STBs screener,caregiver-STBs screener,163,130.0,33.0,0.3552405498281787,0.3410596026490066,,,1,1.0,percentiles recomputed over 151 instruments
-International Suicide Prevention Trial (InterSePT) Scale for Suicidal Thinking (ISST),International Suicide Prevention Trial (InterSePT) Scale for Suicidal Thinking (ISST),165,131.0,34.0,0.3509450171821306,0.3394039735099337,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Rumination Scale (SRS),Suicide Rumination Scale (SRS),168,132.0,36.0,0.3449312714776631,0.3349889624724061,,,1,1.0,percentiles recomputed over 151 instruments
-CYP-MH SAPHe Tool,CYP-MH SAPHe Tool,167,133.0,34.0,0.3483676975945017,0.3300220750551876,,,1,1.0,percentiles recomputed over 151 instruments
-Suicidal Possibility Scale,Suicidal Possibility Scale,172,134.0,38.0,0.3367697594501718,0.3245033112582781,,,1,1.0,percentiles recomputed over 151 instruments
-Goldbergâ€™s General Health Questionnaire (GHQ-28),Goldbergs General Health Questionnaire (GHQ-28),171,135.0,36.0,0.3380584192439862,0.3217439293598234,,,1,1.0,renamed to 'Goldbergs General Health Questionnaire (GHQ-28)'
-Inventory of Depressive Symptoms-Clinician Rated-30 (IDSC-30),Inventory of Depressive Symptoms-Clinician Rated-30 (IDSC-30),174,136.0,38.0,0.3341924398625429,0.3167770419426048,,,1,1.0,percentiles recomputed over 151 instruments
-University Personality Inventory (UPI),University Personality Inventory (UPI),175,137.0,38.0,0.3200171821305841,0.3051876379690949,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Status Form,Suicide Status Form,176,138.0,38.0,0.3071305841924398,0.2958057395143488,,,1,1.0,percentiles recomputed over 151 instruments
-Short-Term Assessment of Risk and Treatability (START),Short-Term Assessment of Risk and Treatability (START),177,139.0,38.0,0.299828178694158,0.2858719646799117,,,1,1.0,percentiles recomputed over 151 instruments
-MINI-KID,MINI-KID,178,140.0,38.0,0.2925257731958762,0.2792494481236203,,,1,1.0,percentiles recomputed over 151 instruments
-Korean Geriatric Suicidal Risk Scale,Korean Geriatric Suicidal Risk Scale,182,141.0,41.0,0.2813573883161511,0.2742825607064017,,,1,1.0,percentiles recomputed over 151 instruments
-Suicidal Dangerousness Scale for Military Soldiers,Suicidal Dangerousness Scale for Military Soldiers,181,142.0,39.0,0.2813573883161511,0.2742825607064017,,,1,1.0,percentiles recomputed over 151 instruments
-Suicidal Imagery Questionnaire (SIQ),Suicidal Imagery Questionnaire (SIQ),180,143.0,37.0,0.2813573883161511,0.2742825607064017,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Resilience Inventory (SRI),Suicide Resilience Inventory (SRI),183,144.0,39.0,0.2813573883161511,0.2742825607064017,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Risk Screening Scale for Incarcerated Offenders (SRSSIO),Suicide Risk Screening Scale for Incarcerated Offenders (SRSSIO),184,145.0,39.0,0.2813573883161511,0.2742825607064017,,,1,1.0,percentiles recomputed over 151 instruments
-Suicide Risk Scale for Medical Inpatients,Suicide Risk Scale for Medical Inpatients,179,146.0,33.0,0.2813573883161511,0.2742825607064017,,,1,1.0,percentiles recomputed over 151 instruments
-Oxford Self-harm in Prison screening tool,Oxford Self-harm in Prison screening tool,187,147.0,40.0,0.2740549828178694,0.2665562913907284,,,1,1.0,percentiles recomputed over 151 instruments
-Oxford Mental Illness and Suicide (OxMIS),Oxford Mental Illness and Suicide (OxMIS),170,148.0,22.0,0.338487972508591,0.2444812362030904,,,1,1.0,scope changed to comprehensive
-Harkavy Asnis Suicide Scale,Harkavy Asnis Suicide Scale,191,149.0,42.0,0.2285223367697594,0.2235099337748344,,,1,1.0,percentiles recomputed over 151 instruments
-Concise Health Risk Tracking (CHRT) Scale,Concise Health Risk Tracking (CHRT) Scale,190,150.0,40.0,0.2285223367697594,0.2235099337748344,,,1,1.0,percentiles recomputed over 151 instruments
-Structured Clinical Interview for DSM-5 Research (SCID-5-RV),Structured Clinical Interview for DSM-5 Research (SCID-5-RV),192,151.0,41.0,0.2139175257731958,0.2069536423841059,,,1,1.0,percentiles recomputed over 151 instruments
-Youth Risk Behavior Surveillance System (YRBSS),,23,,,0.7457044673539519,,,,3,,removed from scope: Population surveillance/epidemiological survey
-Suicide Assessment 5-step Evaluation and Triage (SAFE-T),,27,,,0.7186426116838488,,,,3,,removed from scope: Framework/Program/Protocol/Toolkit
-Literacy of Suicide Scale (LOSS),,36,,,0.6606529209621993,,,,2,,removed from scope: Attitude/Stigma/Literacy measure
-Assessment of the Frequency and Extent of the Desire to Die (AFEDD),,38,,,0.643041237113402,,,,1,,"removed from scope: Desire-to-die measure in serious illness, not a suicide-risk measure"
-Desire for Death Rating Scale (DDRS),,39,,,0.643041237113402,,,,1,,"removed from scope: Desire-to-die measure in serious illness, not a suicide-risk measure"
-Safety Planning Intervention (SPI),,45,,,0.6215635738831615,,,,4,,removed from scope: Intervention
-Suicide Risk-Factor Data Query Tool (SURF-DQT),,58,,,0.5567010309278352,,,,1,,removed from scope: Data query/decision-support/detection system
-World Mental Health Survey,,68,,,0.5098797250859106,,,,1,,removed from scope: Population surveillance/epidemiological survey
-Suicide Crisis Syndrome (SCS),,71,,,0.5030068728522337,,,,1,,"removed from scope: Ambiguous generic label, not a specific named instrument"
-Suicide Prevention Toolkit for Rural Primary Care,,73,,,0.5012886597938144,,,,1,,removed from scope: Framework/Program/Protocol/Toolkit
-Tree Hole Intelligent Agent,,79,,,0.4974226804123711,,,,1,,removed from scope: Data query/decision-support/detection system
-Personal Suicide Stigma Questionnaire (PSSQ),,84,,,0.490979381443299,,,,1,,removed from scope: Attitude/Stigma/Literacy measure
-Attitude Towards Suicide Scale (ATTS),,92,,,0.4802405498281787,,,,1,,removed from scope: Attitude/Stigma/Literacy measure
-Proxy Mental Wellness Tool-3 (mwTool-3-proxy),,100,,,0.4626288659793815,,,,1,,removed from scope: Broad psychosocial screen; suicide risk not a defined item/subscale
-Screening Wizard,,102,,,0.4493127147766323,,,,3,,removed from scope: Broad psychosocial screen; suicide risk not a defined item/subscale
-Self-Injurious Thoughts and Behaviors Questionnaire-Nonsuicidal (SITBQ-NS),,103,,,0.4488831615120275,,,,1,,removed from scope: Non-suicidal self-injury measure
-structured suicide risk assessment tool,,104,,,0.4480240549828178,,,,1,,"removed from scope: Ambiguous generic label, not a specific named instrument"
-Yatt Suicide Attitude Scale (YSAS),,110,,,0.4402920962199312,,,,1,,removed from scope: Attitude/Stigma/Literacy measure
-Collaborative Assessment of Suicide Events (CASE)â€”Shawn Shea Model,,113,,,0.4359965635738831,,,,1,,removed from scope: Framework/Program/Protocol/Toolkit
-Zero Suicide (ZS),,114,,,0.4359965635738831,,,,1,,removed from scope: Framework/Program/Protocol/Toolkit
-VA Suicide Risk Identification Strategy,,116,,,0.4355670103092784,,,,1,,removed from scope: Framework/Program/Protocol/Toolkit
-Brief Suicide Safety Assessment Guide,,119,,,0.4312714776632302,,,,1,,removed from scope: Framework/Program/Protocol/Toolkit
-Bangla Literacy of Suicide Scale (LOSS-B),,125,,,0.4213917525773196,,,,1,,removed from scope: Attitude/Stigma/Literacy measure
-Bangla Stigma of Suicide Scale (SOSS-B),,126,,,0.4213917525773196,,,,1,,removed from scope: Attitude/Stigma/Literacy measure
-iFightDepression,,136,,,0.4085051546391753,,,,1,,removed from scope: Intervention
-"Depression, Anxiety and Stress Scale (DASS-21)",,137,,,0.4080756013745705,,,,1,,removed from scope: General mental-health measure without a suicide item/subscale
-National Comorbidity Survey,,141,,,0.397766323024055,,,,1,,removed from scope: Population surveillance/epidemiological survey
-Gatekeeper Self-Efficacy Scale (GSKES),,142,,,0.3969072164948454,,,,1,,removed from scope: Clinician/gatekeeper competency or training-outcome measure
-Patterson Suicide Risk Assessment Tool,,143,,,0.3969072164948453,,,,1,,merged into 'SAD PERSONS Scale (SPS)'
-Male Depression Risk Scale (MDRS-22),,147,,,0.3861683848797252,,,,1,,removed from scope: General mental-health measure without a suicide item/subscale
-"MyHEARTSMAP digital psychosocial self-assessment ( a digital youth mental‑health assessment that evaluates 10 domains: Home, Education, Activities, Relationships, Thoughts/Emotions, Substances, Safety, Sexual Health, Medical, and Services.)",,151,,,0.3762886597938144,,,,1,,removed from scope: Broad psychosocial screen; suicide risk not a defined item/subscale
-Suicide Intervention Response Inventory (SIRI-2-VF),,156,,,0.3732817869415807,,,,1,,removed from scope: Clinician/gatekeeper competency or training-outcome measure
-WHO Composite International Diagnostic Interview (CIDI),,159,,,0.3698453608247423,,,,1,,removed from scope: General diagnostic interview / survey instrument
-Comprehensive Suicide Risk Assessment,,161,,,0.3638316151202749,,,,1,,"removed from scope: Ambiguous generic label, not a specific named instrument"
-The Non-Suicidal Self-Injury Assessment Tool (NSSI-AT),,166,,,0.3496563573883162,,,,1,,removed from scope: Non-suicidal self-injury measure
-Alexian Brothers Urge to Self-Injure Scale (ABUSI),,169,,,0.34106529209622,,,,1,,removed from scope: Non-suicidal self-injury measure
-Child Behavior Checklist (CBCL),,173,,,0.3350515463917525,,,,1,,removed from scope: General mental-health measure without a suicide item/subscale
-Measurement of Suicidal Protection,,185,,,0.2813573883161511,,,,1,,"removed from scope: Protective-factor questionnaire, not a suicide-risk measure"
-US National Comorbidity Survey (NCS),,186,,,0.277061855670103,,,,1,,removed from scope: Population surveillance/epidemiological survey
-"MHSAFE probes (Mental Health, Suicide ideation, Suicide attempts, Affect, Family/Friends, Events)",,188,,,0.2676116838487972,,,,1,,removed from scope: Framework/Program/Protocol/Toolkit
-Deliberate Self-Harm Inventory (DSHI),,189,,,0.2615979381443298,,,,1,,removed from scope: Non-suicidal self-injury measure
-StopBlues,,193,,,0.206615120274914,,,,1,,removed from scope: Intervention
-Screening for Depression and Thoughts of Suicide,,194,,,0.1980240549828178,,,,1,,"removed from scope: Ambiguous generic label, not a specific named instrument"
+Columbia-Suicide Severity Rating Scale (C-SSRS),Columbia-Suicide Severity Rating Scale (C-SSRS),1.0,1.0,0.0,0.95,0.946078431373,,,153.0,153.0,
+Beck Scale for Suicide Ideation (BSS),Beck Scale for Suicide Ideation (BSS),2.0,2.0,0.0,0.9436507936507936,0.937363834423,,,34.0,34.0,
+Ask Suicide-Screening Questions (ASQ),Ask Suicide-Screening Questions (ASQ),3.0,3.0,0.0,0.928968253968254,0.919389978214,verified,,46.0,46.0,tier verified -> none
+Suicidal Behaviors Questionnaire-Revised (SBQ-R),Suicidal Behaviors Questionnaire-Revised (SBQ-R),4.0,4.0,0.0,0.926190476190476,0.912854030501,verified,verified,17.0,17.0,
+Adult Suicidal Ideation Questionnaire (ASIQ),Adult Suicidal Ideation Questionnaire (ASIQ),6.0,5.0,1.0,0.8940476190476191,0.871459694989,,,7.0,7.0,percentiles recomputed over 153 instruments
+Beck Suicide Intent Scale (SIS),Beck Suicide Intent Scale (SIS),12.0,6.0,6.0,0.8408730158730159,0.852941176471,verified,verified,7.0,8.0,frequency 7 -> 8 (merge)
+Patient Health Questionnaire-9 (PHQ-9),Patient Health Questionnaire-9 (PHQ-9),8.0,7.0,1.0,0.8563492063492064,0.848583877996,,,36.0,36.0,percentiles recomputed over 153 instruments
+Self-rating Idea of Suicide Scale (SIOSS),Self-rating Idea of Suicide Scale (SIOSS),7.0,8.0,-1.0,0.8615079365079366,0.83605664488,,unresolved,4.0,4.0,tier none -> unresolved
+Suicide Crisis Inventory-2,Suicide Crisis Inventory-2,10.0,9.0,1.0,0.8543650793650794,0.826252723312,unresolved,unresolved,6.0,6.0,percentiles recomputed over 153 instruments
+Computerized Adaptive Screen for Suicidal Youth (CASSY),Computerized Adaptive Screen for Suicidal Youth (CASSY),11.0,10.0,1.0,0.8500000000000001,0.825163398693,,,6.0,6.0,percentiles recomputed over 153 instruments
+SIQ-JR (Suicide Ideation Questionnaire-Junior),SIQ-JR (Suicide Ideation Questionnaire-Junior),22.0,11.0,11.0,0.751984126984127,0.816448801743,,,3.0,4.0,frequency 3 -> 4 (merge)
+Mini International Neuropsychiatric Interview (MINI),Mini International Neuropsychiatric Interview (MINI),5.0,12.0,-7.0,0.9115079365079364,0.814270152505,,,8.0,8.0,percentiles recomputed over 153 instruments
+SAD PERSONS Scale (SPS),SAD PERSONS Scale (SPS),25.0,13.0,12.0,0.7384920634920634,0.811546840959,,unresolved,4.0,5.0,frequency 4 -> 5 (merge); tier none -> unresolved
+Suicidal Ideation Attributes Scale (SIDAS),Suicidal Ideation Attributes Scale (SIDAS),13.0,14.0,-1.0,0.8305555555555556,0.802287581699,verified,verified,6.0,6.0,percentiles recomputed over 153 instruments
+Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,Columbia Suicide Severity Rating Scale (C-SSRS) Screen version,14.0,15.0,-1.0,0.8277777777777778,0.800653594771,,,5.0,5.0,percentiles recomputed over 153 instruments
+Hamilton Depression Rating Scale (HDRS),Hamilton Depression Rating Scale (HDRS),16.0,16.0,0.0,0.8150793650793652,0.799019607843,,verified,7.0,7.0,tier none -> verified
+Suicide Ideation and Behavior Assessment Tool (SIBAT),Suicide Ideation and Behavior Assessment Tool (SIBAT),15.0,17.0,-2.0,0.8190476190476191,0.781590413943,,,4.0,4.0,percentiles recomputed over 153 instruments
+Beck Depression Inventory (BDI),Beck Depression Inventory (BDI),19.0,18.0,1.0,0.7912698412698412,0.769607843137,,,6.0,6.0,percentiles recomputed over 153 instruments
+Suicidal Ideation Questionnaire (SIQ),Suicidal Ideation Questionnaire (SIQ),17.0,19.0,-2.0,0.7992063492063491,0.766339869281,,,4.0,4.0,percentiles recomputed over 153 instruments
+Paykel Suicide Scale (PSS),Paykel Suicide Scale (PSS),18.0,20.0,-2.0,0.7936507936507936,0.763071895425,,,4.0,4.0,percentiles recomputed over 153 instruments
+Self-Harm Behavior Questionnaire (SHBQ),Self-Harm Behavior Questionnaire (SHBQ),29.0,21.0,8.0,0.7107142857142857,0.758169934641,,,3.0,3.0,percentiles recomputed over 153 instruments
+Suicide Probability Scale (SPS),Suicide Probability Scale (SPS),20.0,22.0,-2.0,0.7876984126984127,0.753267973856,,,4.0,4.0,percentiles recomputed over 153 instruments
+Depressive Symptom Inventory-Suicidality Subscale,Depressive Symptom Inventory-Suicidality Subscale (DSI-SS),9.0,23.0,-14.0,0.8547619047619047,0.738562091503,unresolved,unresolved,5.0,5.0,renamed to 'Depressive Symptom Inventory-Suicidality Subscale (DSI-SS)'
+Montgomery Asberg Depression Rating Scale (MADRS),Montgomery Asberg Depression Rating Scale (MADRS),24.0,24.0,0.0,0.7384920634920635,0.704793028322,,,4.0,4.0,
+Edinburgh Postnatal Depression Scale (EPDS),Edinburgh Postnatal Depression Scale (EPDS),26.0,25.0,1.0,0.732936507936508,0.700435729847,,,4.0,4.0,percentiles recomputed over 153 instruments
+Positive and Negative Suicide Ideation Inventory (PANSI),Positive and Negative Suicide Ideation Inventory (PANSI),23.0,26.0,-3.0,0.740079365079365,0.697167755991,,,3.0,3.0,percentiles recomputed over 153 instruments
+Suicidal Behaviours Questionnaire (SBQ-ASC),Suicidal Behaviours Questionnaire (SBQ-ASC),32.0,27.0,5.0,0.7000000000000001,0.690631808279,,,3.0,4.0,frequency 3 -> 4 (merge)
+HAMD-3 (Hamilton Depression rating scale),HAMD-3 (Hamilton Depression rating scale),28.0,28.0,0.0,0.7170634920634921,0.674291938998,,,3.0,3.0,
+Beck Depression Inventory (BDI-II),Beck Depression Inventory (BDI-II),31.0,29.0,2.0,0.7000000000000001,0.670479302832,,,4.0,4.0,percentiles recomputed over 153 instruments
+Depression Scale of the Center for Epidemiological Studies (CES-D),Depression Scale of the Center for Epidemiological Studies (CES-D),30.0,30.0,0.0,0.707936507936508,0.669389978214,,,2.0,2.0,
+Risk of Suicide Questionnaire (RSQ),Risk of Suicide Questionnaire (RSQ),33.0,31.0,2.0,0.6992063492063493,0.662309368192,,,3.0,3.0,percentiles recomputed over 153 instruments
+Behavioral Health Screen (BHS),Behavioral Health Screen (BHS),34.0,32.0,2.0,0.682142857142857,0.649237472767,,,3.0,3.0,percentiles recomputed over 153 instruments
+Oxford Suicide Assessment Tool after Self-harm (OxSATS),Oxford Suicide Assessment Tool after Self-harm (OxSATS),35.0,33.0,2.0,0.6805555555555555,0.647058823529,,,2.0,2.0,percentiles recomputed over 153 instruments
+Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS),Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS),132.0,34.0,98.0,0.4257936507936508,0.644880174292,,,1.0,2.0,frequency 1 -> 2 (merge)
+Reasons for Living inventories,Reasons for Living inventories,54.0,35.0,19.0,0.5801587301587302,0.624183006536,,,2.0,2.0,percentiles recomputed over 153 instruments
+Nurses™ Global Assessment of Suicide Risk (NGASR),Nurses Global Assessment of Suicide Risk (NGASR),38.0,36.0,2.0,0.6551587301587302,0.616557734205,,,3.0,3.0,renamed to 'Nurses Global Assessment of Suicide Risk (NGASR)'
+Electronic Mental Wellness Tool (E-mwTool),Electronic Mental Wellness Tool (E-mwTool),39.0,37.0,2.0,0.6543650793650794,0.610566448802,,,2.0,2.0,percentiles recomputed over 153 instruments
+Concise Health Risk Tracking Self-Report (CHRT-SR),Concise Health Risk Tracking Self-Report (CHRT-SR),62.0,38.0,24.0,0.557936507936508,0.604575163399,,,5.0,5.0,percentiles recomputed over 153 instruments
+Beck Scale for Suicidal Ideation Chinese Version (BSI-CV),Beck Scale for Suicidal Ideation - Chinese Version (BSI-CV),42.0,39.0,3.0,0.6333333333333333,0.60348583878,,,2.0,2.0,renamed to 'Beck Scale for Suicidal Ideation - Chinese Version (BSI-CV)'
+STOP Suicidality Assessment Scale (STOP-SAS),STOP Suicidality Assessment Scale (STOP-SAS),44.0,40.0,4.0,0.6293650793650795,0.598583877996,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Behavior Questionnaire (SBQ),Suicide Behavior Questionnaire (SBQ),45.0,41.0,4.0,0.6138888888888889,0.581699346405,,,1.0,1.0,percentiles recomputed over 153 instruments
+Self-Injurious Thoughts and Behaviors Interview (SITBI),Self-Injurious Thoughts and Behaviors Interview (SITBI),71.0,41.0,30.0,0.5305555555555556,0.581699346405,,,1.0,1.0,percentiles recomputed over 153 instruments
+Massachusetts Youth Screening Instrument 2nd Version (MAYSI-2),Massachusetts Youth Screening Instrument – 2nd Version (MAYSI-2),47.0,43.0,4.0,0.6071428571428572,0.571350762527,,,3.0,3.0,percentiles recomputed over 153 instruments
+Schedule for Affective Disorders and Schizophrenia for School-Age Children,Schedule for Affective Disorders and Schizophrenia for School-Age Children,51.0,44.0,7.0,0.6007936507936508,0.567538126362,,,1.0,1.0,percentiles recomputed over 153 instruments
+5-item brief symptom rating scale (BSRS-5),5-item brief symptom rating scale (BSRS-5),50.0,45.0,5.0,0.6019841269841271,0.563180827887,,,2.0,2.0,percentiles recomputed over 153 instruments
+Mental Health Screening Tool for Suicide Risk (MHS: S),Mental Health Screening Tool for Suicide Risk (MHS: S),49.0,46.0,3.0,0.6023809523809524,0.562091503268,,,2.0,2.0,percentiles recomputed over 153 instruments
+"P4 ( 4‑item suicide‑risk screener assessing past attempts, plan, probability, and protective factors.)","P4 ( 4‑item suicide‑risk screener assessing past attempts, plan, probability, and protective factors.)",53.0,47.0,6.0,0.5920634920634921,0.551198257081,,,2.0,2.0,percentiles recomputed over 153 instruments
+Survival and Coping Beliefs subscale,Survival and Coping Beliefs subscale,92.0,48.0,44.0,0.5007936507936508,0.549019607843,,,1.0,1.0,percentiles recomputed over 153 instruments
+"Home, Education, Activities/peers, Drugs/alcohol, Suicidality, Emotions/behaviour, Discharge resources tool (HEADS-ED)","Home, Education, Activities/peers, Drugs/alcohol, Suicidality, Emotions/behaviour, Discharge resources tool (HEADS-ED)",37.0,49.0,-12.0,0.6694444444444444,0.542483660131,,,3.0,3.0,percentiles recomputed over 153 instruments
+Multi-Attitude Suicide Tendency Scale (MAST),Multi-Attitude Suicide Tendency Scale (MAST),56.0,50.0,6.0,0.5714285714285715,0.538671023965,,,2.0,2.0,percentiles recomputed over 153 instruments
+Suicidal Ideation Index of the General Health Questionnaire (GHQ-28),Suicidal Ideation Index of the General Health Questionnaire (GHQ-28),41.0,51.0,-10.0,0.6507936507936508,0.535403050109,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide History Interview (SHI),Suicide History Interview (SHI),63.0,52.0,11.0,0.5567460317460318,0.531590413943,,,1.0,1.0,percentiles recomputed over 153 instruments
+Modified Columbia-Suicide Severity Rating Scale (C-SSRS),Modified Columbia-Suicide Severity Rating Scale (C-SSRS),64.0,52.0,12.0,0.5567460317460318,0.531590413943,,,1.0,1.0,percentiles recomputed over 153 instruments
+Patient Health Questionnaire for adolescents (PHQ-A),Patient Health Questionnaire for adolescents (PHQ-A),57.0,54.0,3.0,0.5694444444444445,0.529411764706,,,3.0,3.0,percentiles recomputed over 153 instruments
+Okasha Suicidality Scale,Okasha Suicidality Scale,60.0,55.0,5.0,0.5650793650793652,0.52614379085,,,2.0,2.0,percentiles recomputed over 153 instruments
+Symptom Checklist-90 (SCL-90),Symptom Checklist-90 (SCL-90),65.0,56.0,9.0,0.5543650793650794,0.519063180828,,,1.0,1.0,percentiles recomputed over 153 instruments
+"Structured Clinical Interview for DSM-IV Axis I Disorders (First et al., 1997)","Structured Clinical Interview for DSM-IV Axis I Disorders (First et al., 1997)",66.0,56.0,10.0,0.5468253968253969,0.519063180828,,,1.0,1.0,percentiles recomputed over 153 instruments
+revised Pierce Suicidal Intent Scale (PSIS),revised Pierce Suicidal Intent Scale (PSIS),69.0,58.0,11.0,0.5369047619047619,0.507080610022,,,1.0,1.0,percentiles recomputed over 153 instruments
+Minnesota Multiphasic Personality Inventory (MMPI-3),Minnesota Multiphasic Personality Inventory (MMPI-3),48.0,59.0,-11.0,0.6063492063492064,0.506535947712,,,2.0,3.0,frequency 2 -> 3 (merge)
+Risk-Rescue Rating Scale (RRRS),Risk-Rescue Rating Scale (RRRS),112.0,60.0,52.0,0.4531746031746033,0.498366013072,,,2.0,2.0,percentiles recomputed over 153 instruments
+Suicidal Intrusions Attributes Scale (SINAS),Suicidal Intrusions Attributes Scale (SINAS),72.0,61.0,11.0,0.5273809523809524,0.495098039216,,,1.0,1.0,percentiles recomputed over 153 instruments
+SCID,Structured Clinical Interview for DSM-IV (SCID),73.0,62.0,11.0,0.526984126984127,0.494553376906,,,1.0,1.0,renamed to 'Structured Clinical Interview for DSM-IV (SCID)'
+suicidal ideation subscale of the suicidal risk scale,suicidal ideation subscale of the suicidal risk scale,88.0,63.0,25.0,0.5039682539682541,0.488562091503,,,1.0,1.0,percentiles recomputed over 153 instruments
+Columbia Suicide Severity Rating Scale  Clinical Practice Screener (C-SSRS screener),Columbia Suicide Severity Rating Scale  Clinical Practice Screener (C-SSRS screener),82.0,64.0,18.0,0.5075396825396826,0.485294117647,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Potential Scale (SPS),Suicide Potential Scale (SPS),83.0,64.0,19.0,0.5075396825396826,0.485294117647,,,1.0,1.0,percentiles recomputed over 153 instruments
+Modified Screening for Suicide Risk of Prisoners (Modified SSRP),Modified Screening for Suicide Risk of Prisoners (Modified SSRP),84.0,64.0,20.0,0.5075396825396826,0.485294117647,,,1.0,1.0,percentiles recomputed over 153 instruments
+Orbach & Mikulincer Mental Pain Scale,Orbach & Mikulincer Mental Pain Scale,75.0,67.0,8.0,0.5162698412698413,0.478213507625,,,1.0,1.0,percentiles recomputed over 153 instruments
+Computerized Adaptive Test Suicide Scale (CAT-SS),Computerized Adaptive Test Suicide Scale (CAT-SS),79.0,68.0,11.0,0.5126984126984128,0.476034858388,,,1.0,1.0,percentiles recomputed over 153 instruments
+Psychiatric Diagnostic Screening Questionnaire (PDSQ),Psychiatric Diagnostic Screening Questionnaire (PDSQ),80.0,69.0,11.0,0.5123015873015874,0.473311546841,,,1.0,1.0,percentiles recomputed over 153 instruments
+Inventory of Statements About Self-Injury (ISAS),Inventory of Statements About Self-Injury (ISAS),86.0,70.0,16.0,0.5071428571428572,0.472766884532,,,1.0,1.0,percentiles recomputed over 153 instruments
+Korean Version of the Self-Injurious Thoughts and Behaviors Interview for Kids (SITBI-K),Korean Version of the Self-Injurious Thoughts and Behaviors Interview for Kids (SITBI-K),143.0,70.0,73.0,0.4146825396825397,0.472766884532,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Assessment Scale Self-report version (SUAS-S),Suicide Assessment Scale Self-report version (SUAS-S),81.0,72.0,9.0,0.5083333333333333,0.472222222222,,,1.0,1.0,percentiles recomputed over 153 instruments
+Redeemer's University Suicidality Scale (RUSS),Redeemer's University Suicidality Scale (RUSS),91.0,72.0,19.0,0.501984126984127,0.472222222222,,,1.0,1.0,percentiles recomputed over 153 instruments
+Modular Assessment of Risk for Imminent Suicide (MARIS),Modular Assessment of Risk for Imminent Suicide (MARIS),87.0,74.0,13.0,0.5067460317460317,0.471132897603,,,1.0,1.0,percentiles recomputed over 153 instruments
+Columbia Suicide Severity Rating Scale-Lifetime version (C-SSRS),Columbia Suicide Severity Rating Scale-Lifetime version (C-SSRS),89.0,75.0,14.0,0.503968253968254,0.469498910675,,,1.0,1.0,percentiles recomputed over 153 instruments
+self-administered computerized version of the Kiddie Schedule for Affective Disorders and Schizophrenia for DSM-5 (Lifetime Version),self-administered computerized version of the Kiddie Schedule for Affective Disorders and Schizophrenia for DSM-5 (Lifetime Version),94.0,76.0,18.0,0.4996031746031746,0.467864923747,,,1.0,1.0,percentiles recomputed over 153 instruments
+"Historical, Clinical and Risk (HCR-20) Management scale","Historical, Clinical and Risk (HCR-20) Management scale",93.0,77.0,16.0,0.5000000000000001,0.467320261438,,,1.0,1.0,percentiles recomputed over 153 instruments
+Minnesota Multiphasic Personality Inventory Adolescent (MMPI-A),Minnesota Multiphasic Personality Inventory-Adolescent (MMPI-A),55.0,78.0,-23.0,0.5773809523809524,0.466775599129,,,1.0,1.0,renamed to 'Minnesota Multiphasic Personality Inventory-Adolescent (MMPI-A)'
+"RAPSS (Risk Assessment of People with Suicidal Symptoms, a structured suicide‑risk assessment tool )","RAPSS (Risk Assessment of People with Suicidal Symptoms, a structured suicide‑risk assessment tool )",95.0,79.0,16.0,0.496031746031746,0.461873638344,,,1.0,1.0,percentiles recomputed over 153 instruments
+Barwon Health suicide risk assessment instrument,Barwon Health suicide risk assessment instrument,96.0,79.0,17.0,0.494047619047619,0.461873638344,,,1.0,1.0,percentiles recomputed over 153 instruments
+Self-rated Columbia-Suicide Severity Rating Scale (CSSR),Self-rated Columbia-Suicide Severity Rating Scale (CSSR),97.0,81.0,16.0,0.4928571428571429,0.458605664488,,,2.0,2.0,percentiles recomputed over 153 instruments
+Tool for Assessment of Suicide Risk,Tool for Assessment of Suicide Risk,100.0,82.0,18.0,0.4861111111111111,0.457516339869,,,1.0,1.0,percentiles recomputed over 153 instruments
+Recurrence of Overdose Suicide Attempt (ROSA) index,Recurrence of Overdose Suicide Attempt (ROSA) index,99.0,83.0,16.0,0.4865079365079365,0.454248366013,,,1.0,1.0,percentiles recomputed over 153 instruments
+three-item scale adapted in French by Chabrol and Choquet,three-item scale adapted in French by Chabrol and Choquet,150.0,84.0,66.0,0.3988095238095239,0.453159041394,,,1.0,1.0,percentiles recomputed over 153 instruments
+mwTool,mwTool,101.0,85.0,16.0,0.4833333333333334,0.450980392157,,,1.0,1.0,percentiles recomputed over 153 instruments
+Arabic-validated Columbia-Suicide Severity Rating Scale (C-SSRS),Arabic-validated Columbia-Suicide Severity Rating Scale (C-SSRS),102.0,86.0,16.0,0.4801587301587302,0.448801742919,,,1.0,1.0,percentiles recomputed over 153 instruments
+Ultra Brief Checklist for Suicidality (UBCS),Ultra Brief Checklist for Suicidality (UBCS),104.0,87.0,17.0,0.475,0.444444444444,,,1.0,1.0,percentiles recomputed over 153 instruments
+Reasons for Living - Older Adults,Reasons for Living - Older Adults,191.0,88.0,103.0,0.3003968253968254,0.442265795207,,,1.0,2.0,frequency 1 -> 2 (merge)
+Suicidal Ideation Scale (SIS),Suicidal Ideation Scale (SIS),46.0,89.0,-43.0,0.6087301587301588,0.432461873638,,,2.0,1.0,frequency 2 -> 1 (merge)
+Suicide Attempt Self-Injury Interview (SASII),Suicide Attempt Self-Injury Interview (SASII),105.0,90.0,15.0,0.4638888888888889,0.43137254902,,,1.0,1.0,percentiles recomputed over 153 instruments
+eight-item Spanish Suicidality Scale (S-SS),eight-item Spanish Suicidality Scale (S-SS),107.0,91.0,16.0,0.4599206349206349,0.427015250545,,,1.0,1.0,percentiles recomputed over 153 instruments
+SS-S (Suicide Screening Tool),SS-S (Suicide Screening Tool),108.0,91.0,17.0,0.4599206349206349,0.427015250545,,,1.0,1.0,percentiles recomputed over 153 instruments
+Geriatric Suicide Ideation Scale (GSIS),Geriatric Suicide Ideation Scale (GSIS),113.0,93.0,20.0,0.4511904761904762,0.426470588235,,,1.0,1.0,percentiles recomputed over 153 instruments
+Item 15 of the Symptom Checklist-90-R,Item 15 of the Symptom Checklist-90-R,111.0,94.0,17.0,0.4535714285714285,0.423747276688,,,1.0,1.0,percentiles recomputed over 153 instruments
+Modified Suicide Stroop Task (M-SST),Modified Suicide Stroop Task (M-SST),110.0,95.0,15.0,0.4551587301587301,0.421568627451,,,1.0,1.0,percentiles recomputed over 153 instruments
+VA Comprehensive Suicide Risk Evaluation (CSRE),VA Comprehensive Suicide Risk Evaluation (CSRE),120.0,96.0,24.0,0.4476190476190476,0.418300653595,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Exposure Experience Screener (SEES),Suicide Exposure Experience Screener (SEES),122.0,97.0,25.0,0.442063492063492,0.417211328976,,,1.0,1.0,percentiles recomputed over 153 instruments
+Mental Wellness Tool-13 (mwTool-13),Mental Wellness Tool-13 (mwTool-13),118.0,98.0,20.0,0.4488095238095238,0.412309368192,,,1.0,1.0,percentiles recomputed over 153 instruments
+DetectaWeb-Distress Scale,DetectaWeb-Distress Scale,124.0,98.0,26.0,0.4376984126984127,0.412309368192,,,1.0,1.0,percentiles recomputed over 153 instruments
+,Chem-Sex Inventory (CSI),,98.0,,,0.412309368192,,,,1.0,new name (renamed or merged)
+ERS Suicide Risk Scale (Emergency Room Suicide Risk Scale),ERS Suicide Risk Scale (Emergency Room Suicide Risk Scale),127.0,101.0,26.0,0.4345238095238095,0.408496732026,,,1.0,1.0,percentiles recomputed over 153 instruments
+,Plutchik’s Suicide Risk Scale,,101.0,,,0.408496732026,,,,1.0,new name (renamed or merged)
+Beck Lethality Scale (BLS),Beck Lethality Scale (BLS),176.0,103.0,73.0,0.3551587301587302,0.407407407407,,,1.0,1.0,percentiles recomputed over 153 instruments
+Patient Health Questionnaire Modified for Teenagers (PHQ-9M),Patient Health Questionnaire Modified for Teenagers (PHQ-9M),125.0,104.0,21.0,0.4345238095238095,0.406318082789,,,1.0,1.0,percentiles recomputed over 153 instruments
+McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD),McLean Screening Instrument for Borderline Personality Disorder (MSI-BPD),123.0,105.0,18.0,0.4400793650793651,0.404139433551,,,1.0,1.0,percentiles recomputed over 153 instruments
+Minnesota Multiphasic Personality Inventory-2 (MMPI-2),Minnesota Multiphasic Personality Inventory-2 (MMPI-2),77.0,106.0,-29.0,0.513888888888889,0.397603485839,,,1.0,1.0,percentiles recomputed over 153 instruments
+Multidimensional Capability for Suicide Scale (MCSS),Multidimensional Capability for Suicide Scale (MCSS),133.0,106.0,27.0,0.4242063492063492,0.397603485839,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Assessment Kit-Modified Interview (SAK-MI),Suicide Assessment Kit-Modified Interview (SAK-MI),130.0,108.0,22.0,0.4273809523809523,0.397058823529,,,1.0,1.0,percentiles recomputed over 153 instruments
+Scale of Resilience to Suicide Attempts (SRSA),Scale of Resilience to Suicide Attempts (SRSA),131.0,108.0,23.0,0.426984126984127,0.397058823529,,,1.0,1.0,percentiles recomputed over 153 instruments
+,Brief Adolescent Depression Screen (BADS),,110.0,,,0.395424836601,,,,1.0,new name (renamed or merged)
+DSM-5-TR Self-Rated Level 1 Cross-Cutting Measure (CCSM-Item-12),DSM-5-TR Self-Rated Level 1 Cross-Cutting Measure (CCSM-Item-12),136.0,111.0,25.0,0.4206349206349206,0.393246187364,,,1.0,1.0,percentiles recomputed over 153 instruments
+Chinese language Suicide Screening Questionnaire-Observer Rating (CL-SSQ-OR),Chinese language Suicide Screening Questionnaire-Observer Rating (CL-SSQ-OR),135.0,112.0,23.0,0.4218253968253969,0.391612200436,,,1.0,1.0,percentiles recomputed over 153 instruments
+Brief Suicide Cognitions Scale (B-SCS),Brief Suicide Cognitions Scale (B-SCS),142.0,113.0,29.0,0.4174603174603175,0.38779956427,,,1.0,1.0,percentiles recomputed over 153 instruments
+Diagnostic Interview for Genetic Studies (DIGS),Diagnostic Interview for Genetic Studies (DIGS),137.0,114.0,23.0,0.4198412698412699,0.387254901961,,,1.0,1.0,percentiles recomputed over 153 instruments
+Schedule for Affective Disorders and Schizophrenia Lifetime and Anxiety disorder version,Schedule for Affective Disorders and Schizophrenia Lifetime and Anxiety disorder version,138.0,114.0,24.0,0.4198412698412699,0.387254901961,,,1.0,1.0,percentiles recomputed over 153 instruments
+Columbia-Suicide Severity Rating Scale-Children Baseline Screening (C-SSRS),Columbia-Suicide Severity Rating Scale-Children Baseline Screening (C-SSRS),141.0,114.0,27.0,0.4174603174603175,0.387254901961,,,1.0,1.0,percentiles recomputed over 153 instruments
+Mini-International Neuropsychiatric Interview (MINI) suicidality module,Mini-International Neuropsychiatric Interview (MINI) suicidality module,148.0,117.0,31.0,0.4011904761904762,0.381263616558,,,1.0,1.0,percentiles recomputed over 153 instruments
+Kiddie-Computerized Adaptive Test-Suicide Scale (K-CAT-SS),Kiddie-Computerized Adaptive Test-Suicide Scale (K-CAT-SS),144.0,118.0,26.0,0.4103174603174603,0.37962962963,,,1.0,1.0,percentiles recomputed over 153 instruments
+Death/Suicide Implicit Association Test (DS-IAT),Death/Suicide Implicit Association Test (DS-IAT),149.0,119.0,30.0,0.3996031746031747,0.371459694989,,,1.0,1.0,percentiles recomputed over 153 instruments
+MDRS-7 (Montgomery Asberg Depression Rating Scale),MDRS-7 (Montgomery Asberg Depression Rating Scale),152.0,120.0,32.0,0.3960317460317461,0.364923747277,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Crisis Scale (SCI),Suicide Crisis Scale (SCI),154.0,121.0,33.0,0.3916666666666666,0.363834422658,,,1.0,1.0,percentiles recomputed over 153 instruments
+Quick Inventory of Depressive Symptomatology (QIDS),Quick Inventory of Depressive Symptomatology (QIDS),151.0,122.0,29.0,0.3976190476190477,0.363289760349,,,1.0,1.0,percentiles recomputed over 153 instruments
+Case-finding and Help Assessment Tool (YouthCHAT),Case-finding and Help Assessment Tool (YouthCHAT),162.0,122.0,40.0,0.3845238095238095,0.363289760349,,,1.0,1.0,percentiles recomputed over 153 instruments
+Childhood Acuity of Psychiatric Illness scale (CAPI),Childhood Acuity of Psychiatric Illness scale (CAPI),157.0,124.0,33.0,0.3873015873015873,0.357843137255,,,1.0,1.0,percentiles recomputed over 153 instruments
+Child and Adolescent Needs and Strengths Mental Health (CANS-MH 3.0),Child and Adolescent Needs and Strengths Mental Health (CANS-MH 3.0),158.0,124.0,34.0,0.3873015873015873,0.357843137255,,,1.0,1.0,percentiles recomputed over 153 instruments
+Personality Inventory for DSM-5 (PID-5),Personality Inventory for DSM-5 (PID-5),155.0,126.0,29.0,0.3884920634920635,0.354575163399,,,1.0,1.0,percentiles recomputed over 153 instruments
+QIDS-SR16 (QIDS‑SR16 = a 16‑item self‑report depression severity scale covering the 9 DSM symptom domains.),QIDS-SR16 (QIDS‑SR16 = a 16‑item self‑report depression severity scale covering the 9 DSM symptom domains.),161.0,127.0,34.0,0.3849206349206349,0.351851851852,,,2.0,2.0,percentiles recomputed over 153 instruments
+Inventory of Depression and Anxiety Symptoms-II (IDAS-II),Inventory of Depression and Anxiety Symptoms-II (IDAS-II),164.0,128.0,36.0,0.3813492063492064,0.350762527233,,,1.0,1.0,percentiles recomputed over 153 instruments
+A-LIFE Self-Injurious/Suicidal Behavior Scale,A-LIFE Self-Injurious/Suicidal Behavior Scale,167.0,129.0,38.0,0.375,0.347494553377,,,1.0,1.0,percentiles recomputed over 153 instruments
+Patient Safety Screener-3,Patient Safety Screener-3,202.0,130.0,72.0,0.276984126984127,0.340413943355,,,1.0,1.0,percentiles recomputed over 153 instruments
+electronic Columbia-Suicide Severity Rating Scale (eC-SSRS),electronic Columbia-Suicide Severity Rating Scale (eC-SSRS),171.0,131.0,40.0,0.3638888888888889,0.339324618736,,,1.0,1.0,percentiles recomputed over 153 instruments
+caregiver-STBs screener,caregiver-STBs screener,170.0,132.0,38.0,0.3646825396825397,0.338779956427,,,1.0,1.0,percentiles recomputed over 153 instruments
+International Suicide Prevention Trial (InterSePT) Scale for Suicidal Thinking (ISST),International Suicide Prevention Trial (InterSePT) Scale for Suicidal Thinking (ISST),174.0,133.0,41.0,0.3599206349206349,0.335511982571,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Rumination Scale (SRS),Suicide Rumination Scale (SRS),177.0,134.0,43.0,0.3531746031746032,0.331154684096,,,1.0,1.0,percentiles recomputed over 153 instruments
+CYP-MH SAPHe Tool,CYP-MH SAPHe Tool,175.0,135.0,40.0,0.3579365079365079,0.32734204793,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicidal Possibility Scale,Suicidal Possibility Scale,183.0,136.0,47.0,0.3436507936507937,0.322440087146,,,1.0,1.0,percentiles recomputed over 153 instruments
+,Goldbergs General Health Questionnaire (GHQ-28),,137.0,,,0.319716775599,,,,1.0,new name (renamed or merged)
+Inventory of Depressive Symptoms-Clinician Rated-30 (IDSC-30),Inventory of Depressive Symptoms-Clinician Rated-30 (IDSC-30),182.0,138.0,44.0,0.3456349206349207,0.314814814815,,,1.0,1.0,percentiles recomputed over 153 instruments
+University Personality Inventory (UPI),University Personality Inventory (UPI),186.0,139.0,47.0,0.3281746031746032,0.302287581699,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Status Form,Suicide Status Form,187.0,140.0,47.0,0.3150793650793651,0.293572984749,,,1.0,1.0,percentiles recomputed over 153 instruments
+Short-Term Assessment of Risk and Treatability (START),Short-Term Assessment of Risk and Treatability (START),188.0,141.0,47.0,0.3095238095238095,0.282679738562,,,1.0,1.0,percentiles recomputed over 153 instruments
+MINI-KID,MINI-KID,163.0,142.0,21.0,0.3841269841269841,0.277233115468,,,1.0,1.0,percentiles recomputed over 153 instruments
+Korean Geriatric Suicidal Risk Scale,Korean Geriatric Suicidal Risk Scale,193.0,143.0,50.0,0.2865079365079365,0.272331154684,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Risk Scale for Medical Inpatients,Suicide Risk Scale for Medical Inpatients,195.0,143.0,52.0,0.2865079365079365,0.272331154684,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicidal Imagery Questionnaire (SIQ),Suicidal Imagery Questionnaire (SIQ),196.0,143.0,53.0,0.2865079365079365,0.272331154684,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicidal Dangerousness Scale for Military Soldiers,Suicidal Dangerousness Scale for Military Soldiers,197.0,143.0,54.0,0.2865079365079365,0.272331154684,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Resilience Inventory (SRI),Suicide Resilience Inventory (SRI),199.0,143.0,56.0,0.2865079365079365,0.272331154684,,,1.0,1.0,percentiles recomputed over 153 instruments
+Suicide Risk Screening Scale for Incarcerated Offenders (SRSSIO),Suicide Risk Screening Scale for Incarcerated Offenders (SRSSIO),200.0,143.0,57.0,0.2865079365079365,0.272331154684,,,1.0,1.0,percentiles recomputed over 153 instruments
+Oxford Self-harm in Prison screening tool,Oxford Self-harm in Prison screening tool,209.0,149.0,60.0,0.1972222222222222,0.264705882353,,,1.0,1.0,percentiles recomputed over 153 instruments
+Oxford Mental Illness and Suicide (OxMIS),Oxford Mental Illness and Suicide (OxMIS),181.0,150.0,31.0,0.3460317460317461,0.242919389978,,,1.0,1.0,scope changed to comprehensive
+Harkavy Asnis Suicide Scale,Harkavy Asnis Suicide Scale,206.0,151.0,55.0,0.2333333333333333,0.221677559913,,,1.0,1.0,percentiles recomputed over 153 instruments
+Concise Health Risk Tracking (CHRT) Scale,Concise Health Risk Tracking (CHRT) Scale,210.0,151.0,59.0,0.15,0.221677559913,,,1.0,1.0,percentiles recomputed over 153 instruments
+Structured Clinical Interview for DSM-5 Research (SCID-5-RV),Structured Clinical Interview for DSM-5 Research (SCID-5-RV),207.0,153.0,54.0,0.2218253968253968,0.204793028322,,,1.0,1.0,percentiles recomputed over 153 instruments
+Youth Risk Behavior Surveillance System (YRBSS),,21.0,,,0.7531746031746032,,,,3.0,,removed from scope: Population surveillance/epidemiological survey
+Suicide Assessment 5-step Evaluation and Triage (SAFE-T),,27.0,,,0.728968253968254,,,,3.0,,removed from scope: Framework/Program/Protocol/Toolkit
+Literacy of Suicide Scale (LOSS),,36.0,,,0.6702380952380952,,,,2.0,,removed from scope: Attitude/Stigma/Literacy measure
+Assessment of the Frequency and Extent of the Desire to Die (AFEDD),,40.0,,,0.6527777777777778,,,,1.0,,"removed from scope: Desire-to-die measure in serious illness, not a suicide-risk measure"
+"Suicidal Intent Scale (Beck et al., 1974)",,43.0,,,0.6301587301587303,,,,1.0,,removed
+Larysuicide,,52.0,,,0.5988095238095238,,,,1.0,,removed
+Desire for Death Rating Scale (DDRS),,58.0,,,0.5694444444444444,,,,1.0,,"removed from scope: Desire-to-die measure in serious illness, not a suicide-risk measure"
+Schedule of Attitudes toward Hastened Death (SAHD),,59.0,,,0.5694444444444444,,,,1.0,,removed
+Suicide Risk-Factor Data Query Tool (SURF-DQT),,61.0,,,0.5642857142857144,,,,1.0,,removed from scope: Data query/decision-support/detection system
+Screening Wizard,,67.0,,,0.546031746031746,,,,3.0,,removed from scope: Broad psychosocial screen; suicide risk not a defined item/subscale
+Self-Injurious Thoughts and Behaviors Questionnaire-Nonsuicidal (SITBQ-NS),,68.0,,,0.5452380952380952,,,,1.0,,removed from scope: Non-suicidal self-injury measure
+13-item Suicidal Ideation Sub-Scale (C-SIS),,70.0,,,0.5369047619047619,,,,1.0,,removed
+World Mental Health Survey,,74.0,,,0.5198412698412699,,,,1.0,,removed from scope: Population surveillance/epidemiological survey
+Suicide Crisis Syndrome (SCS),,76.0,,,0.5146825396825397,,,,1.0,,"removed from scope: Ambiguous generic label, not a specific named instrument"
+Suicide Prevention Toolkit for Rural Primary Care,,78.0,,,0.5130952380952382,,,,1.0,,removed from scope: Framework/Program/Protocol/Toolkit
+Safety Planning Intervention (SPI),,85.0,,,0.5075396825396825,,,,3.0,,removed from scope: Intervention
+Personal Suicide Stigma Questionnaire (PSSQ),,90.0,,,0.5035714285714286,,,,1.0,,removed from scope: Attitude/Stigma/Literacy measure
+Attitude Towards Suicide Scale (ATTS),,98.0,,,0.4900793650793651,,,,1.0,,removed from scope: Attitude/Stigma/Literacy measure
+Proxy Mental Wellness Tool-3 (mwTool-3-proxy),,103.0,,,0.4761904761904762,,,,1.0,,removed from scope: Broad psychosocial screen; suicide risk not a defined item/subscale
+Suicidal Ideation Questionnaire-Junior,,106.0,,,0.4603174603174603,,,,1.0,,removed
+structured suicide risk assessment tool,,109.0,,,0.4575396825396826,,,,1.0,,"removed from scope: Ambiguous generic label, not a specific named instrument"
+Yatt Suicide Attitude Scale (YSAS),,114.0,,,0.4503968253968254,,,,1.0,,removed from scope: Attitude/Stigma/Literacy measure
+Zero Suicide (ZS),,115.0,,,0.4492063492063491,,,,1.0,,removed from scope: Framework/Program/Protocol/Toolkit
+Suicide Prevention Pathway (SPP) audit tool,,116.0,,,0.4492063492063491,,,,1.0,,removed
+Collaborative Assessment of Suicide Events (CASE) Shawn Shea Model,,117.0,,,0.4492063492063491,,,,1.0,,removed from scope: Framework/Program/Protocol/Toolkit
+VA Suicide Risk Identification Strategy,,119.0,,,0.4476190476190476,,,,1.0,,removed from scope: Framework/Program/Protocol/Toolkit
+Brief Suicide Safety Assessment Guide,,121.0,,,0.4432539682539682,,,,1.0,,removed from scope: Framework/Program/Protocol/Toolkit
+Plutchik Suicide Risk Scale,,126.0,,,0.4345238095238095,,,,1.0,,removed
+Bangla Literacy of Suicide Scale (LOSS-B),,128.0,,,0.4305555555555556,,,,1.0,,removed from scope: Attitude/Stigma/Literacy measure
+Bangla Stigma of Suicide Scale (SOSS-B),,129.0,,,0.4305555555555556,,,,1.0,,removed from scope: Attitude/Stigma/Literacy measure
+Tree Hole Intelligent Agent,,134.0,,,0.4234126984126984,,,,1.0,,removed from scope: Data query/decision-support/detection system
+iFightDepression,,139.0,,,0.419047619047619,,,,1.0,,removed from scope: Intervention
+"Depression, Anxiety and Stress Scale (DASS-21)",,140.0,,,0.4178571428571429,,,,1.0,,removed from scope: General mental-health measure without a suicide item/subscale
+National Comorbidity Survey,,145.0,,,0.4091269841269842,,,,1.0,,removed from scope: Population surveillance/epidemiological survey
+Patterson Suicide Risk Assessment Tool,,146.0,,,0.4071428571428572,,,,1.0,,merged into 'SAD PERSONS Scale (SPS)'
+Gatekeeper Self-Efficacy Scale (GSKES),,147.0,,,0.4067460317460318,,,,1.0,,removed from scope: Clinician/gatekeeper competency or training-outcome measure
+Male Depression Risk Scale (MDRS-22),,153.0,,,0.3960317460317461,,,,1.0,,removed from scope: General mental-health measure without a suicide item/subscale
+"MyHEARTSMAP digital psychosocial self-assessment ( a digital youth mental‑health assessment that evaluates 10 domains: Home, Education, Activities, Relationships, Thoughts/Emotions, Substances, Safety, Sexual Health, Medical, and Services.)",,156.0,,,0.3873015873015873,,,,1.0,,removed from scope: Broad psychosocial screen; suicide risk not a defined item/subscale
+Suicide Behaviors Questionnaire Autism Spectrum Conditions (SBQ-ASC),,159.0,,,0.3869047619047619,,,,1.0,,removed
+Suicide Intervention Response Inventory (SIRI-2-VF),,160.0,,,0.3849206349206349,,,,1.0,,removed from scope: Clinician/gatekeeper competency or training-outcome measure
+Lifeline's Pre-Chat Survey (PCS),,165.0,,,0.3797619047619048,,,,1.0,,removed
+WHO Composite International Diagnostic Interview (CIDI),,166.0,,,0.3793650793650793,,,,1.0,,removed from scope: General diagnostic interview / survey instrument
+Comprehensive Suicide Risk Assessment,,168.0,,,0.375,,,,1.0,,"removed from scope: Ambiguous generic label, not a specific named instrument"
+Piotrowski suicidal protocol,,169.0,,,0.3726190476190476,,,,1.0,,removed
+The Non-Suicidal Self-Injury Assessment Tool (NSSI-AT),,172.0,,,0.3607142857142857,,,,1.0,,removed from scope: Non-suicidal self-injury measure
+"MHSAFE probes (Mental Health, Suicide ideation, Suicide attempts, Affect, Family/Friends, Events)",,173.0,,,0.3607142857142857,,,,1.0,,removed from scope: Framework/Program/Protocol/Toolkit
+Alexian Brothers Urge to Self-Injure Scale (ABUSI),,178.0,,,0.3511904761904762,,,,1.0,,removed from scope: Non-suicidal self-injury measure
+Clinician Administered Nonsuicidal Self-Injury Disorder Index (CANDI),,179.0,,,0.3476190476190476,,,,1.0,,removed
+Goldberg General Health Questionnaire (GHQ-28),,180.0,,,0.3472222222222222,,,,1.0,,removed
+Child Behavior Checklist (CBCL),,184.0,,,0.3428571428571429,,,,1.0,,removed from scope: General mental-health measure without a suicide item/subscale
+The Tool for Evaluating Media Portrayals of Suicide (TEMPOS),,185.0,,,0.3388888888888889,,,,1.0,,removed
+School Suicide Policy Evaluation Tool (SSPET),,189.0,,,0.303968253968254,,,,1.0,,removed
+Stanley Brown Safety Plan,,190.0,,,0.3039682539682539,,,,1.0,,removed
+SRFL-OA,,192.0,,,0.3003968253968254,,,,1.0,,removed
+Measurement of Suicidal Protection,,194.0,,,0.2865079365079365,,,,1.0,,"removed from scope: Protective-factor questionnaire, not a suicide-risk measure"
+Screening for Depression and Thoughts of Suicide,,198.0,,,0.2865079365079365,,,,1.0,,"removed from scope: Ambiguous generic label, not a specific named instrument"
+US National Comorbidity Survey (NCS),,201.0,,,0.2853174603174603,,,,1.0,,removed from scope: Population surveillance/epidemiological survey
+Deliberate Self-Harm Inventory (DSHI),,203.0,,,0.2698412698412698,,,,1.0,,removed from scope: Non-suicidal self-injury measure
+Commanders Service Member Safety Risk Assessment scale,,204.0,,,0.2634920634920635,,,,1.0,,removed
+Skills based Training on Risk Management (STORM),,205.0,,,0.2444444444444444,,,,1.0,,removed
+StopBlues,,208.0,,,0.2158730158730158,,,,1.0,,removed from scope: Intervention

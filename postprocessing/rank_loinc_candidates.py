@@ -1,6 +1,6 @@
 """
 Statistical ranking of the suicide screening/assessment instruments in the frozen registry
-(151 in registry v1; see build_tool_kpi_join.py) as
+(153 in registry v1 as amended 2026-12-14; see build_tool_kpi_join.py) as
 candidates for LOINC standardization, using all 12 extracted KPI fields rather than tool
 frequency alone -- the central methodological upgrade over the earlier (Frontiers) version,
 which picked five candidates by frequency plus unquantified assertions about openness and
@@ -54,7 +54,8 @@ OUT_RANKED = f"{SUPP}/loinc_candidate_ranking.csv"
 LOINC_VERIFICATION = {
     "Columbia-Suicide Severity Rating Scale (C-SSRS)": {
         "already_in_loinc": True, "open_access": "open",
-        "note": "Multiple existing LOINC codes (e.g. 93245-9, 93373-9).",
+        "note": "Multiple existing LOINC codes, including the C-SSRS screener panel "
+                "(e.g. 93245-9, 93373-9).",
     },
     "Columbia Suicide Severity Rating Scale (C-SSRS) Screen version": {
         "already_in_loinc": True, "open_access": "open",
@@ -70,7 +71,7 @@ LOINC_VERIFICATION = {
                 "not freely accessible.",
     },
     "Mini International Neuropsychiatric Interview (MINI)": {
-        "already_in_loinc": False, "open_access": "licensed",
+        "already_in_loinc": False, "open_access": "proprietary",
         "note": "No LOINC panel found; requires a use license from the copyright holder "
                 "for any use, including research.",
     },
@@ -90,12 +91,12 @@ LOINC_VERIFICATION = {
                 "Assessment Resources (PAR), Inc., not freely accessible.",
     },
     "Computerized Adaptive Screen for Suicidal Youth (CASSY)": {
-        "already_in_loinc": False, "open_access": "licensed",
+        "already_in_loinc": False, "open_access": "proprietary",
         "note": "No LOINC panel found; licensed exclusively through Adaptive Testing "
                 "Technologies.",
     },
     "Suicide Ideation and Behavior Assessment Tool (SIBAT)": {
-        "already_in_loinc": False, "open_access": "licensed",
+        "already_in_loinc": False, "open_access": "proprietary",
         "note": "No LOINC panel found; distributed under license via Mapi Research "
                 "Trust/ePROVIDE and developed in connection with a branded "
                 "pharmaceutical product.",
@@ -109,11 +110,10 @@ LOINC_VERIFICATION = {
                 "licensed Beck Scale for Suicide Ideation (BSS).",
     },
     "Self-rating Idea of Suicide Scale (SIOSS)": {
-        "already_in_loinc": False, "open_access": "proprietary",
-        "note": "No LOINC panel found; no publisher or licensing platform could be "
-                "identified publicly, so proprietary status reflects direct "
-                "verification by the study's co-authors rather than a citable "
-                "third-party source.",
+        "already_in_loinc": False, "open_access": "no information available",
+        "note": "No LOINC panel found; no publisher, licensing platform or open licence "
+                "could be identified publicly (changed 2026-12-07 from 'proprietary', for "
+                "which no documented source exists).",
     },
     "Suicide Crisis Inventory-2": {
         "already_in_loinc": False, "open_access": "no information available",
@@ -124,7 +124,7 @@ LOINC_VERIFICATION = {
                 "facilitates access to instruments, questionnaires, measures, scales, "
                 "and tests, but the listing itself does not confirm open-access status.",
     },
-    "Depressive Symptom Inventory-Suicidality Subscale": {
+    "Depressive Symptom Inventory-Suicidality Subscale (DSI-SS)": {
         "already_in_loinc": False, "open_access": "no information available",
         "note": "No LOINC panel found; no publicly available information could be "
                 "found confirming open-access status. Listed on Mapi Research "
@@ -250,8 +250,12 @@ def main():
          "pct_population", "pct_condition", "pct_scope"]
     ].mean(axis=1)
 
-    stats = stats.sort_values("composite_score", ascending=False).reset_index(drop=True)
-    stats.insert(0, "rank", stats.index + 1)
+    # Ties: tied raw values share the average percentile rank (above), and instruments with
+    # identical composite scores share a rank ("1224" ranking), listed alphabetically.
+    stats["composite_score"] = stats["composite_score"].round(12)
+    stats = stats.sort_values(["composite_score", "canonical_tool_name"],
+                              ascending=[False, True]).reset_index(drop=True)
+    stats.insert(0, "rank", stats["composite_score"].rank(ascending=False, method="min").astype(int))
 
     stats["already_in_loinc"] = stats["canonical_tool_name"].map(
         lambda n: LOINC_VERIFICATION.get(n, {}).get("already_in_loinc")

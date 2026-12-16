@@ -1,0 +1,3 @@
+scenario,description,instruments,review_records,review_articles,records,articles,spearman_vs_published,published_top15_retained
+primary_study_countries,Geographic breadth from primary studies only,153,125,44,561,386,0.938,14
+exclude_review_records,Review-article records left out of every criterion,129,125,44,561,386,0.884,12

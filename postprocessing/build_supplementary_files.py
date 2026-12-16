@@ -1,7 +1,7 @@
 """
 Builds all five Additional files (XLSX, plus one CSV per data sheet) for the
 BMC manuscript:
-  - Additional file 1: the frozen instrument registry (151 suicide screening/assessment
+  - Additional file 1: the frozen instrument registry (153 suicide screening/assessment
     instruments in v1) with frequency, scope and the domain expert's justification/reference,
     plus a sheet recording what happened to every tool the pipeline extracted (retained,
     renamed, merged or removed, with the reason).
@@ -19,6 +19,7 @@ import pandas as pd
 REGISTRY_CSV = "data/registry/instrument_registry_v1.csv"
 REGISTRY_META = "data/registry/instrument_registry_v1.meta.json"
 REGISTRY_CHANGES_CSV = "data/registry/registry_changes_v1.csv"
+PRE_CLASSIFICATION_CSV = "data/registry/pre_classification_changes.csv"
 RANKING_CSV = f"{SUPP}/loinc_candidate_ranking.csv"
 
 OUT_DIR = f"{REV}"
@@ -80,16 +81,27 @@ def build_additional_file_1():
         "reference_or_note": "Reference / Note",
     })
 
+    # Changes between the originally submitted tool list (210 tools) and instrument classification.
+    pre = pd.read_csv(PRE_CLASSIFICATION_CSV).rename(columns={
+        "original_submission_tool_name": "Tool Name (original submission)",
+        "records": "Records", "outcome": "Outcome", "reason": "Reason"})
+    pre_n_orig = (meta["pipeline_tools"]
+                  + (pre.Outcome == "removed before instrument classification").sum()
+                  + pre.Outcome.str.startswith("merged").sum() - (pre.Outcome == "added").sum())
+    assert pre_n_orig == 210, pre_n_orig
+    amend = "; amended " + meta["amendments"][-1]["date"] if meta.get("amendments") else ""
+
     readme = pd.DataFrame({
         "Sheet / Column": [
             "Instruments", "  Rank (by Frequency)", "  Canonical Tool Name", "  Scope",
             "  Frequency", "  Justification / Reference",
             "Removed, Merged, Renamed",
+            "Before Classification",
         ],
         "Description": [
             f"The {n} suicide screening and/or assessment instruments identified in the "
             f"769-article corpus and retained for analysis (registry {meta['version']}, "
-            f"{meta['date']}).",
+            f"{meta['date']}{amend}).",
             f"Rank among the {n} instruments, ordered by frequency (descending).",
             "The human-verified canonical name for the instrument, after two-stage resolution "
             "of raw tool-name mentions (see Methods, Tool-name resolution methodology).",
@@ -99,9 +111,17 @@ def build_additional_file_1():
             "Primary source supporting the instrument's classification as a suicide "
             "screening/assessment instrument.",
             f"Every other tool name the pipeline extracted and resolved "
-            f"({meta['pipeline_tools'] - n} in total), with its outcome: renamed (spelling "
+            f"({len(changes)} in total), with its outcome: renamed (spelling "
             f"corrected), merged (counted under another instrument), or removed as not a "
             f"suicide screening/assessment instrument, with the reason.",
+            f"How the {pre_n_orig} suicide-related tools of the original submission became the "
+            f"{meta['pipeline_tools']} tools that the domain expert classified: "
+            f"{(pre.Outcome == 'removed before instrument classification').sum()} removed in a review by the "
+            f"authors ({pre.loc[pre.Outcome == 'removed before instrument classification', 'Records'].sum()} records; "
+            f"each removal confirmed by the domain expert), "
+            f"{pre.Outcome.str.startswith('merged').sum()} merged into an existing entry, "
+            f"{pre.Outcome.str.startswith('one record reassigned').sum()} record reassigned to another "
+            f"instrument, and {(pre.Outcome == 'added').sum()} added that had been coded as unclear.",
         ],
     })
 
@@ -109,8 +129,10 @@ def build_additional_file_1():
         readme.to_excel(writer, sheet_name="README", index=False)
         df.to_excel(writer, sheet_name="Instruments", index=False)
         changes.to_excel(writer, sheet_name="Removed, Merged, Renamed", index=False)
+        pre.to_excel(writer, sheet_name="Before Classification", index=False)
     write_csv(df, "Additional_file_1_Instruments.csv")
     write_csv(changes, "Additional_file_1_Removed_Merged_Renamed.csv")
+    write_csv(pre, "Additional_file_1_Before_Classification.csv")
     print(f"Wrote {OUT_FILE1} ({n} instruments; {len(changes)} renamed/merged/removed)")
 
 
@@ -161,12 +183,14 @@ def build_additional_file_2():
         "Notes": [
             f"Full statistical ranking of all {n} suicide screening/assessment instruments "
             "retained from the 769-article corpus (see manuscript Methods, Statistical ranking of LOINC "
-            "candidates), not just the top-15 excerpt shown in the main text (Table 5).",
+            "candidates), not just the top-15 excerpt shown in the main text (Table 7).",
             "",
             "Composite Score = the unweighted mean of six percentile-rank columns "
             "(Frequency, Geographic Breadth, Setting Breadth, Population Coverage, "
             f"Condition Breadth, Suicide-Specificity), each computed across all {n} instruments. "
-            "Equal weighting was pre-specified and not tuned to favor any tool.",
+            "Equal weighting was pre-specified and not tuned to favor any tool. Tied raw values "
+            "share the average percentile rank; instruments with identical composite scores share "
+            "a rank and are listed alphabetically.",
             "",
             "\"Already in LOINC?\" and \"Open Access Status\" were verified by hand "
             "against loinc.org and each instrument's publisher/copyright holder for the "
@@ -264,7 +288,7 @@ def build_additional_file_3():
         ("Development set", "Annotator 1 (the consensus of two domain experts; individual annotations not "
                             "retained) vs Annotator 2 (KSm), 20 articles. Annotator 1's two confirmed recording "
                             "errors (sheet Dev Corrections) are applied."),
-        ("Held-out set", "Held-out Annotators A (BG) and B (CH), 30 articles, annotated independently."),
+        ("Held-out set", "Held-out Annotators A (GD) and B (HA), 30 articles, annotated independently."),
         ("Methods", "studies_tool and tool_type: exact agreement, Cohen's kappa and Gwet's AC1 with 95% "
                     "bootstrap CIs (5,000 resamples over articles). tool_name: abbreviation Jaccard >= 0.5 "
                     "(semantic similarity above the chance 95th percentile when neither answer gives an "
@@ -311,6 +335,8 @@ def build_additional_file_4():
         "annotator_B": "Annotator B", "basis": "Basis", "recommendation_source": "Recommendation source",
         "resolution": "Resolution", "final_value": "Final value", "decided_by": "Decided by",
         "date": "Date", "adjudicator_note": "Adjudicator note"})
+    log["Recommendation source"] = log["Recommendation source"].replace(
+        "AI-prepared (evidence quoted from article)", "evidence quoted from article")
     acc = relabel(pd.read_csv(f"{SUPP}/heldout_eval_field_accuracy.csv"))
     acc = acc[[c for c in ["variant"] + list(SUMMARY_COLS) if c in acc.columns]].rename(
         columns={"variant": RUN_COL, **SUMMARY_COLS})
@@ -339,15 +365,15 @@ def build_additional_file_4():
     readme = [
         ("Purpose", "Independent held-out validation of the extraction pipeline (manuscript: Methods, "
                     "Evaluation: held-out validation set; Results, Held-out validation)."),
-        ("Sample", f"{len(sample)} articles drawn at random (stratified; seed 20261126) from the 750 corpus "
-                   "articles that were neither development articles nor without pipeline output."),
-        ("Reference", "Annotated independently by Held-out Annotators A (BG) and B (CH); disagreements "
-                      "adjudicated by KSa, who reviewed AI-prepared, page-quoted evidence and recommendations "
-                      "and made every decision (sheet Adjudication Log)."),
+        ("Sample", f"{len(sample)} articles drawn at random (stratified; seed 20261126) from 749 of the 769 "
+                   "corpus articles: the 20 development articles that are part of the corpus were excluded."),
+        ("Reference", "Annotated independently by Held-out Annotators A (GD) and B (HA); disagreements "
+                      "adjudicated by KSa, who reviewed page-quoted evidence from each article and made every "
+                      "decision (sheet Adjudication Log)."),
         (RUN_COL, "Before the '|', which pipeline run is compared with the reference: 'rerun' = the "
                   "pipeline rerun on the 30 PDFs for this evaluation; 'original' = the same articles' "
                   "outputs from the original corpus run. After the '|': 'after filter' = only tools in the "
-                  "instrument registry count (the published method, used for the manuscript's figures); "
+                  "instrument registry count (the method used for all results in the manuscript); "
                   "'before filter' = the extraction as produced, before the instrument filter. On the "
                   "development set, 'after filter' applies the filter to both the pipeline and the reference."),
         ("Field Agreement", "Agreement of the pipeline with the adjudicated reference, by field (same methods "
@@ -386,11 +412,13 @@ def build_additional_file_5():
     ranks = pd.read_csv(f"{SUPP}/ranking_sensitivity_scenario_ranks.csv")
     rand = pd.read_csv(f"{SUPP}/ranking_sensitivity_random.csv").drop(columns="focus", errors="ignore")
     pm = pd.read_csv(f"{SUPP}/ranking_passing_mention_sensitivity.csv")
+    # The manuscript calls the equal-weight ranking the "main" ranking; this file calls it "base".
+    scen = scen.replace({"Published ranking": "Base ranking"}, regex=True)
     readme = [
         ("Purpose", "Tests how far the composite LOINC-candidate ranking (Additional file 2) depends on the "
                     "choice of criteria, on equal weighting, and on instruments mentioned only in passing "
                     "(manuscript: Methods and Results, Statistical ranking of LOINC candidates)."),
-        ("Base", "Six criteria, each percentile-ranked across the 151 instruments and averaged with equal "
+        ("Base", "Six criteria, each percentile-ranked across the 153 instruments and averaged with equal "
                  "weights; recomputed and checked against Additional file 2."),
         ("Scenario Summary", "Leave-one-criterion-out and four alternative weightings (rationale given per "
                              "row), plus 10,000 random weightings (Dirichlet(1,...,1), seed 20261127): rank "
@@ -401,9 +429,16 @@ def build_additional_file_5():
         ("Passing Mentions", "1,000 rankings after randomly removing records at the rate at which the "
                              "pipeline extracted instruments mentioned only in passing on the held-out set "
                              "(original run and rerun rates)."),
+        ("Review Articles", "Each instrument's rank when geographic breadth is counted from primary studies "
+                            "only, and when review-article records are left out of every criterion (review "
+                            "articles identified from the title). Summary in Review Articles Summary."),
     ]
+    rev = pd.read_csv(f"{SUPP}/ranking_review_sensitivity.csv").rename(columns={"rank_published": "rank_base"})
+    rev_sum = pd.read_csv(f"{SUPP}/ranking_review_sensitivity_summary.csv").rename(columns={
+        "spearman_vs_published": "spearman_vs_base", "published_top15_retained": "base_top15_retained_in_top15"})
     write_workbook(OUT_FILE5, "Additional_file_5", readme, {
         "Scenario Summary": scen, "Scenario Ranks": ranks, "Random Weights": rand, "Passing Mentions": pm,
+        "Review Articles": rev, "Review Articles Summary": rev_sum,
     })
 
 

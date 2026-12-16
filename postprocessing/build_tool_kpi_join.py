@@ -17,7 +17,7 @@ is a human clinical judgment call, not a corpus count.
 
 Scope filter (BMC Revision 1). After the join, the domain expert's frozen instrument
 registry (data/registry/, built by build_instrument_registry.py) decides which tools are in
-scope: only the 151 suicide screening/assessment instruments are kept, under their registry
+scope: only the 153 suicide screening/assessment instruments are kept, under their registry
 names (renames and the Patterson -> SAD PERSONS merge) and with the registry's scope
 classification. The unfiltered join (all 194 pipeline tools) is kept alongside as
 tool_kpi_joined_all_tools.csv, so the effect of the filter stays visible.
@@ -53,6 +53,9 @@ KPI_FIELDS = [
 SCOPE_OVERRIDES = {
     "Patient Health Questionnaire-9 (PHQ-9)":
         "comprehensive mental health tool (suicide-related item/subscale)",
+    # Coded "No" in the Excel; the domain expert classified it as a suicide-specific instrument
+    # on 2026-12-14 (validated suicidal-ideation scale; the earlier "same as Beck SIS" note was wrong).
+    "Suicidal Ideation Scale (SIS)": "suicide-specific",
 }
 
 

@@ -105,6 +105,9 @@ MANUAL_OVERRIDES = {
     "item 3 of the Hamilton Depression Rating Scale (HAMD-17)":
         "Hamilton Depression Rating Scale (HDRS)",
     "nomogram": None,
+    # Domain-expert review of 2026-12-14: this record is the MMPI-3 Suicidal/Death Ideation
+    # (SUI) scale, not the Suicidal Ideation Scale it had been grouped with.
+    "Suicidal/Death Ideation scale (SUI)": "Minnesota Multiphasic Personality Inventory (MMPI-3)",
 }
 
 # Two Excel rows sometimes describe the exact same instrument under two spellings/citation
@@ -123,15 +126,16 @@ DUPLICATE_TARGET_MERGES = {
     "Five-step Evaluation and Triage (SAFE-T)":
         "Suicide Assessment 5-step Evaluation and Triage (SAFE-T)",
     # Added per the SME's Final List review (Additional_file_1_Tool_List_REVIEWED.xlsx): five
-    # tools confirmed as redundant with an existing canonical entry, plus the base C-SSRS name
-    # being folded into its "Screen version" sibling under the Screen-version name.
-    "Columbia-Suicide Severity Rating Scale (C-SSRS)":
-        "Columbia Suicide Severity Rating Scale (C-SSRS) Screen version",
+    # tools confirmed as redundant with an existing canonical entry. (That review also folded
+    # the base C-SSRS into its "Screen version" sibling; Revision 1 undoes that merge, as in
+    # the original submission: C-SSRS 153 records, C-SSRS Screen version 5.)
     "Suicidal Intent Scale (Beck et al., 1974)": "Beck Suicide Intent Scale (SIS)",
     "13-item Suicidal Ideation Sub-Scale (C-SIS)":
         "Columbia-Suicide Severity Rating Scale - Ideation Severity Subscale (CSSRS-ISS)",
     "Suicidal Ideation Questionnaire-Junior": "SIQ-JR (Suicide Ideation Questionnaire-Junior)",
     "Stanley Brown Safety Plan": "Safety Planning Intervention (SPI)",
+    # Domain-expert review of 2026-12-14: a shortened Chinese version of the same scale.
+    "SRFL-OA": "Reasons for Living - Older Adults",
 }
 
 
